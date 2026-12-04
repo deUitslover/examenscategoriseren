@@ -1,0 +1,99 @@
+{
+  "source": "VWO Aardrijkskunde 2024-II",
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "exercises": [
+    {
+      "title": "Landenvergelijking MINT-landen",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld"
+      ]
+    },
+    {
+      "title": "Digitalisering in Afrika",
+      "question_numbers": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Geschiedenis van de platentektoniek",
+      "question_numbers": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Overstromingen in Venetië",
+      "question_numbers": [
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Italië"
+      ]
+    },
+    {
+      "title": "Grondstoffen in Suriname",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": [
+        "Kaart 1: Suriname Economie",
+        "Kaart 2: Aarde Klimaatgebieden / Zeestromen",
+        "Kaart 3: Zuid-Amerika natuurkundig"
+      ]
+    },
+    {
+      "title": "Sociale ongelijkheid en de politieke toekomst van Zuid-Amerika",
+      "question_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld Politiek",
+        "Kaart 2: Wereld"
+      ]
+    },
+    {
+      "title": "De Waal bij Ewijk",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+      "question_numbers": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "kaarten": []
+    }
+  ]
+}

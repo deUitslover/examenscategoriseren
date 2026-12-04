@@ -1,0 +1,107 @@
+{
+  "source": "VWO Aardrijkskunde 2024-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "exercises": [
+    {
+      "title": "Plastic afval als grondstof",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Minerale grondstoffen"
+      ]
+    },
+    {
+      "title": "De Pan-American Highway: mind the gap",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld"
+      ]
+    },
+    {
+      "title": "Overstromingen in Pakistan",
+      "question_numbers": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Landschap",
+        "Kaart 2: Aarde Klimaat",
+        "Kaart 3: Midden-Oosten en Zuid-Azië"
+      ]
+    },
+    {
+      "title": "Het Centraal Massief in Frankrijk",
+      "question_numbers": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "kaarten": [
+        "Kaart 1: Europa"
+      ]
+    },
+    {
+      "title": "De Pamparegio",
+      "question_numbers": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika"
+      ]
+    },
+    {
+      "title": "Het Poopómeer in Bolivia",
+      "question_numbers": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika",
+        "Kaart 2: Klimaatgebieden en zeestromen"
+      ]
+    },
+    {
+      "title": "Het waterschap Schieland en Krimpenerwaard",
+      "question_numbers": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland Reliëf",
+        "Kaart 2: Midden-Nederland"
+      ]
+    },
+    {
+      "title": "Aandachtswijken",
+      "question_numbers": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "kaarten": []
+    }
+  ]
+}
