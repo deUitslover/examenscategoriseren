@@ -1,0 +1,102 @@
+{
+  "source": "VWO Aardrijkskunde 2023-II",
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "exercises": [
+    {
+      "title": "Kobalt uit Democratische Republiek Congo",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld",
+        "Kaart 2: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Mondiale bevolkingsontwikkeling",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "San Rafael Swell",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Verenigde Staten en Mexico",
+        "Kaart 2: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "De aarde over 200 miljoen jaar",
+      "question_numbers": [
+        13,
+        14,
+        15
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek"
+      ]
+    },
+    {
+      "title": "(Geen) water in Bolivia",
+      "question_numbers": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika"
+      ]
+    },
+    {
+      "title": "Economische ontwikkeling in Zuid-Amerika",
+      "question_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Code rood in Zuid-Limburg",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Nederland",
+        "Kaart 2: Nederland Actueel hoogtebestand"
+      ]
+    },
+    {
+      "title": "Universiteitsstad Leiden",
+      "question_numbers": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland"
+      ]
+    }
+  ]
+}
