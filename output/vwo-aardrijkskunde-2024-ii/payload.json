@@ -1,0 +1,1105 @@
+{
+ "exercises": [
+  {
+   "id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Landenvergelijking MINT-landen",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Digitalisering in Afrika",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Geschiedenis van de platentektoniek",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Overstromingen in Venetië",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Grondstoffen in Suriname",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Sociale ongelijkheid en de politieke toekomst van Zuid-Amerika",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "De Waal bij Ewijk",
+   "source": "VWO Aardrijkskunde 2024-II"
+  },
+  {
+   "id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+   "source": "VWO Aardrijkskunde 2024-II"
+  }
+ ],
+ "context_blocks": [
+  {
+   "id": "2b394be6-47ba-45eb-8de3-85cd58684383",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "label": "bron 1: de MINT-landen",
+   "image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-bron1.png",
+   "text_content": "bron 1\nDe MINT-landen\nDe bedenker van de term BRIC-landen, de voormalige econoom Jim O'Neill van investeringsbank Goldman Sachs, is in 2013 met een nieuw landenlijstje gekomen om groeimarkten aan te duiden die economisch kansrijk zijn: de MINT-landen. De landen Mexico, Indonesië, Nigeria en Turkije hebben het potentieel om tot het ontwikkelingsniveau van de BRIC-landen te komen. Volgens O'Neill maken deze landen de komende twintig jaar een gunstige demografische ontwikkeling door. Bovendien ziet hij 'interessante economische perspectieven' voor de MINT-landen.\nLigging MINT-landen\nWereldkaart met de ligging van de MINT-landen Mexico, Indonesië, Nigeria en Turkije.",
+   "block_type": "inline"
+  },
+  {
+   "id": "2d967059-f379-4dce-8b8f-a7f87f9dfef9",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "label": "bron 2: leeftijdsdiagrammen van de vier MINT-landen (2020)",
+   "image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-bron2.png",
+   "text_content": "bron 2 Leeftijdsdiagrammen van de vier MINT-landen (2020)\nMexico Indonesië\nNigeria Turkije\nVier bevolkingspiramides (mannen en vrouwen in % per leeftijdsgroep van 0-4 tot 100+) van Mexico (populatie 128.923.753), Indonesië (273.523.620), Nigeria (206.139.587) en Turkije (84.339.067). Nigeria heeft een brede basis met veel jongeren; Turkije en Mexico hebben relatief minder jongeren.",
+   "block_type": "inline"
+  },
+  {
+   "id": "17a265e6-39ea-4161-8e42-098e9f9f2664",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "label": "bron 3: de economische complexiteit en bnp per hoofd van de MINT-landen en de BRIC-landen (2019)",
+   "image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-bron3.png",
+   "text_content": "bron 3\nDe economische complexiteit en bnp per hoofd van de MINT-landen en de BRIC-landen (2019)\nDe Economic Complexity Index (ECI) is een maatstaf voor de mate van ontwikkeling van grote economieën. Om de economische complexiteit te meten wordt gekeken naar wat de landen exporteren en hoe uniek deze export is. Zwitserland scoort op deze rangorde hoog omdat het veel verschillende hoogwaardige producten exporteert die door andere landen niet of nauwelijks geëxporteerd worden.\nSpreidingsdiagram van het bnp per hoofd (in dollars x 1.000, logaritmische schaal) tegen de complexiteitsindex (ECI, van -2,5 tot 2,5) van een groot aantal landen. Legenda: MINT-landen (1 Nigeria, 2 Indonesië, 3 Turkije, 4 Mexico), BRIC-landen (5 Rusland, 6 Brazilië, 7 China, 8 India), overige landen; Zwitserland rechtsboven. Hoe hoger de ECI, hoe hoger in het algemeen het bnp per hoofd.",
+   "block_type": "inline"
+  },
+  {
+   "id": "b0111bcb-71e7-4168-a09c-844447866919",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "label": "bron 4: economische kenmerken van de MINT-landen",
+   "image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-bron4.png",
+   "text_content": "bron 4 Economische kenmerken van de MINT-landen\nMexico Indonesië Nigeria Turkije bnp per hoofd 19,8 11,8 5,1 28,3 in dollars (x 1.000) belangrijkste Verenigde Staten 80% China 14% India 31% Duitsland 10% handels- Verenigde Staten 11% Verenigde Staten 12% Verenigd Koninkrijk 6% partners Japan 11% Spanje 7% Verenigde Arabische export Emiraten 6%\nbelangrijkste productiegoederen, minerale grondstoffen, olie en olieproducten, kleding, voedings- export- electronica, dierlijke en cacao, middelen, producten auto's en auto- plantaardige vetten rubber metaal, onderdelen, (palmolie), transportmiddelen olie en olieproducten elektrische machines, rubber\nTabel. Mexico: bnp per hoofd in dollars (x 1.000) 19,8; belangrijkste handelspartners export: Verenigde Staten 80%; belangrijkste exportproducten: productiegoederen, electronica, auto's en auto-onderdelen, olie en olieproducten. Indonesië: 11,8; China 14%, Verenigde Staten 11%, Japan 11%; minerale grondstoffen, dierlijke en plantaardige vetten (palmolie), elektrische machines, rubber. Nigeria: 5,1; India 31%, Verenigde Staten 12%, Spanje 7%; olie en olieproducten, cacao, rubber. Turkije: 28,3; Duitsland 10%, Verenigd Koninkrijk 6%, Verenigde Arabische Emiraten 6%; kleding, voedingsmiddelen, metaal, transportmiddelen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "611a7715-06c3-4f56-91ba-9365125540ab",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "label": "Kaart 1: Wereld",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-wereld.webp",
+   "text_content": "Wereld (Grote Bosatlas 55e editie, kaartblad 236/237), schaal 1: 75.000.000. Staatkundige wereldkaart met landen, hoofdsteden en grote steden. De kaart toont de ligging van Indonesië tussen China, India en Australië aan drukke zeeroutes, en Frans-Guyana als deel van Frankrijk in Zuid-Amerika.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "b9d5ac85-00ee-451d-9f6b-e53534fa7935",
+   "exercise_id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "label": "bron 5: digitalisering in Afrika",
+   "image_url": "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-bron5.png",
+   "text_content": "bron 5\nDigitalisering in Afrika\nMobiele telefonie is de populairste vorm van communicatie in Afrika en het aantal internetgebruikers is er sinds 2010 meer dan verviervoudigd. Deskundigen voorspellen dat rond 2025 nog eens 300 miljoen mensen in Afrika digitaal verbonden zullen zijn en dat het dataverkeer er vertienvoudigt.\nAantal SIM-kaarten Internetgebruikers\nTwee kaarten van Afrika. Aantal SIM-kaarten (aantal per 100 inwoners, 2017): 10-40, 41-60, 61-80, 81-100, 101-120, meer dan 120, geen gegevens. Internetgebruikers (% van de totale bevolking, 2017): 0-5,0, 5,1-10,0, 10,1-20,0, 20,1-40,0, 40,1-70,0, geen gegevens.",
+   "block_type": "inline"
+  },
+  {
+   "id": "65c998ce-2020-4ec0-a22a-89f6459f75c0",
+   "exercise_id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "label": "bron 6: Nairobi: 'Silicon Savannah'",
+   "image_url": "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-bron6.png",
+   "text_content": "bron 6\nNairobi: 'Silicon Savannah'\nDe Keniaanse hoofdstad Nairobi is de afgelopen tien jaar uitgegroeid tot een centrum van digitale innovatie in Afrika. De Keniaanse overheid haakt in op deze ontwikkelingen en heeft ten zuiden van Nairobi een technologiehub gepland: Konza Technopolis. De hub moet technologiebedrijven aantrekken, zoals softwareontwikkelaars, datacentra en callcenters. In de hub komen woningen, hotels en winkelcentra. Verder zijn er plannen voor een universiteitscampus, (internationale) scholen en ziekenhuizen. In 2019 is het eerste gebouwencomplex opgeleverd.\nArtist's impression van de eerste fase van Konza Technopolis\nArtist's impression van de eerste fase van Konza Technopolis: een nieuwe stad met kantoorgebouwen, brede lanen en groen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "04c90a88-daeb-4484-99b6-b82b071c94fd",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "label": "bron 7: een revolutie in de aardwetenschappen",
+   "image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-bron7.png",
+   "text_content": "bron 7\nEen revolutie in de aardwetenschappen\nIn 1973 schreef de Britse professor in de geologie Anthony Hallam het populair wetenschappelijke boek over platentektoniek Een revolutie in de geologie. In het voorwoord schrijft hij: \"De afgelopen jaren zijn wat betreft de aardwetenschappen buitengewoon boeiend geweest om mee te maken. Nieuwe stoutmoedige denkbeelden met betrekking tot de fundamentele aspecten van de structuur en de evolutie van onze planeet zijn op allerlei manieren getoetst en tot algemene tevredenheid bevestigd.\"",
+   "block_type": "inline"
+  },
+  {
+   "id": "697864e3-9bfd-4ccf-b9b9-717c2f827cb3",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "label": "bron 8: geologische bouw en gebergtevorming",
+   "image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-bron8.png",
+   "text_content": "bron 8 Geologische bouw en gebergtevorming\nWereldkaart van de geologische bouw en gebergtevorming met o.a. het Canadese schild, Guyana-schild, Braziliaanse schild, Baltische schild, Siberische schild, Afrikaanse schild en Australische schild. Legenda: Alpine (jong) plooiingsgebied (tertiair), Hercynisch plooiingsgebied (carboon), Caledonisch plooiingsgebied (siluur), oud schild (precambrisch), schild bedekt door jongere ongeplooide sedimenten, overig gebied bedekt met niet of weinig geplooide sedimenten, riftzone, diepzeetrog.",
+   "block_type": "inline"
+  },
+  {
+   "id": "9ddf8e86-24e6-482a-8d69-8a452b7b950f",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "label": "bron 9: de vervorming van de aardkorst",
+   "image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-bron9.png",
+   "text_content": "bron 9 De vervorming van de aardkorst\nWereldkaart van de vervorming van de aardkorst met plaatgrenzen en de mate van vervorming (legenda: van matig (blauw) tot sterk (rood)); sterke vervorming langs de randen van de Grote Oceaan en van de Alpen tot de Himalaya. De letters a (Hawaii, midden in de Grote Oceaan), b (Midden-Amerika), c (Himalaya) en d (rug in het zuiden van de Indische Oceaan) geven vier locaties aan.",
+   "block_type": "inline"
+  },
+  {
+   "id": "b7a7d992-179d-4143-b931-9e5567744f6e",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "label": "bron 10: acht beweringen over de locaties a tot en met d in bron 9",
+   "image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-bron10.png",
+   "text_content": "bron 10\nAcht beweringen over de locaties a tot en met d in bron 9\n1 Een divergente plaatgrens zorgt op deze plek voor een lange rij actieve onderzeese vulkanen.\n2 Hier ligt één actieve vulkaan, maar onder water ligt een lange rij uitgedoofde vulkanen.\n3 In dit deel speelt slab pull een grote rol bij de plaatbeweging.\n4 Hoog in de bergen vind je hier fossielen van planten en dieren die op de zeebodem van een verdwenen oceaan leefden.\n5 In juni 2018 verloren tientallen mensen het leven door pyroclastische stromen na een heftige vulkaanuitbarsting.\n6 Toeristen komen hier elke dag kijken naar de lavastromen die rustig in zee stromen.\n7 Aan weerszijden van de plaatgrens liggen op gelijke afstand van de plaatgrens gesteenten van dezelfde ouderdom.\n8 In 2015 vielen in dit gebergte duizenden doden als gevolg van een catastrofale aardbeving. Een van de hoofdsteden in dit gebergte ligt sinds de aardbeving 1 meter hoger en is 2 meter verschoven.",
+   "block_type": "inline"
+  },
+  {
+   "id": "c35a0757-35c2-47b2-a3d6-8eb527a816eb",
+   "exercise_id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "label": "bron 11: acqua alta in Venetië",
+   "image_url": "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-bron11.png",
+   "text_content": "bron 11\nAcqua alta in Venetië\nVenetië ligt in het noorden van Italië in een lagune. Een smalle landtong scheidt het water in de lagune van de Golf van Venetië, het noordelijkste deel van de Adriatische Zee. Venetië is altijd al kwetsbaar geweest voor overstromingen. Dat komt door hoogwater in de Golf van Venetië en treedt vooral op in de periode oktober − april. Dit hoge water in de Golf van Venetië (en dus ook in de lagune van Venetië) wordt door de Italianen acqua alta genoemd. De laatste decennia neemt het aantal overstromingen in Venetië ook door menselijk handelen toe.\nSan Marcoplein in Venetië tijdens een overstroming in 2019\nFoto: San Marcoplein in Venetië tijdens een overstroming in 2019; mensen lopen door het water.",
+   "block_type": "inline"
+  },
+  {
+   "id": "3ffd8109-547c-4be4-9c9a-d244e242576a",
+   "exercise_id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "label": "bron 12: het MOSE-project",
+   "image_url": "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-bron12.png",
+   "text_content": "bron 12\nHet MOSE-project\nIn 2020 zijn voor de kust van Venetië beweegbare waterkeringen in gebruik genomen. Om de waterstand in de lagune van Venetië laag te houden, worden bij een waterstand van meer dan 0,9 meter boven het normale peil de kleppen in de onderwaterpoorten tussen de drie openingen in de landtong omhoog gezet.\nHet MOSE-project bij Venetië\nKaart van het MOSE-project bij Venetië met de Lagune van Venetië, Marghera haven, Venetië, Lido di Venezia, Pellestrina, Chioggia, de Adriatische Zee en de onderwaterpoorten bij Porto di Lido, Porto di Malamocco en Porto di Chioggia; schaal 0-3-6 km. Inzetkaart: ligging kaartfragment in Italië. Twee luchtfoto's van de werken in de openingen van de landtong en een doorsnede van een onderwaterpoort met omhoog gezette kleppen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "94ba077d-8b85-4574-bc59-ed283730b87a",
+   "exercise_id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "label": "Kaart 1: Italië",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-italie.webp",
+   "text_content": "Italië (Grote Bosatlas 56e editie, kaartblad 108/109), schaal 1: 4.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren, plaatsen en grenzen. De kaart toont Venetië met de lagune aan de Golf van Venetië, in het noordelijkste, smalle en ondiepe deel van de langgerekte, doodlopende Adriatische Zee.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f112b76a-6e1d-4519-a0d3-9f030ae7c6f0",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "label": "bron 13: goud in Suriname",
+   "image_url": "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-bron13.png",
+   "text_content": "bron 13\nGoud in Suriname\nDe Wereldbank plaatste Suriname in 1995 op basis van beschikbare natuurlijke hulpbronnen op de zeventiende plek op een lijst van de potentieel rijkste landen. Goud en hout zijn in overvloed aanwezig. Ze vormen de basis van de Surinaamse economie, samen met aardolie en bauxiet. Vanaf de jaren zeventig trok Suriname steeds meer goudzoekers. Vooral garimpeiros − illegale Braziliaanse goudzoekers − trokken het binnenland van Suriname in op zoek naar goud. Bijna 80% van de traditionele mijnbouw wordt nog steeds door deze groep mensen gedaan, terwijl de lokale bevolking (marrons) amper vertegenwoordigd is in de mijnbouw. Bij de traditionele goudwinning wordt giftig kwik gebruikt om het goud van het erts te scheiden. Sinds de jaren negentig ontstond ook bij buitenlandse multinationals goudkoorts in Suriname. De overheid wees enkele exploitatiegebieden aan voor grootschalige mijnbouw, zoals de Rosebel-goudmijn. Deze mijn is voor 95% in handen van een Canadees bedrijf en voor 5% in handen van de Surinaamse staat.\nTraditionele mijnbouw Rosebel-goudmijn\nTwee foto's: traditionele mijnbouw (een open plek in het bos met rode aarde, pompen en slangen) en de Rosebel-goudmijn (een grote open mijn met terrassen en een weg).",
+   "block_type": "inline"
+  },
+  {
+   "id": "bc62ef7c-9191-4161-b3c3-e850ab9aee9e",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "label": "bron 14: exportproducten van Suriname (2019)",
+   "image_url": "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-bron14.png",
+   "text_content": "bron 14 Exportproducten van Suriname (2019)\nExportbestemmingen van Suriname (2019)\nTwee cirkeldiagrammen. Exportproducten van Suriname (2019): goud 78,4%, hout 5,6%, dierlijke producten (voornamelijk vis) 4,6%, voeding 2,8%, groente en fruit 2,2%, metalen 1%, machines 1%, overig 4,4%. Exportbestemmingen van Suriname (2019): Zwitserland 38,5%, Verenigde Arabische Emiraten 30,7%, België 9,7%, Guyana 3,3%, Verenigde Staten 2,9%, China 2,4%, Jamaica 1,7%, Brazilië 1,4%, overig 9,4%.",
+   "block_type": "inline"
+  },
+  {
+   "id": "dfa54984-b4b9-448a-9bb3-408b013c1d1c",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "label": "Kaart 1: Suriname Economie",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-suriname-economie.webp",
+   "text_content": "Suriname Economie (Alcarta 2e editie, kaartblad 211D), schaal 1: 3.000.000. Kaart van Suriname met bodemgebruik (tropisch regenwoud, moeras, mangrove, grasland, tropische landbouw), landbouwproducten, mijnbouw (aardolie, bauxiet, goudwinning in kleinschalige mijnbouw en grootschalige goudwinning), stroomvoorziening en bevolkingsgroepen, met een diagram van de ontwikkeling van de goudwinning in Suriname (2001, 2008, 2015). De kaart toont de aardolie- en bauxietwinning in het kustgebied en de verspreide kleinschalige goudwinning in het binnenland.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "075505d3-c0e9-4142-97af-524b7d524dee",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "label": "Kaart 2: Aarde Klimaatgebieden / Zeestromen",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-aarde-klimaatgebieden-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden / Zeestromen (Grote Bosatlas 56e editie, kaartblad 230), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen en de warme en koude zeestromen. De kaart toont het tropisch regenwoudklimaat (warm en vochtig) van Suriname.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "56c2eea6-9a7f-4c09-9cdc-509d4d2be50d",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "label": "Kaart 3: Zuid-Amerika natuurkundig",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-zuid-amerika-natuurkundig.webp",
+   "text_content": "Zuid-Amerika natuurkundig (Alcarta 1e editie, kaartblad 204), schaal 1: 20.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren en plaatsen. De kaart toont Suriname met het laaggelegen kustgebied en het brede continentaal plat aan de Atlantische Oceaan en het Hoogland van Guyana in het binnenland.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "d94d4b32-e4b1-44d0-844e-73eff823d1ea",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "label": "bron 15: welvaart en sociale ongelijkheid in een aantal Zuid-Amerikaanse landen",
+   "image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-bron15.png",
+   "text_content": "bron 15\nWelvaart en sociale ongelijkheid in een aantal Zuid-Amerikaanse landen\nSpreidingsdiagram van het bbp per hoofd in 2017 (in dollars, gecorrigeerd naar de koopkracht, 0-30.000) tegen de Gini-coëfficiënt (gemiddelde tussen 2015 en 2017, 0,30-0,55) voor Uruguay, Chili, Argentinië, Peru, Ecuador, Bolivia, Paraguay, Colombia en Brazilië. Chili, Uruguay en Argentinië hebben het hoogste bbp per hoofd; Brazilië en Colombia de hoogste Gini-coëfficiënt; Bolivia het laagste bbp per hoofd.",
+   "block_type": "inline"
+  },
+  {
+   "id": "06279fe5-3158-4f74-91ea-09d99ccf82a5",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "label": "bron 16: linkse en rechtse regeringen in Zuid-Amerika",
+   "image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-bron16.png",
+   "text_content": "bron 16\nLinkse en rechtse regeringen in Zuid-Amerika\nDiagram van linkse en rechtse regeringen per jaar (2000-2018) in Colombia, Paraguay, Peru, Bolivia, Uruguay, Chili, Argentinië, Ecuador, Brazilië en Venezuela. Legenda: linkse regering, rechtse regering. Colombia had steeds een rechtse regering, Venezuela steeds een linkse.",
+   "block_type": "inline"
+  },
+  {
+   "id": "99b0d322-1ade-47fa-9ca2-468b0cfa287f",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "label": "bron 17: politieke toekomstscenario's voor Zuid-Amerika",
+   "image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-bron17.png",
+   "text_content": "bron 17\nPolitieke toekomstscenario's voor Zuid-Amerika\nDe meeste Zuid-Amerikaanse landen hebben sinds de dekolonisatie in het algemeen vier regeringsvormen gekend. Na de dekolonisatie hadden veel landen in eerste instantie een oligarchisch systeem. Daarna volgde een periode waarin het populisme de boventoon voerde. In de jaren zeventig en tachtig van de twintigste eeuw hadden veel landen een dictatoriaal regime. De laatste decennia hebben de meeste landen een democratisch gekozen regering. Deze democratieën kunnen blijven bestaan, maar er zijn ook toekomstscenario's denkbaar waarbij de eerdere drie regeringsvormen (oligarchie, populisme, dictatuur) weer terugkomen. Dit hangt af van een aantal factoren, onder andere of de sociale polarisatie toeneemt of afneemt, en hoe de bevolkingsparticipatie zich ontwikkelt.\nAssenkruis met horizontaal de bevolkingsparticipatie (neemt af - neemt toe) en verticaal de sociale polarisatie (neemt toe - neemt af), met vier toekomstscenario's: scenario a (polarisatie neemt toe, participatie neemt af), scenario b (polarisatie neemt toe, participatie neemt toe), scenario c dictatuur (polarisatie neemt af, participatie neemt af) en scenario d (polarisatie neemt af, participatie neemt toe).",
+   "block_type": "inline"
+  },
+  {
+   "id": "8f38b1f0-53e8-4c75-aa6f-69a946078a18",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "label": "Kaart 1: Wereld Politiek",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-wereld-politiek.webp",
+   "text_content": "Wereld Politiek (Alcarta 2e editie, kaartblad 259D, E en F), schaal 1: 180.000.000. Drie wereldkaarten: politieke stabiliteit (zeer instabiel, instabiel, stabiel, zeer stabiel, 2019), mate van corruptie (perceptie van corruptie onder ambtenaren en politici) en de Fragile States Index (alarmerend, waarschuwing, stabiel, duurzaam). De kaarten tonen dat Venezuela in Zuid-Amerika het minst stabiel is.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "a4537c92-47ad-4f6e-aee4-1fbad63a0f14",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "label": "Kaart 2: Wereld",
+   "image_url": "aardrijkskunde-vwo-2024-ii-kaart-wereld.webp",
+   "text_content": "Wereld (Grote Bosatlas 55e editie, kaartblad 236/237), schaal 1: 75.000.000. Staatkundige wereldkaart met landen, hoofdsteden en grote steden. De kaart toont de ligging van Indonesië tussen China, India en Australië aan drukke zeeroutes, en Frans-Guyana als deel van Frankrijk in Zuid-Amerika.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "3b393069-6dac-418a-b849-3470fbad5ee9",
+   "exercise_id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "label": "bron 18: normalisatie van de Waal bij Ewijk",
+   "image_url": "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-bron18.png",
+   "text_content": "bron 18\nNormalisatie van de Waal bij Ewijk\nIn de negentiende eeuw zijn delen van het rivierengebied een aantal keer overstroomd, doordat de dijken doorbraken. In strenge winters waren deze dijkdoorbraken vaak het gevolg van ijsdammen. Dat zijn ophopingen van opgestuwd drijfijs die de afvoer blokkeren. Tussen 1830 en 1890 werden de grote rivieren door de aanleg van kribben en strekdammen genormaliseerd. Dijkdoorbraken als gevolg van ijsdammen kwamen daarna niet meer voor.\nHistorische situaties van de Waal bij Ewijk, ten westen van Nijmegen\nTwee kaarten van de Waal bij Ewijk, ten westen van Nijmegen (met Slijk-Ewijk, Ewijk en Beuningen), in 1830 (brede rivier met zandplaten en ondiepe delen) en in 1890 (smallere, diepere vaargeul met kribben). Legenda: waterdiepte in m bij normale afvoer (0-1, 1-2, meer dan 2), dijk, krib; schaal 0-350-700 m.",
+   "block_type": "inline"
+  },
+  {
+   "id": "5167c6e0-647d-44be-a26d-55e5c82754ad",
+   "exercise_id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "label": "bron 19: hoogwaterveiligheid en natuurontwikkeling op de Ewijkse Plaat",
+   "image_url": "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-bron19.png",
+   "text_content": "bron 19\nHoogwaterveiligheid en natuurontwikkeling op de Ewijkse Plaat\nOm meer ruimte voor de rivier te maken, zijn bij de Ewijkse Plaat maatregelen genomen. In eerste instantie zou de hele Ewijkse Plaat afgegraven worden, maar later is gekozen om geulen in de plaat aan te leggen. De aanleg van de geulen zorgt voor evenveel waterstandsdaling als het afgraven van de hele Ewijkse Plaat.\nTopografische kaart van de Ewijkse Plaat aan de Waal (met Loenen, de Loenensche Buitenpolder en De Steeneven) met de gegraven geulen in de uiterwaard, en een overzichtskaart van de Waal tussen Beuningen en Nijmegen met de ligging van het kaartfragment.",
+   "block_type": "inline"
+  },
+  {
+   "id": "f19a2a2b-1a9d-4efa-9d83-791a19a25952",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "label": "bloemkoolwijken en vergrijzing",
+   "image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-context1.png",
+   "text_content": "Bloemkoolwijken in nieuwe groeikernen zijn in het algemeen meer vergrijsd dan bloemkoolwijken in de oorspronkelijke grote steden. Door vergrijzing neemt de functionaliteit van bloemkoolwijken af.",
+   "block_type": "inline"
+  },
+  {
+   "id": "853f13a0-0515-4ec0-916b-55bc14326e45",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "label": "bron 20: groeikernenbeleid",
+   "image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-bron20.png",
+   "text_content": "bron 20\nGroeikernenbeleid\nVanaf het einde van de jaren zestig begonnen Nederlandse grote steden leeg te lopen. Er dreigde een ongecontroleerde suburbanisatie die ten koste zou gaan van de groene ruimte in de plattelandsgebieden. Groeikernen vormden het antwoord op dit ruimtelijke vraagstuk. Planologen kwamen met het plan van 'gebundelde deconcentratie'. De leegloop van grote steden moest worden opgevangen door satellietsteden die vanaf 1972 'groeikernen' werden genoemd. Na 1980 nam de groei in de groeikernen af, omdat de grote steden zelf weer wilden groeien in plaats van de leegloop naar de groeikernen te ondersteunen.\nGroeikernen in Nederland\nKaart Groeikernen in Nederland met gemeenten met groeikern(en) (o.a. Alkmaar, Hoorn, Purmerend, Lelystad, Almere, Hoofddorp, Nieuw-Vennep, Huizen, Zoetermeer, Nieuwegein, Houten, Capelle a.d. IJssel, Hellevoetsluis, Spijkenisse, Etten-Leur, Helmond, Duiven, Westervoort, Leusden) en overloopgebieden van de stad (rond Amsterdam, Den Haag, Rotterdam, Utrecht, Arnhem en Eindhoven); schaal 0-25-50 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bf140bc1-9714-498e-bfd2-98a0e6025a98",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "label": "bron 21: bloemkoolwijken",
+   "image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-bron21.png",
+   "text_content": "bron 21\nBloemkoolwijken\nIn de periode 1975 − 1985 werden in zowel de grote steden als in de nieuwe groeikernen bloemkoolwijken gebouwd. Deze verkeersluwe, groene − en daarmee gezinsvriendelijke − wijken behoren in de steden tegenwoordig tot de wijken met het hoogste aandeel kinderen. In groeikernen zijn bloemkoolwijken vaak juist vergrijsd. De wijk verliest daardoor haar oorspronkelijke functie. In leefbaarheidsonderzoeken scoren bloemkoolwijken daarom vaak laag, terwijl de wijken door de bewoners vaak wel hoog gewaardeerd worden.\nWaterland, een bloemkoolwijk in de groeikern Spijkenisse\nLuchtfoto en plattegrond van Waterland, een bloemkoolwijk in de groeikern Spijkenisse: kronkelende woonstraten en hofjes met laagbouw, doodlopende straten, groen en water, met voorzieningen in het midden van de wijk.",
+   "block_type": "inline"
+  }
+ ],
+ "questions": [
+  {
+   "id": "7681a19f-09b8-4322-9ded-e41ada3aede5",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "question_number": 1,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "relatieve ligging",
+    "economische ontwikkeling",
+    "beroepsbevolking",
+    "sectorstructuur",
+    "kaart lezen"
+   ],
+   "question_summary": "Aangeven waarom Indonesië gunstig ligt voor economische ontwikkeling en hoe de beroepsbevolking dan verandert.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-vraag1.png",
+   "question_text": "Gebruik bron 1 en het kaartenkatern. Van de MINT-landen heeft Indonesië de gunstigste ligging om tot verdere economische ontwikkeling te komen. Door deze economische ontwikkeling zal de samenstelling van de beroepsbevolking veranderen. 2p 1 Geef aan\n− waarom Indonesië een gunstige ligging heeft om tot verdere economische ontwikkeling te komen;\n− welke verandering in de samenstelling van de beroepsbevolking zal optreden door de verdere economische ontwikkeling.",
+   "context_block_ids": [
+    "2b394be6-47ba-45eb-8de3-85cd58684383",
+    "611a7715-06c3-4f56-91ba-9365125540ab"
+   ]
+  },
+  {
+   "id": "386de00e-dc59-4812-8d94-25970d977e3f",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "question_number": 2,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "bevolkingspiramide",
+    "demografische druk",
+    "leeftijdsopbouw",
+    "demografisch transitiemodel",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waarom de demografische opbouw van Nigeria ongunstig is voor economische ontwikkeling.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-vraag2.png",
+   "question_text": "Gebruik de bronnen 1 en 2. Van de MINT-landen heeft Nigeria op dit moment een ongunstige demografische opbouw om tot economische ontwikkeling te komen. 2p 2 Leg uit dat Nigeria op dit moment een ongunstige demografische opbouw heeft om tot economische ontwikkeling te komen. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "2b394be6-47ba-45eb-8de3-85cd58684383",
+    "2d967059-f379-4dce-8b8f-a7f87f9dfef9"
+   ]
+  },
+  {
+   "id": "9bd55a05-a765-412c-ae65-8c9f05c3a3a0",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "question_number": 3,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "economische complexiteit",
+    "bnp per hoofd",
+    "verband",
+    "diagram lezen"
+   ],
+   "question_summary": "Het verband geven tussen de economische complexiteit en het bnp per hoofd van een land.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-vraag3.png",
+   "question_text": "Gebruik bron 3. 1p 3 Geef het verband tussen de economische complexiteit en het bnp per hoofd van een land.",
+   "context_block_ids": [
+    "17a265e6-39ea-4161-8e42-098e9f9f2664"
+   ]
+  },
+  {
+   "id": "f083687b-4c00-41d5-822c-adcfce676101",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "question_number": 4,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "economische kwetsbaarheid",
+    "exportpakket",
+    "handelspartners",
+    "economische complexiteit",
+    "argumenteren"
+   ],
+   "question_summary": "Met argumenten beoordelen of Mexico economisch kwetsbaarder is dan Turkije.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-vraag4.png",
+   "question_text": "Gebruik de bronnen 3 en 4. Stelling: Mexico is ondanks een hogere economische complexiteit economisch kwetsbaarder dan Turkije. 2p 4 Ben jij het eens of oneens met deze stelling? Onderbouw je keuze met twee argumenten.",
+   "context_block_ids": [
+    "17a265e6-39ea-4161-8e42-098e9f9f2664",
+    "b0111bcb-71e7-4168-a09c-844447866919"
+   ]
+  },
+  {
+   "id": "995a314a-b38f-4b51-9f01-8f3d29b3ea34",
+   "exercise_id": "1125ed81-a4eb-4d69-955c-c4a17b1e4381",
+   "question_number": 5,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "indicatoren",
+    "dimensies",
+    "landenvergelijking",
+    "waarde en beperkingen",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren waarom landenlijstjes als BRIC en MINT beperkt bruikbaar zijn als niet alle dimensies meetellen.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-vraag5.png",
+   "question_text": "Bij het opstellen van landenlijstjes als BRIC en MINT worden niet vanuit alle dimensies kenmerken meegewogen. 2p 5 Beredeneer dat de bruikbaarheid van dergelijke lijstjes in de geografie daardoor beperkt is.",
+   "context_block_ids": []
+  },
+  {
+   "id": "adb826b1-6d72-4642-b8fc-9629e25c2820",
+   "exercise_id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "question_number": 6,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "digitalisering",
+    "tijdruimtecompressie",
+    "absolute en relatieve afstand",
+    "verstedelijking",
+    "kaart vergelijken"
+   ],
+   "question_summary": "Beoordelen of uitspraken over digitalisering, afstand en verstedelijking in Afrika juist zijn.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-vraag6.png",
+   "question_text": "Gebruik bron 5. Hieronder staan drie uitspraken. Uitspraak 1: in Afrika bestaat een verband tussen het aantal simkaarten per 100 inwoners en het percentage internetgebruikers van de totale bevolking. Uitspraak 2: door digitalisering nemen de absolute afstanden in Afrika af. Uitspraak 3: verstedelijking en analfabetisme versnellen de digitalisering in Afrika. 2p 6 Geef van elke uitspraak aan of die juist of onjuist is.",
+   "context_block_ids": [
+    "b9d5ac85-00ee-451d-9f6b-e53534fa7935"
+   ]
+  },
+  {
+   "id": "b49956ff-9518-4900-84d6-9920e5453fa8",
+   "exercise_id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "question_number": 7,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "informele sector",
+    "prepaid",
+    "mobiele telefonie",
+    "perifere landen",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren waarom prepaid simkaarten goed passen bij de economische situatie in Afrika.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-vraag7.png",
+   "question_text": "Gebruik bron 5. In centrumlanden zijn telefoons met een abonnement de populairste manier van mobiele telefonie. In Afrika wordt veel vaker gebruikgemaakt van prepaid simkaarten dan van abonnementen. 2p 7 Beredeneer waarom het gebruik van prepaid simkaarten goed aansluit op de economische situatie in Afrika.",
+   "context_block_ids": [
+    "b9d5ac85-00ee-451d-9f6b-e53534fa7935"
+   ]
+  },
+  {
+   "id": "8fe09d6c-82e8-4dd3-a4fb-307c229d78e8",
+   "exercise_id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "question_number": 8,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "technologiehub",
+    "kenniseconomie",
+    "buitenlandse investeringen",
+    "hoogopgeleiden",
+    "ontwikkeling"
+   ],
+   "question_summary": "Redenen geven waarom technologiehubs als Konza Technopolis belangrijk zijn voor de ontwikkeling van Afrika.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-vraag8.png",
+   "question_text": "Gebruik bron 6. Hubs als Konza Technopolis zullen op langere termijn cruciaal zijn voor de verdere ontwikkeling van Afrika. 2p 8 Geef hiervoor twee redenen.",
+   "context_block_ids": [
+    "65c998ce-2020-4ec0-a22a-89f6459f75c0"
+   ]
+  },
+  {
+   "id": "486a180c-c9d7-450a-9a76-527787d2a6b7",
+   "exercise_id": "5f0c02d7-0709-4707-8487-884ff226a1a0",
+   "question_number": 9,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "economische ongelijkheid",
+    "schaalniveau",
+    "regionale verschillen",
+    "technologiehub",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren hoe Konza Technopolis de economische ongelijkheid op verschillende schaalniveaus kan vergroten.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-vraag9.png",
+   "question_text": "Gebruik de bronnen 5 en 6. 2p 9 Beredeneer waarom door de ontwikkeling van Konza Technopolis de economische ongelijkheid op verschillende schaalniveaus kan toenemen.",
+   "context_block_ids": [
+    "b9d5ac85-00ee-451d-9f6b-e53534fa7935",
+    "65c998ce-2020-4ec0-a22a-89f6459f75c0"
+   ]
+  },
+  {
+   "id": "7a2a8858-24fb-4da0-80e0-6f1a4a77cb25",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "question_number": 10,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "platentektoniek",
+    "ridge push",
+    "slab pull",
+    "diepzeetrog",
+    "lithosfeer"
+   ],
+   "question_summary": "Beschrijvingen koppelen aan de begrippen oceanische rug, diepzeetrog en lithosfeer.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-vraag10.png",
+   "question_text": "Hieronder staan drie beschrijvingen die te maken hebben met de theorie van de platentektoniek. Beschrijving a: omhooggerichte convectiestromen onder de oceanische korst zorgen hier voor ridge push. Beschrijving b: de langgerekte, diepe delen in de oceaan die ontstaan op plaatsen waar door slab pull de oceanische korst de mantel ingetrokken wordt. Beschrijving c: de aardkorst en het bovenste deel van de mantel die als één geheel bewegen. 2p 10 Noteer de letters a, b en c onder elkaar op je antwoordblad. Schrijf achter elke letter het begrip dat beschreven wordt.",
+   "context_block_ids": []
+  },
+  {
+   "id": "7b9eb18c-76ea-4533-a4fc-05dd52cf8131",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "question_number": 11,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "platentektoniek",
+    "Caledonische gebergtevorming",
+    "seafloor spreading",
+    "Atlantische Oceaan",
+    "bewijs"
+   ],
+   "question_summary": "Beredeneren hoe ligging en ouderdom van gebergten rond de Noord-Atlantische Oceaan de platentektoniek bewijzen.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-vraag11.png",
+   "question_text": "Gebruik de bronnen 7 en 8. De ligging en ouderdom van gebergten aan de randen van het noordelijk deel van de Atlantische Oceaan zijn een bewijs voor de theorie van de platentektoniek. 2p 11 Beredeneer dat aardwetenschappers deze ligging en ouderdom als bewijs gebruikten om de theorie van de platentektoniek te onderbouwen.",
+   "context_block_ids": [
+    "04c90a88-daeb-4484-99b6-b82b071c94fd",
+    "697864e3-9bfd-4ccf-b9b9-717c2f827cb3"
+   ]
+  },
+  {
+   "id": "1ef7a919-a44e-4dcb-89c1-20a6be637216",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "question_number": 12,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "subductie",
+    "convergentie",
+    "slab pull",
+    "Grote Oceaan",
+    "vervorming aardkorst"
+   ],
+   "question_summary": "Het proces noemen dat sterke vervorming van de aardkorst rond de Grote Oceaan veroorzaakt.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-vraag12.png",
+   "question_text": "Gebruik bron 9. Aan de randen van de Grote Oceaan liggen delen van de aardkorst die sterk vervormd worden. 1p 12 Welk proces zorgt op deze plekken voor deze sterke vervorming?",
+   "context_block_ids": [
+    "9ddf8e86-24e6-482a-8d69-8a452b7b950f"
+   ]
+  },
+  {
+   "id": "6f5a4e33-5e70-49e5-848c-fb1f5fe38cef",
+   "exercise_id": "a5d2a8bb-02fe-4ab5-8b15-c9ab6f22e030",
+   "question_number": 13,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "hotspot",
+    "subductie",
+    "gebergtevorming",
+    "oceanische rug",
+    "kaart lezen"
+   ],
+   "question_summary": "Beweringen over vulkanisme, aardbevingen en gebergtevorming koppelen aan vier locaties op een kaart.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-vraag13.png",
+   "question_text": "Gebruik de bronnen 9 en 10. Op de kaart in bron 9 staan met de letters a tot en met d vier locaties aangegeven. Locatie a is Hawaii. In bron 10 staan acht beweringen over deze locaties. 3p 13 Noteer de letters a tot en met d onder elkaar op je antwoordblad. Schrijf achter elke letter de cijfers van de twee beweringen die daarbij horen.",
+   "context_block_ids": [
+    "9ddf8e86-24e6-482a-8d69-8a452b7b950f",
+    "b7a7d992-179d-4143-b931-9e5567744f6e"
+   ]
+  },
+  {
+   "id": "09839c47-230a-4120-9973-eefcdb0a38cd",
+   "exercise_id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "question_number": 14,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "stormvloed",
+    "springtij",
+    "opstuwing",
+    "Middellandse Zeegebied",
+    "hazard management"
+   ],
+   "question_summary": "In drie stappen het ontstaan van acqua alta in de Golf van Venetië beschrijven.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-vraag14.png",
+   "question_text": "Gebruik bron 11 en het kaartenkatern. Acqua alta in de Golf van Venetië ontstaat bij een combinatie van natuurlijke oorzaken. 3p 14 Beschrijf in drie stappen het ontstaan van acqua alta in de Golf van Venetië. Je beschrijving moet\n− twee natuurlijke oorzaken van hoogwater op zee bevatten;\n− een kenmerk van de vorm van de Adriatische Zee bevatten.",
+   "context_block_ids": [
+    "c35a0757-35c2-47b2-a3d6-8eb527a816eb",
+    "94ba077d-8b85-4574-bc59-ed283730b87a"
+   ]
+  },
+  {
+   "id": "84fed80a-bcc3-44b1-99f5-5ef019179bd6",
+   "exercise_id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "question_number": 15,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "zeespiegelstijging",
+    "bodemdaling",
+    "schaalniveau",
+    "klimaatverandering",
+    "Middellandse Zeegebied"
+   ],
+   "question_summary": "Oorzaken van relatieve en absolute zeespiegelstijging bij Venetië op verschillende schaalniveaus geven.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-vraag15.png",
+   "question_text": "Gebruik bron 11. Bij Venetië is sprake van absolute en relatieve zeespiegelstijging. Deze zeespiegelstijging heeft oorzaken op verschillende schaalniveaus. 2p 15 Geef voor Venetië een oorzaak van\n− de relatieve zeespiegelstijging op regionaal schaalniveau;\n− de absolute zeespiegelstijging op een hoger schaalniveau.",
+   "context_block_ids": [
+    "c35a0757-35c2-47b2-a3d6-8eb527a816eb"
+   ]
+  },
+  {
+   "id": "47072377-19ab-4558-8e8a-652ba15b292d",
+   "exercise_id": "50672e88-4e1c-49b3-838b-2cf373fdfa1b",
+   "question_number": 16,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    },
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "waterkering",
+    "belangen",
+    "dimensies",
+    "hazard management",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren dat bij het sluiten van de MOSE-kleppen belangen uit verschillende dimensies botsen.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-vraag16.png",
+   "question_text": "Gebruik de bronnen 11 en 12. Er is een terugkerende discussie over de vraag op welke hoogte van het zeewater de kleppen in de onderwaterpoorten gesloten moeten worden. 2p 16 Beredeneer dat in deze discussie belangen vanuit verschillende dimensies met elkaar botsen.",
+   "context_block_ids": [
+    "c35a0757-35c2-47b2-a3d6-8eb527a816eb",
+    "3ffd8109-547c-4be4-9c9a-d244e242576a"
+   ]
+  },
+  {
+   "id": "d48d1438-330b-4855-9d2f-3df4a80e2eba",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "question_number": 17,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "bauxiet",
+    "chemische verwering",
+    "tropisch klimaat",
+    "aardolie",
+    "passieve continentrand"
+   ],
+   "question_summary": "Aangeven waardoor in Suriname bauxiet en aardolie konden ontstaan.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-vraag17.png",
+   "question_text": "Gebruik het kaartenkatern. Suriname is rijk aan de natuurlijke hulpbronnen bauxiet en aardolie. 2p 17 Geef aan waardoor juist in Suriname\n− bauxiet kon ontstaan;\n− aardolie kon ontstaan.",
+   "context_block_ids": [
+    "dfa54984-b4b9-448a-9bb3-408b013c1d1c",
+    "075505d3-c0e9-4142-97af-524b7d524dee",
+    "56c2eea6-9a7f-4c09-9cdc-509d4d2be50d"
+   ]
+  },
+  {
+   "id": "30922f4f-fa10-4e29-95cb-c88cce11da4c",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "question_number": 18,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "landgrabbing",
+    "schaalniveau",
+    "goudwinning",
+    "multinationals",
+    "grondstoffen"
+   ],
+   "question_summary": "Aangeven dat bij de goudwinning in Suriname op twee schaalniveaus sprake is van landgrabbing.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-vraag18.png",
+   "question_text": "Gebruik de bronnen 13 en 14. Suriname is ook rijk aan goud. 2p 18 Geef aan dat bij de winning van goud in Suriname op twee verschillende schaalniveaus sprake is van landgrabbing.",
+   "context_block_ids": [
+    "f112b76a-6e1d-4519-a0d3-9f030ae7c6f0",
+    "bc62ef7c-9191-4161-b3c3-e850ab9aee9e"
+   ]
+  },
+  {
+   "id": "5a2d79a1-1d13-4ad3-9ea4-4acbeea99f56",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "question_number": 19,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "handelsbalans",
+    "grondstofafhankelijkheid",
+    "exportpakket",
+    "kwetsbaarheid",
+    "diagram lezen"
+   ],
+   "question_summary": "Aanwijzingen uit exportgegevens geven dat de handelsbalans van Suriname kwetsbaar is.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-vraag19.png",
+   "question_text": "Gebruik bron 14. De mijnbouw is voor Suriname van groot economisch belang. De handelsbalans van Suriname is echter kwetsbaar. 2p 19 Geef twee aanwijzingen uit de bron waaruit blijkt dat de handelsbalans van Suriname kwetsbaar is.",
+   "context_block_ids": [
+    "bc62ef7c-9191-4161-b3c3-e850ab9aee9e"
+   ]
+  },
+  {
+   "id": "87982867-8602-4e75-a3c1-d72129aec2dc",
+   "exercise_id": "7782c4e8-e57d-4954-91e8-f5462419a89c",
+   "question_number": 20,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "goudwinning",
+    "kwikvervuiling",
+    "informele sector",
+    "dimensies",
+    "multinationals"
+   ],
+   "question_summary": "Redenen uit drie dimensies geven waarom kleinschalige goudwinning schadelijker is dan grootschalige.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-vraag20.png",
+   "question_text": "Gebruik bron 13 en het kaartenkatern. De kleinschalige en traditionele goudwinning is voor Suriname schadelijker dan de grootschalige goudwinning door multinationals. 3p 20 Geef hiervoor drie redenen, elk vanuit een andere dimensie.",
+   "context_block_ids": [
+    "f112b76a-6e1d-4519-a0d3-9f030ae7c6f0",
+    "dfa54984-b4b9-448a-9bb3-408b013c1d1c"
+   ]
+  },
+  {
+   "id": "c6426427-b1fc-4757-b657-02f62d4d6feb",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "question_number": 21,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "sociale ongelijkheid",
+    "Gini-coëfficiënt",
+    "welvaart",
+    "politieke dimensie",
+    "diagram lezen"
+   ],
+   "question_summary": "Beoordelen of uitspraken over welvaart, sociale ongelijkheid en regeringen in Zuid-Amerika juist zijn.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-vraag21.png",
+   "question_text": "Gebruik de bronnen 15 en 16. Hieronder staan drie uitspraken. Uitspraak 1: in het land met de laagste welvaart is de sociale ongelijkheid het grootst. Uitspraak 2: in landen waar rechtse regeringen lang aan de macht geweest zijn, is de sociale ongelijkheid groter dan in landen waar linkse regeringen lang aan de macht geweest zijn. Uitspraak 3: het gemiddelde inkomen van het grootste Zuid-Amerikaanse land is ongeveer gelijk aan het gemiddelde van alle landen in de grafiek. 2p 21 Geef van elke uitspraak aan of die juist of onjuist is.",
+   "context_block_ids": [
+    "d94d4b32-e4b1-44d0-844e-73eff823d1ea",
+    "06279fe5-3158-4f74-91ea-09d99ccf82a5"
+   ]
+  },
+  {
+   "id": "e53b3e41-cbad-4514-a235-8f7ee44375bc",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "question_number": 22,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "politieke stabiliteit",
+    "beeldvorming",
+    "Venezuela",
+    "overzees departement",
+    "kaart lezen"
+   ],
+   "question_summary": "Het minst stabiele Zuid-Amerikaanse land noemen en verklaren waarom Frans-Guyana het meest stabiel is.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-vraag22.png",
+   "question_text": "Gebruik het kaartenkatern. Het beeld van Zuid-Amerika is in de loop van de tijd veranderd van een werelddeel met instabiele corrupte landen met een grote sociale ongelijkheid tot een werelddeel met politiek en economisch meer stabiele landen. 2p 22 Geef aan\n− welk Zuid-Amerikaans land de laatste jaren politiek en economisch het minst stabiel is;\n− waarom in Zuid-Amerika Frans-Guyana politiek en economisch het meest stabiel is.",
+   "context_block_ids": [
+    "8f38b1f0-53e8-4c75-aa6f-69a946078a18",
+    "a4537c92-47ad-4f6e-aee4-1fbad63a0f14"
+   ]
+  },
+  {
+   "id": "b8ded9f1-e27c-4f68-af29-36b179ff6a8e",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "question_number": 23,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "oligarchie",
+    "populisme",
+    "democratie",
+    "sociale polarisatie",
+    "toekomstscenario's"
+   ],
+   "question_summary": "Regeringsvormen koppelen aan politieke toekomstscenario's voor Zuid-Amerika.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-vraag23.png",
+   "question_text": "Gebruik bron 17. 1p 23 Noteer de letters van de toekomstscenario’s a, b en d op je antwoordblad. Schrijf achter elke letter de juiste regeringsvorm uit bron 17.",
+   "context_block_ids": [
+    "99b0d322-1ade-47fa-9ca2-468b0cfa287f"
+   ]
+  },
+  {
+   "id": "a98eabab-d9d6-4627-b33f-ab5b6a9aa821",
+   "exercise_id": "9ff3b059-bb84-4d57-a137-81029d44e1b2",
+   "question_number": 24,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "neoliberaal beleid",
+    "democratisering",
+    "dictatuur",
+    "toekomstscenario's",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren waarom het sociaal-economisch beleid sinds eind twintigste eeuw een dictatuur onwaarschijnlijk maakt.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-vraag24.png",
+   "question_text": "Gebruik bron 17. Het toekomstscenario ‘dictatuur’ is voor Zuid-Amerikaanse landen niet waarschijnlijk. 2p 24 Beredeneer dat het sociaal-economisch beleid dat veel Zuid-Amerikaanse landen eind twintigste eeuw zijn gaan voeren dit toekomstscenario niet waarschijnlijk maakt.",
+   "context_block_ids": [
+    "99b0d322-1ade-47fa-9ca2-468b0cfa287f"
+   ]
+  },
+  {
+   "id": "18596279-985f-4475-a9a1-cafc9124e928",
+   "exercise_id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "question_number": 25,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "waterbeheer",
+    "kanalisatie",
+    "Deltacommissie",
+    "Ruimte voor de Rivier",
+    "chronologie"
+   ],
+   "question_summary": "Begrippen uit het Nederlandse waterbeheer in chronologische volgorde zetten.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-vraag25.png",
+   "question_text": "Hieronder staan een jaartal en drie begrippen die te maken hebben met het waterbeheer in Nederland door de tijd heen. a 1995 b Tweede Deltacommissie c kanalisatie d Ruimte voor de Rivier 1p 25 Schrijf de letters van het jaartal en de drie begrippen in de juiste chronologische volgorde van vroeger naar later.",
+   "context_block_ids": []
+  },
+  {
+   "id": "c7d4a8f2-09ba-46f3-b1b2-d1c1dc7f4378",
+   "exercise_id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "question_number": 26,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "normalisatie",
+    "kribben",
+    "ijsdammen",
+    "stroomsnelheid",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waarom door de aanleg van kribben geen dijkdoorbraken door ijsdammen meer voorkwamen.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-vraag26.png",
+   "question_text": "Gebruik bron 18. Door de aanleg van kribben kwamen dijkdoorbraken als gevolg van ijsdammen niet meer voor. 2p 26 Leg dit uit. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "3b393069-6dac-418a-b849-3470fbad5ee9"
+   ]
+  },
+  {
+   "id": "cdb2f86a-00ba-4859-a5d0-a32e9784a074",
+   "exercise_id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "question_number": 27,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "kribverlaging",
+    "Ruimte voor de Rivier",
+    "piekafvoer",
+    "regenrivier",
+    "rivierafvoer"
+   ],
+   "question_summary": "De aanpassing van de kribben en twee oorzaken van de hoge winterafvoer van de Waal geven.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-vraag27.png",
+   "question_text": "De laatste decennia zijn de kribben in de Waal aangepast. Hierdoor is de overstromingskans in de winter − als de Waal veel water afvoert − kleiner geworden. 3p 27 Geef\n− de aanpassing die aan de kribben gedaan is om de overstromingskans te verkleinen;\n− twee oorzaken waardoor de Waal in de winter meer water afvoert dan in de andere seizoenen.",
+   "context_block_ids": [
+    "3b393069-6dac-418a-b849-3470fbad5ee9"
+   ]
+  },
+  {
+   "id": "7fde8bf9-62ba-4554-aa98-80b78b4a0b46",
+   "exercise_id": "6c335093-516c-41b1-a16a-353f2a02e46f",
+   "question_number": 28,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "uiterwaarden",
+    "natuurontwikkeling",
+    "nevengeulen",
+    "dimensie natuur",
+    "redeneren"
+   ],
+   "question_summary": "Vanuit de dimensie natuur beredeneren waarom op de Ewijkse Plaat geulen zijn gegraven in plaats van alles af te graven.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-vraag28.png",
+   "question_text": "Gebruik bron 19. Bij de herinrichting van de Ewijkse Plaat is gekozen niet het hele gebied af te graven, maar de herinrichting zo uit te voeren dat bij laagwater geulen droog komen te staan. 2p 28 Beredeneer vanuit de dimensie natuur waarom gekozen is niet de hele Ewijkse Plaat af te graven, maar in plaats daarvan geulen te graven.",
+   "context_block_ids": [
+    "5167c6e0-647d-44be-a26d-55e5c82754ad"
+   ]
+  },
+  {
+   "id": "dc01316f-9d05-4f73-9feb-a611d43e73bb",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "question_number": 29,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "suburbanisatie",
+    "babyboom",
+    "welvaartsstijging",
+    "automobiliteit",
+    "groeikernen"
+   ],
+   "question_summary": "De demografische en sociaaleconomische situatie beschrijven die rond 1970 grootschalige suburbanisatie veroorzaakte.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-vraag29.png",
+   "question_text": "Gebruik bron 20. De grootschalige suburbanisatie aan het einde van de jaren zestig en in de jaren zeventig werd veroorzaakt door de demografische en de sociaaleconomische situatie in Nederland in die periode. 2p 29 Geef een beschrijving van de demografische en de sociaaleconomische situatie in Nederland in die periode waardoor grootschalige suburbanisatie optrad.",
+   "context_block_ids": [
+    "853f13a0-0515-4ec0-916b-55bc14326e45"
+   ]
+  },
+  {
+   "id": "d235c6f0-d69d-42e6-8ee6-b17e47ea5ab3",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "question_number": 30,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "hoogbouw",
+    "suburbanisatie",
+    "woonwensen",
+    "stadsvernieuwing",
+    "woningtype"
+   ],
+   "question_summary": "Het woningtype van de jaren zeventig in de grote steden noemen en uitleggen waarom suburbanisatie doorging.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-vraag30.png",
+   "question_text": "In de jaren zeventig vond in de grote steden ondanks de leegloop toch grootschalige woningbouw plaats. Deze woningbouw voorkwam de suburbanisatie echter niet. 2p 30 Geef aan\n− welk woningtype in de jaren zeventig vooral in de grote steden gebouwd werd;\n− waarom deze woningbouw de suburbanisatie niet voorkwam.",
+   "context_block_ids": []
+  },
+  {
+   "id": "de7c9423-688c-4a5d-bb2a-16cd3631773b",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "question_number": 31,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "bloemkoolwijk",
+    "woonerf",
+    "fysiek-ruimtelijke structuur",
+    "leefbaarheid",
+    "kaart lezen"
+   ],
+   "question_summary": "Drie kenmerken geven van de fysiek-ruimtelijke structuur van bloemkoolwijken.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-vraag31.png",
+   "question_text": "Gebruik bron 21. Groeikernen bestaan voor een groot deel uit bloemkoolwijken. 2p 31 Geef drie kenmerken van de fysiek-ruimtelijke structuur van de woonomgeving van bloemkoolwijken.",
+   "context_block_ids": [
+    "bf140bc1-9714-498e-bfd2-98a0e6025a98"
+   ]
+  },
+  {
+   "id": "553d5ea8-5602-423a-9b49-1a3b9a9a092d",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "question_number": 32,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "vergrijzing",
+    "bloemkoolwijk",
+    "functionaliteit",
+    "gezinswoningen",
+    "leefbaarheid"
+   ],
+   "question_summary": "Aangeven waarom door vergrijzing de functionaliteit van bloemkoolwijken afneemt.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-vraag32.png",
+   "question_text": "1p 32 Geef aan waarom door vergrijzing de functionaliteit van bloemkoolwijken afneemt.",
+   "context_block_ids": [
+    "f19a2a2b-1a9d-4efa-9d83-791a19a25952",
+    "853f13a0-0515-4ec0-916b-55bc14326e45",
+    "bf140bc1-9714-498e-bfd2-98a0e6025a98"
+   ]
+  },
+  {
+   "id": "13d15664-84b1-46b1-b422-8961e59ce773",
+   "exercise_id": "9253a60e-2ac4-42f1-8806-0f5ad0138629",
+   "question_number": 33,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "vergrijzing",
+    "groeikernen",
+    "selectieve migratie",
+    "doorstroming",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren waarom bloemkoolwijken in groeikernen meer vergrijsd zijn dan in de grote steden.",
+   "question_image_url": "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-vraag33.png",
+   "question_text": "2p 33 Beredeneer waarom bloemkoolwijken in nieuwe groeikernen meer vergrijsd zijn dan bloemkoolwijken in de oorspronkelijke grote steden.",
+   "context_block_ids": [
+    "f19a2a2b-1a9d-4efa-9d83-791a19a25952",
+    "853f13a0-0515-4ec0-916b-55bc14326e45",
+    "bf140bc1-9714-498e-bfd2-98a0e6025a98"
+   ]
+  }
+ ]
+}
