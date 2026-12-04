@@ -24,8 +24,20 @@ import os
 import requests
 
 
-def upload_image(supabase_url, anon_key, bucket, local_path, remote_filename=None):
+CONTENT_TYPES = {".png": "image/png", ".webp": "image/webp",
+                 ".jpg": "image/jpeg", ".jpeg": "image/jpeg"}
+
+
+def content_type_for(path):
+    """Content-Type from the file extension; image/png for anything unknown
+    (the old fixed value, so existing .png callers behave exactly as before)."""
+    return CONTENT_TYPES.get(os.path.splitext(path)[1].lower(), "image/png")
+
+
+def upload_image(supabase_url, anon_key, bucket, local_path, remote_filename=None, content_type=None):
     """Upload a single local image file to a Supabase Storage bucket.
+    content_type defaults to the type that follows from the extension
+    (.png -> image/png, .webp -> image/webp; kaartenkatern maps are WebP).
     Returns (True, None) on success (HTTP 200 from the PUT), or
     (False, "sign"/"put", status_code, response_text) on failure.
     """
@@ -51,7 +63,7 @@ def upload_image(supabase_url, anon_key, bucket, local_path, remote_filename=Non
         img_bytes = f.read()
     put_headers = {
         "apikey": anon_key,
-        "Content-Type": "image/png",
+        "Content-Type": content_type or content_type_for(remote_filename),
     }
     r2 = requests.put(upload_url, headers=put_headers, data=img_bytes, timeout=60)
     if r2.status_code != 200:
