@@ -1,0 +1,595 @@
+{
+  "payload": {
+    "subject_name": "Aardrijkskunde",
+    "level": "VWO",
+    "source": "VWO Aardrijkskunde 2021-I",
+    "answers": [
+      {
+        "title": "Ontwikkeling en migratie in Afrika",
+        "question_number": 1,
+        "answer_text": "− bnp per inwoner / armoede / welvaart (economische dimensie)\n− levensverwachting / analfabetisme (sociaal-culturele dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "twee juiste indicatoren, elk vanuit een andere dimensie"
+          }
+        ],
+        "grading_note": "Alleen als twee indicatoren juist zijn, elk vanuit een andere dimensie, 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ontwikkeling-en-migratie-in-afrika-antw1.png"
+        ]
+      },
+      {
+        "title": "Ontwikkeling en migratie in Afrika",
+        "question_number": 2,
+        "answer_text": "uitspraak 1: juist\nuitspraak 2: juist\nuitspraak 3: onjuist",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "twee antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ontwikkeling-en-migratie-in-afrika-antw2.png"
+        ]
+      },
+      {
+        "title": "Ontwikkeling en migratie in Afrika",
+        "question_number": 3,
+        "answer_text": "• Uit het antwoord moet blijken dat (relatief) welvarende landen als Algerije/Egypte/Libië/Tunesië toch een negatief migratiesaldo hebben / minder welvarende landen als Angola/Centraal Afrikaanse Republiek/Tsjaad/Zuid-Sudan toch een positief migratiesaldo hebben\n• Juiste andere oorzaken zijn:\n− (burger)oorlogen\n− onderdrukking / vervolging van bepaalde bevolkingsgroepen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "(relatief) welvarende landen als Algerije/Egypte/Libië/Tunesië hebben toch een negatief migratiesaldo / minder welvarende landen als Angola/Centraal Afrikaanse Republiek/Tsjaad/Zuid-Sudan hebben toch een positief migratiesaldo"
+          },
+          {
+            "points": 1,
+            "description": "juiste andere oorzaak: (burger)oorlogen / onderdrukking / vervolging van bepaalde bevolkingsgroepen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ontwikkeling-en-migratie-in-afrika-antw3.png"
+        ]
+      },
+      {
+        "title": "Ontwikkeling en migratie in Afrika",
+        "question_number": 4,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• tijdens de eerste fase van economische ontwikkeling (juist) financiële mogelijkheden ontstaan om te emigreren\n• tijdens de fase die daarop volgt door meer werkgelegenheid / meer financiële mogelijkheden de emigratie afneemt (en immigratie toeneemt)\n• tijdens de laatste fase de economische ontwikkeling dusdanig gevorderd is dat een land een positief migratiesaldo krijgt",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "tijdens de eerste fase van economische ontwikkeling ontstaan (juist) financiële mogelijkheden om te emigreren"
+          },
+          {
+            "points": 1,
+            "description": "tijdens de fase die daarop volgt neemt door meer werkgelegenheid / meer financiële mogelijkheden de emigratie af (en immigratie toe)"
+          },
+          {
+            "points": 1,
+            "description": "tijdens de laatste fase is de economische ontwikkeling dusdanig gevorderd dat een land een positief migratiesaldo krijgt"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ontwikkeling-en-migratie-in-afrika-antw4.png"
+        ]
+      },
+      {
+        "title": "Ruimtelijke segregatie in Washington D.C.",
+        "question_number": 5,
+        "answer_text": "Uit de redenering moet blijken dat\n• Washington D.C. een politieke wereldstad / de hoofdstad van een van de machtigste landen ter wereld is\n• waardoor er veel banen voor hoogopgeleiden zijn in internationaal georiënteerde instellingen / ngo's (zoals ambassades en de Wereldbank)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Washington D.C. is een politieke wereldstad / de hoofdstad van een van de machtigste landen ter wereld"
+          },
+          {
+            "points": 1,
+            "description": "waardoor er veel banen voor hoogopgeleiden zijn in internationaal georiënteerde instellingen / ngo's (zoals ambassades en de Wereldbank)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ruimtelijke-segregatie-in-washington-d-c-antw5.png"
+        ]
+      },
+      {
+        "title": "Ruimtelijke segregatie in Washington D.C.",
+        "question_number": 6,
+        "answer_text": "• aziaten en hispanics\n• Voor migranten uit Azië en Latijns-Amerika is Los Angeles makkelijker te bereiken / ligt Los Angeles dichterbij dan Washington D.C. en New York",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "aziaten en hispanics"
+          },
+          {
+            "points": 1,
+            "description": "voor migranten uit Azië en Latijns-Amerika is Los Angeles makkelijker te bereiken / ligt Los Angeles dichterbij dan Washington D.C. en New York"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ruimtelijke-segregatie-in-washington-d-c-antw6.png"
+        ]
+      },
+      {
+        "title": "Ruimtelijke segregatie in Washington D.C.",
+        "question_number": 7,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• in het westen van Washington D.C. de wijken liggen met hoge inkomens en dat in die wijken weinig minderheden wonen\n• terwijl in het oosten van Washington D.C. de wijken liggen met lage inkomens en dat in die wijken juist overwegend minderheden wonen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "in het westen van Washington D.C. liggen de wijken met hoge inkomens en daar wonen weinig minderheden"
+          },
+          {
+            "points": 1,
+            "description": "in het oosten van Washington D.C. liggen de wijken met lage inkomens en daar wonen juist overwegend minderheden"
+          }
+        ],
+        "grading_note": "Voor een juiste beschrijving zonder het noemen van oosten en westen van Washington D.C. 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ruimtelijke-segregatie-in-washington-d-c-antw7.png"
+        ]
+      },
+      {
+        "title": "Ruimtelijke segregatie in Washington D.C.",
+        "question_number": 8,
+        "answer_text": "• Uit de omschrijving moet blijken dat een edge city een (nieuwe / hoogwaardige) stedelijke kern is die buiten de centrale stad is ontstaan\n• Juiste verschillen zijn:\n− Rosslyn ligt dichter bij het centrum van de stad dan veel andere edge cities in de Verenigde Staten.\n− Rosslyn is kleiner dan veel andere edge cities in de Verenigde Staten.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "een edge city is een (nieuwe / hoogwaardige) stedelijke kern die buiten de centrale stad is ontstaan"
+          },
+          {
+            "points": 1,
+            "description": "juist verschil: Rosslyn ligt dichter bij het centrum / is kleiner dan veel andere edge cities in de Verenigde Staten"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-ruimtelijke-segregatie-in-washington-d-c-antw8.png"
+        ]
+      },
+      {
+        "title": "De uitbarsting van Anak Krakatau",
+        "question_number": 9,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• ten zuid(westen) / voor de kust van Java en Sumatra subductie van de Indisch-Australische plaat onder de Chinese plaat plaatsvindt\n• waarbij de wegduikende / oceanische (Indische-Australische) plaat smelt en er magma omhoog komt",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "ten zuid(westen) / voor de kust van Java en Sumatra vindt subductie van de Indisch-Australische plaat onder de Chinese plaat plaats"
+          },
+          {
+            "points": 1,
+            "description": "waarbij de wegduikende / oceanische (Indische-Australische) plaat smelt en er magma omhoog komt"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-uitbarsting-van-anak-krakatau-antw9.png"
+        ]
+      },
+      {
+        "title": "De uitbarsting van Anak Krakatau",
+        "question_number": 10,
+        "answer_text": "Uit de uitleg moet blijken dat\n• Krakatau (in 1883) explosief uitbarstte (oorzaak)\n• waardoor de top van de vulkaan is weggeblazen (en een krater in de zeebodem gevormd werd) (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Krakatau (in 1883) barstte explosief uit (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor de top van de vulkaan is weggeblazen (en een krater in de zeebodem gevormd werd) (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-uitbarsting-van-anak-krakatau-antw10.png"
+        ]
+      },
+      {
+        "title": "De uitbarsting van Anak Krakatau",
+        "question_number": 11,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• door de vulkaanuitbarsting aardverschuivingen / modderstromen ontstonden\n• die in zee stortten en het zeewater in beweging brachten (en uiteindelijk een tsunami ontstond)\n• Uit het antwoord moet blijken dat de tsunami niet voorafgegaan werd door een zware aardbeving",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "door de vulkaanuitbarsting ontstonden aardverschuivingen / modderstromen"
+          },
+          {
+            "points": 1,
+            "description": "die in zee stortten en het zeewater in beweging brachten (en uiteindelijk een tsunami ontstond)"
+          },
+          {
+            "points": 1,
+            "description": "de tsunami werd niet voorafgegaan door een zware aardbeving"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-uitbarsting-van-anak-krakatau-antw11.png"
+        ]
+      },
+      {
+        "title": "De uitbarsting van Anak Krakatau",
+        "question_number": 12,
+        "answer_text": "Juiste gebiedskenmerken zijn:\n− In de regio Pandeglang is de kustvlakte breder / vlakker dan in de regio Serang (waardoor de tsunami verder landinwaarts kwam).\n− In de regio Pandeglang ligt een V-vormige baai waar het water extra hoog werd opgestuwd.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist gebiedskenmerk"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-uitbarsting-van-anak-krakatau-antw12.png"
+        ]
+      },
+      {
+        "title": "De Trans-Siberische spoorlijn",
+        "question_number": 13,
+        "answer_text": "• Trans-Mongolische Lijn\n• foto a",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Trans-Mongolische Lijn"
+          },
+          {
+            "points": 1,
+            "description": "foto a"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-trans-siberische-spoorlijn-antw13.png"
+        ]
+      },
+      {
+        "title": "De Trans-Siberische spoorlijn",
+        "question_number": 14,
+        "answer_text": "a - Chabarovsk\nb - Omsk\nc - Ulan Ude\nd - Moskou",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "vier antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "drie of twee antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-trans-siberische-spoorlijn-antw14.png"
+        ]
+      },
+      {
+        "title": "De Trans-Siberische spoorlijn",
+        "question_number": 15,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• op de plek van het Bajkalmeer de Euraziatische plaat uit elkaar wordt getrokken\n• en daar een langgerekt en diep weggezakt deel (een slenk / rift-vallei) ontstaan is (dat zich met water heeft gevuld)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "op de plek van het Bajkalmeer wordt de Euraziatische plaat uit elkaar getrokken"
+          },
+          {
+            "points": 1,
+            "description": "en daar is een langgerekt en diep weggezakt deel (een slenk / rift-vallei) ontstaan (dat zich met water heeft gevuld)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-trans-siberische-spoorlijn-antw15.png"
+        ]
+      },
+      {
+        "title": "De Trans-Siberische spoorlijn",
+        "question_number": 16,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• boven het vasteland van Azië in de winter een hogedrukgebied ligt\n• en Vladivostok te maken krijgt met (aflandige) koude winden uit het noorden / de matigende invloed van (de relatief warme winden van) zee zeer beperkt is",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "boven het vasteland van Azië ligt in de winter een hogedrukgebied"
+          },
+          {
+            "points": 1,
+            "description": "Vladivostok krijgt te maken met (aflandige) koude winden uit het noorden / de matigende invloed van (de relatief warme winden van) zee is zeer beperkt"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-trans-siberische-spoorlijn-antw16.png"
+        ]
+      },
+      {
+        "title": "Een geografisch beeld van Zuid-Amerika",
+        "question_number": 17,
+        "answer_text": "• gini-coëfficiënt / lorenzcurve\n• Juiste gemeenschappelijk kenmerken vanuit de economische dimensie zijn:\n− Veel Zuid-Amerikaanse landen zijn middeninkomenslanden.\n− In veel Zuid-Amerikaanse landen is het economisch belang van de mijnbouw / landbouw groot.\n• Juiste landen zijn:\n− Guyana\n− Suriname\n− Frans Guyana",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "gini-coëfficiënt / lorenzcurve"
+          },
+          {
+            "points": 1,
+            "description": "juist gemeenschappelijk kenmerk vanuit de economische dimensie"
+          },
+          {
+            "points": 1,
+            "description": "twee juiste landen (Guyana / Suriname / Frans Guyana)"
+          }
+        ],
+        "grading_note": "Het scorepunt alleen toekennen als twee landen juist genoemd zijn.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-een-geografisch-beeld-van-zuid-amerika-antw17.png"
+        ]
+      },
+      {
+        "title": "Een geografisch beeld van Zuid-Amerika",
+        "question_number": 18,
+        "answer_text": "• ommuurde woonwijken / gated community's en sloppenwijken / favela's\n• Uit het antwoord moet blijken dat in de landbouw grote verschillen bestaan tussen (buitenlandse) landbouwbedrijven / grootgrondbezitters / latifundia (cashcrops) tegenover kleine zelfvoorzienende boeren (foodcrops)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "ommuurde woonwijken / gated community's en sloppenwijken / favela's"
+          },
+          {
+            "points": 1,
+            "description": "in de landbouw bestaan grote verschillen tussen (buitenlandse) landbouwbedrijven / grootgrondbezitters / latifundia (cashcrops) tegenover kleine zelfvoorzienende boeren (foodcrops)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-een-geografisch-beeld-van-zuid-amerika-antw18.png"
+        ]
+      },
+      {
+        "title": "Een geografisch beeld van Zuid-Amerika",
+        "question_number": 19,
+        "answer_text": "• Juiste kenmerken waaruit blijkt dat de mogelijkheden om tot verdere ontwikkeling te komen gunstig zijn:\n− Veel Zuid-Amerikaanse landen hebben de demografische transitie doorlopen / een gunstige bevolkingsopbouw gekregen. (sociaal-culturele dimensie)\n− De relatieve ligging van de landen in (het westen van) Zuid-Amerika is door global shift / het verschuiven van het mondiale economische zwaartepunt verbeterd. (economische dimensie)\n− Veel landen in Zuid-Amerika zijn rijk aan natuurlijke hulpbronnen / hebben omvangrijke aardolievoorraden. (dimensie natuur)\n− Veel landen in Zuid-Amerika hebben al langere tijd stabiele regeringen. (politieke dimensie)\n• Juiste belemmeringen zijn:\n− Een aantal landen in Zuid-Amerika heeft te maken met instabiele regeringen / corruptie / bureaucratie / geweld. (politieke dimensie)\n− In veel landen in Zuid-Amerika is de economische ongelijkheid tussen bevolkingsgroepen groot. (economische dimensie)\n− In veel landen in Zuid-Amerika bestaat ongelijkheid op basis van etniciteit. (sociaal-culturele dimensie)",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "juiste kenmerken waaruit blijkt dat de mogelijkheden om tot verdere ontwikkeling te komen gunstig zijn (per juist kenmerk 1)"
+          },
+          {
+            "points": 1,
+            "description": "juiste belemmering (vanuit een andere dimensie dan de antwoorden bij de eerste twee deelscores)"
+          }
+        ],
+        "grading_note": "Aan een juist kenmerk 1 scorepunt toekennen.\nDe derde deelscore (de belemmering) dient alleen gegeven te worden als het antwoord een andere dimensie vertegenwoordigt dan de antwoorden bij de eerste twee deelscores.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-een-geografisch-beeld-van-zuid-amerika-antw19.png"
+        ]
+      },
+      {
+        "title": "De fysische geografie van Zuid-Amerika",
+        "question_number": 20,
+        "answer_text": "actieve continentrand: a, b, f\npassieve continentrand: c, d, e",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "zes antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "vijf of vier antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-fysische-geografie-van-zuid-amerika-antw20.png"
+        ]
+      },
+      {
+        "title": "De fysische geografie van Zuid-Amerika",
+        "question_number": 21,
+        "answer_text": "Juiste oorzaken zijn:\n− Het Andesgebergte heeft meer hoogteverschil dan de hooglanden van Brazilië en Guyana.\n− In het Andesgebergte ontspringen meer zijrivieren van de Amazone dan in de hooglanden van Brazilië en Guyana.\n− Het Andesgebergte is een jonger gebergte dan de hooglanden van Brazilië en Guyana.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-fysische-geografie-van-zuid-amerika-antw21.png"
+        ]
+      },
+      {
+        "title": "De fysische geografie van Zuid-Amerika",
+        "question_number": 22,
+        "answer_text": "• Uit het antwoord moet blijken dat op deze breedte / zo dicht bij de evenaar in het algemeen veel neerslag valt / een lagedrukgebied ligt / de ITCZ ligt (en er dus geen (half)woestijnen liggen)\nEen juiste beschrijving moet onderstaande drie stappen bevatten:\n• De overheersende windrichting in de Sechura is vanuit het (zuid)oosten\n• De Sechura ligt (dus) aan de lijzijde van het Andesgebergte (en heeft te maken met dalende / opwarmende luchtstromen / weinig neerslag)\n• Langs de kust bij de Sechura stroomt een koude zeestroom / de Peru-stroom / de Humboldt-stroom (waarboven een dalende luchtstroom ontstaat / de lucht niet opstijgt / weinig neerslag ontstaat)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "op deze breedte / zo dicht bij de evenaar valt in het algemeen veel neerslag / ligt een lagedrukgebied / ligt de ITCZ (en liggen er dus geen (half)woestijnen)"
+          },
+          {
+            "points": 1,
+            "description": "de overheersende windrichting in de Sechura is vanuit het (zuid)oosten"
+          },
+          {
+            "points": 1,
+            "description": "de Sechura ligt (dus) aan de lijzijde van het Andesgebergte (en heeft te maken met dalende / opwarmende luchtstromen / weinig neerslag)"
+          },
+          {
+            "points": 1,
+            "description": "langs de kust bij de Sechura stroomt een koude zeestroom / de Peru-stroom / de Humboldt-stroom (waarboven een dalende luchtstroom ontstaat / de lucht niet opstijgt / weinig neerslag ontstaat)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-fysische-geografie-van-zuid-amerika-antw22.png"
+        ]
+      },
+      {
+        "title": "Herstructurering in Zaandam",
+        "question_number": 23,
+        "answer_text": "Uit het antwoord moet blijken dat door de stedelijke ontwikkelingen in Zaandam / langs de Zaan een nog groter / aaneengesloten grootstedelijk gebied / een agglomeratie ontstaat.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "door de stedelijke ontwikkelingen in Zaandam / langs de Zaan ontstaat een nog groter / aaneengesloten grootstedelijk gebied / een agglomeratie"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-herstructurering-in-zaandam-antw23.png"
+        ]
+      },
+      {
+        "title": "Herstructurering in Zaandam",
+        "question_number": 24,
+        "answer_text": "Een juiste redenering is:\n• Door de gestegen huizenprijzen in Amsterdam groeit het aantal rijkere mensen / gezinnen die op zoek zijn naar betaalbare woonruimte in de gemeente Zaanstad / in de nabijheid van Amsterdam\n• zodat in de gemeente Zaanstad het voorzieningenniveau / de belastinginkomsten op peil kan houden / verhogen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "door de gestegen huizenprijzen in Amsterdam groeit het aantal rijkere mensen / gezinnen die op zoek zijn naar betaalbare woonruimte in de gemeente Zaanstad / in de nabijheid van Amsterdam"
+          },
+          {
+            "points": 1,
+            "description": "zodat in de gemeente Zaanstad het voorzieningenniveau / de belastinginkomsten op peil kan houden / verhogen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-herstructurering-in-zaandam-antw24.png"
+        ]
+      },
+      {
+        "title": "Herstructurering in Zaandam",
+        "question_number": 25,
+        "answer_text": "• Juiste antwoorden op lokaal schaalniveau zijn:\n− Het Hembrugterrein bestaat uit een verzameling van oude industriegebouwen.\n− Het Hembrugterrein is een groen / bebost terrein.\n− Het Hembrugterrein ligt (op een gunstige plek) aan het water (waar meerdere waterwegen samenkomen).\n• Juiste antwoorden op regionaal schaalniveau zijn:\n− Het Hembrugterrein ligt dicht bij het (vernieuwde) centrum van Zaandam.\n− Het Hembrugterrein ligt relatief dicht bij Amsterdam",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist antwoord op lokaal schaalniveau"
+          },
+          {
+            "points": 1,
+            "description": "juist antwoord op regionaal schaalniveau"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-herstructurering-in-zaandam-antw25.png"
+        ]
+      },
+      {
+        "title": "Herstructurering in Zaandam",
+        "question_number": 26,
+        "answer_text": "• Uit het antwoord moet blijken dat er (in de nabijheid / omgeving van Poelenburg) steeds minder werk is voor lager opgeleiden (zodat een toekomstscenario waarbij in Poelenburg veel lager opgeleiden wonen en de werkloosheid laag is onwaarschijnlijk is)\nEen juiste argumentatie bij toekomstscenario a is:\n• De creatieve sector op het Hembrugterrein biedt dan wel werkgelegenheid aan hoger opgeleiden maar zij gaan niet in Poelenburg wonen\n• zodat de (huidige) sociaaleconomische bewonerssamenstelling in Poelenburg niet verandert\nof\nEen juiste argumentatie bij toekomstscenario d is:\n• De creatieve sector op het Hembrugterrein biedt werkgelegenheid aan hoger opgeleiden die in (de nabijgelegen wijk) Poelenburg gaan wonen\n• die de huidige (lager opgeleide) bewoners verdringen (en de sociaaleconomische bewonerssamenstelling in Poelenburg verandert)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "er is (in de nabijheid / omgeving van Poelenburg) steeds minder werk voor lager opgeleiden"
+          },
+          {
+            "points": 1,
+            "description": "scenario a: de creatieve sector biedt wel werkgelegenheid aan hoger opgeleiden maar zij gaan niet in Poelenburg wonen / scenario d: de creatieve sector biedt werkgelegenheid aan hoger opgeleiden die in (de nabijgelegen wijk) Poelenburg gaan wonen"
+          },
+          {
+            "points": 1,
+            "description": "scenario a: zodat de (huidige) sociaaleconomische bewonerssamenstelling in Poelenburg niet verandert / scenario d: die de huidige (lager opgeleide) bewoners verdringen (en de sociaaleconomische bewonerssamenstelling verandert)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-herstructurering-in-zaandam-antw26.png"
+        ]
+      },
+      {
+        "title": "De hoogwatergeul bij Heesselt en Varik",
+        "question_number": 27,
+        "answer_text": "• Juiste antwoorden zijn:\n− De vaarroute werd door het afsnijden van de meander verkort / verbeterd.\n− Door het graven van deze geul werd de afvoercapaciteit van de Maas verbeterd.\n• Juiste antwoorden zijn:\n− Hoogwatergeulen zorgen (bij hoge waterstanden) voor een verlaging van de waterstand in de hoofdgeul.\n− Hoogwatergeulen dragen bij aan hogere ecologische / recreatieve waarden.\n• altijd 1 scorepunt toekennen\nUit het antwoord moet blijken dat de aanleg van geulen de vertragingstijd verkort",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist antwoord: de vaarroute werd verkort / verbeterd / de afvoercapaciteit van de Maas werd verbeterd"
+          },
+          {
+            "points": 1,
+            "description": "juist antwoord: verlaging van de waterstand in de hoofdgeul / hogere ecologische / recreatieve waarden"
+          },
+          {
+            "points": 1,
+            "description": "altijd 1 scorepunt toekennen (de aanleg van geulen verkort de vertragingstijd)"
+          }
+        ],
+        "grading_note": "Voor de derde deelscore altijd 1 scorepunt toekennen.\nToelichting: Binnen de geografie bestaat in de context van de vraag geen eenduidige definitie van het begrip vertragingstijd.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-hoogwatergeul-bij-heesselt-en-varik-antw27.png"
+        ]
+      },
+      {
+        "title": "De hoogwatergeul bij Heesselt en Varik",
+        "question_number": 28,
+        "answer_text": "• Heerewaarden en Rossum\n• Uit het antwoord moet blijken dat deze twee plaatsen (in tegenstelling tot Tiel en Dreumel) tussen de inlaat en de uitlaat van de hoogwatergeul liggen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Heerewaarden en Rossum"
+          },
+          {
+            "points": 1,
+            "description": "deze twee plaatsen liggen (in tegenstelling tot Tiel en Dreumel) tussen de inlaat en de uitlaat van de hoogwatergeul"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-hoogwatergeul-bij-heesselt-en-varik-antw28.png"
+        ]
+      },
+      {
+        "title": "De hoogwatergeul bij Heesselt en Varik",
+        "question_number": 29,
+        "answer_text": "Uit de uitleg moet blijken dat\n• stroomopwaarts al water wordt vastgehouden / opgeslagen / ruimte voor de rivier is gemaakt (oorzaak)\n• waardoor piekafvoeren / hoge waterstanden bij Heesselt en Varik minder vaak voorkomen (en het overstromingsrisico dus afgenomen is) (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "stroomopwaarts wordt al water vastgehouden / opgeslagen / is ruimte voor de rivier gemaakt (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor piekafvoeren / hoge waterstanden bij Heesselt en Varik minder vaak voorkomen (en het overstromingsrisico dus afgenomen is) (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-hoogwatergeul-bij-heesselt-en-varik-antw29.png"
+        ]
+      },
+      {
+        "title": "De hoogwatergeul bij Heesselt en Varik",
+        "question_number": 30,
+        "answer_text": "Uit de uitleg moet blijken dat\n• Heesselt en Varik bij een doorbraak van de dijk bij de hoogwatergeul in een klein gebied helemaal omsloten door water zouden komen te liggen (oorzaak)\n• waardoor het gebied snel zou vollopen / de inwoners van Heesselt en Varik niet snel genoeg geëvacueerd zouden kunnen worden (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Heesselt en Varik zouden bij een doorbraak van de dijk bij de hoogwatergeul in een klein gebied helemaal omsloten door water komen te liggen (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor het gebied snel zou vollopen / de inwoners niet snel genoeg geëvacueerd zouden kunnen worden (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-i-de-hoogwatergeul-bij-heesselt-en-varik-antw30.png"
+        ]
+      }
+    ]
+  }
+}
