@@ -1,0 +1,591 @@
+{
+  "payload": {
+    "subject_name": "Aardrijkskunde",
+    "level": "VWO",
+    "source": "VWO Aardrijkskunde 2021-II",
+    "answers": [
+      {
+        "title": "Een wereld vol unicorns",
+        "question_number": 1,
+        "answer_text": "Juiste oorzaken zijn:\n− De mondiale welvaart / consumptie / koopkracht is (sinds de twintigste eeuw) toegenomen. (economische dimensie)\n− Unicorns verkopen (veelal) diensten die door internet / tijdruimtecompressie een groot bereik hebben. (economische dimensie)\n− De wereldbevolking is (sinds de twintigste eeuw) gestegen (en dus wordt er ook meer geconsumeerd). (sociaal-culturele dimensie)\n− De mondiale markt is tegenwoordig meer opengesteld. / Door handelsverdragen is vrijhandel ontstaan. (politieke dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste reden"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste reden, vanuit een andere dimensie"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-een-wereld-vol-unicorns-antw1.png"
+        ]
+      },
+      {
+        "title": "Een wereld vol unicorns",
+        "question_number": 2,
+        "answer_text": "Uit het antwoord moet blijken dat de oppervlakte van landen een maat is voor de totale waarde van de unicorns / hoe groter een land afgebeeld is des te groter de totale waarde van de unicorns.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de oppervlakte van landen is een maat voor de totale waarde van de unicorns / hoe groter een land afgebeeld is des te groter de totale waarde van de unicorns"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-een-wereld-vol-unicorns-antw2.png"
+        ]
+      },
+      {
+        "title": "Een wereld vol unicorns",
+        "question_number": 3,
+        "answer_text": "Een juiste redenering is:\n• In India en Singapore is, in tegenstelling tot in Rusland en Japan, de voertaal Engels\n• zodat het voor ondernemers uit deze landen makkelijker is zich in een mondiaal (en digitaal) georiënteerde ICT-markt te begeven (waarin Engels de voertaal is)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "in India en Singapore is, in tegenstelling tot in Rusland en Japan, de voertaal Engels"
+          },
+          {
+            "points": 1,
+            "description": "zodat het voor ondernemers uit deze landen makkelijker is zich in een mondiaal (en digitaal) georiënteerde ICT-markt te begeven (waarin Engels de voertaal is)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-een-wereld-vol-unicorns-antw3.png"
+        ]
+      },
+      {
+        "title": "Een wereld vol unicorns",
+        "question_number": 4,
+        "answer_text": "Een juiste redenering is:\n• De Verenigde Staten hebben ten opzichte van China een economische voorsprong / al decennialang een (economische en politieke) dominante / hegemoniale positie in de wereld (en zijn dus meer mondiaal georiënteerd)\n• terwijl Chinese bedrijven actief zijn in een relatief afgeschermde / gecontroleerde markt / pas relatief recent groeien (en vooralsnog vooral op nationale schaal actief zijn)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de Verenigde Staten hebben ten opzichte van China een economische voorsprong / al decennialang een (economische en politieke) dominante / hegemoniale positie in de wereld (en zijn dus meer mondiaal georiënteerd)"
+          },
+          {
+            "points": 1,
+            "description": "terwijl Chinese bedrijven actief zijn in een relatief afgeschermde / gecontroleerde markt / pas relatief recent groeien (en vooralsnog vooral op nationale schaal actief zijn)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-een-wereld-vol-unicorns-antw4.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 5,
+        "answer_text": "• Juiste argumenten om Groenland vanuit geologisch oogpunt bij Noord-Amerika in te delen zijn:\n− Groenland ligt (net als Noord-Amerika) op de Amerikaanse plaat.\n− Groenland maakt (net als Noord-Amerika) onderdeel uit van het Canadese schild.\n• Juiste argumenten om Groenland vanuit sociaalgeografisch oogpunt bij Europa in te delen zijn:\n− Groenland is economisch gezien meer gericht op / afhankelijk van Europa.\n− Groenland hoort bij het (in Europa gelegen) Koninkrijk Denemarken.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist argument om Groenland vanuit geologisch oogpunt bij Noord-Amerika in te delen"
+          },
+          {
+            "points": 1,
+            "description": "juist argument om Groenland vanuit sociaalgeografisch oogpunt bij Europa in te delen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw5.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 6,
+        "answer_text": "uitspraak 1: onjuist\nuitspraak 2: juist\nuitspraak 3: juist",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "twee antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw6.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 7,
+        "answer_text": "• Uit het antwoord moet blijken dat boven de (koude) ijskap (bijna) altijd een hogedrukgebied ligt / de lucht niet kan stijgen / de lucht (bijna) altijd daalt\nUit de beschrijving moet blijken dat\n• vochtige lucht vanaf zee tegen de gebergtes in de kustgebieden / tegen de randen van het eiland botst\n• waarbij de (vochtige) lucht wordt gedwongen te stijgen en condenseert",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "boven de (koude) ijskap ligt (bijna) altijd een hogedrukgebied / kan de lucht niet stijgen / daalt de lucht (bijna) altijd"
+          },
+          {
+            "points": 1,
+            "description": "vochtige lucht vanaf zee botst tegen de gebergtes in de kustgebieden / tegen de randen van het eiland"
+          },
+          {
+            "points": 1,
+            "description": "waarbij de (vochtige) lucht wordt gedwongen te stijgen en condenseert"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw7.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 8,
+        "answer_text": "• a - De kustgebieden van Groenland staan onder de matigende invloed van zee\n• b - Het westen van Groenland is warmer dan het oosten\n• c - Voor de westkust van Groenland ligt een (relatief) warme zeestroom",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "a - De kustgebieden van Groenland staan onder de matigende invloed van zee"
+          },
+          {
+            "points": 1,
+            "description": "b - Het westen van Groenland is warmer dan het oosten"
+          },
+          {
+            "points": 1,
+            "description": "c - Voor de westkust van Groenland ligt een (relatief) warme zeestroom"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw8.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 9,
+        "answer_text": "Uit het antwoord moet blijken dat\n• Groenland vooral laagwaardige / onbewerkte producten / producten met een geringe toegevoegde waarde exporteert\n• en dat Groenland voor een moderne levensstijl (die de Groenlanders nastreven) duurdere (eind)producten importeert",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Groenland exporteert vooral laagwaardige / onbewerkte producten / producten met een geringe toegevoegde waarde"
+          },
+          {
+            "points": 1,
+            "description": "Groenland importeert voor een moderne levensstijl (die de Groenlanders nastreven) duurdere (eind)producten"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw9.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 10,
+        "answer_text": "Uit de redenering moet blijken dat:\n• Groenland door het verdwijnen van het ijs / door het smelten van de ijskap / door klimaatverandering steeds toegankelijker wordt (dimensie natuur)\n• zodat het winnen van olie / van natuurlijke hulpbronnen / van grondstoffen rendabel wordt / de wateren rondom de Noordpool steeds beter bevaarbaar worden (economische dimensie)\n• en dat grootmachten controle willen hebben / invloed willen uitoefenen op het (door de verbeterde toegankelijkheid) gunstig gelegen Groenland (politieke dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Groenland wordt door het verdwijnen van het ijs / het smelten van de ijskap / klimaatverandering steeds toegankelijker (dimensie natuur)"
+          },
+          {
+            "points": 1,
+            "description": "zodat het winnen van olie / natuurlijke hulpbronnen / grondstoffen rendabel wordt / de wateren rondom de Noordpool steeds beter bevaarbaar worden (economische dimensie)"
+          },
+          {
+            "points": 1,
+            "description": "grootmachten willen controle hebben / invloed uitoefenen op het (door de verbeterde toegankelijkheid) gunstig gelegen Groenland (politieke dimensie)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw10.png"
+        ]
+      },
+      {
+        "title": "Groenland",
+        "question_number": 11,
+        "answer_text": "Een juiste argumentatie tegen onafhankelijkheid is:\n• Groenland is een groot land met slechts 56.000 / weinig inwoners\n• zodat het inrichten van een staat met een volledig functionerend overheidssysteem (defensie, politie, justitie) lastig is",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Groenland is een groot land met slechts 56.000 / weinig inwoners"
+          },
+          {
+            "points": 1,
+            "description": "zodat het inrichten van een staat met een volledig functionerend overheidssysteem (defensie, politie, justitie) lastig is"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-groenland-antw11.png"
+        ]
+      },
+      {
+        "title": "Geografische Kos(t)",
+        "question_number": 12,
+        "answer_text": "• Afrikaanse plaat en de Anatolische / Grieks-Turkse plaat\n• Juiste antwoorden zijn:\n− Anatolische en Euraziatische plaat (Noord-Anatolische breuklijn)\n− Anatolische plaat en Arabische plaat (Oost-Anatolische breuklijn)\n− Afrikaanse plaat en Arabische plaat (Dode Zee-breuk)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Afrikaanse plaat en de Anatolische / Grieks-Turkse plaat"
+          },
+          {
+            "points": 1,
+            "description": "juist antwoord: Anatolische en Euraziatische plaat / Anatolische plaat en Arabische plaat / Afrikaanse plaat en Arabische plaat"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-geografische-kos-t-antw12.png"
+        ]
+      },
+      {
+        "title": "Geografische Kos(t)",
+        "question_number": 13,
+        "answer_text": "• De subductiezone verplaatst zich zuidwaarts / richting Afrika\nUit de beschrijving moet blijken dat\n• de actieve eilandenboog (waar Kos deel van uitmaakt) op de plek ligt waar de onderduikende plaat diep genoeg is weggedoken om te smelten (en er magma omhoog komt)\n• en dat de eilandenboog uit het Mioceen tegenwoordig niet meer actief is, doordat deze te ver van de subductiezone af is komen te liggen (en er dus geen magma omhoog komt)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de subductiezone verplaatst zich zuidwaarts / richting Afrika"
+          },
+          {
+            "points": 1,
+            "description": "de actieve eilandenboog (waar Kos deel van uitmaakt) ligt op de plek waar de onderduikende plaat diep genoeg is weggedoken om te smelten (en er magma omhoog komt)"
+          },
+          {
+            "points": 1,
+            "description": "de eilandenboog uit het Mioceen is tegenwoordig niet meer actief, doordat deze te ver van de subductiezone af is komen te liggen (en er dus geen magma omhoog komt)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-geografische-kos-t-antw13.png"
+        ]
+      },
+      {
+        "title": "Geografische Kos(t)",
+        "question_number": 14,
+        "answer_text": "Juiste oorzaken zijn:\n− Op kleine eilanden / Kos zijn geen gebieden waar (in de zomer) wel veel neerslag valt om water vandaan te halen.\n− Op kleine eilanden / Kos zijn geen grote rivieren.\n− Op kleine eilanden / Kos is de voorraad zoet grondwater beperkt.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-geografische-kos-t-antw14.png"
+        ]
+      },
+      {
+        "title": "Geografische Kos(t)",
+        "question_number": 15,
+        "answer_text": "Uit de uitleg moet blijken dat\n• de bodem bij mediterrane tuinbouw (in tegenstelling tot bij akkerbouw) in de regentijd / de natte wintermaanden (grotendeels) door wortels wordt vastgehouden / door het gebladerte beschermd wordt (oorzaak)\n• waardoor bodemerosie (door afstromend water en/of wind) op de hellingen beter wordt tegengegaan (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de bodem wordt bij mediterrane tuinbouw (in tegenstelling tot bij akkerbouw) in de regentijd / de natte wintermaanden (grotendeels) door wortels vastgehouden / door het gebladerte beschermd (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor bodemerosie (door afstromend water en/of wind) op de hellingen beter wordt tegengegaan (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-geografische-kos-t-antw15.png"
+        ]
+      },
+      {
+        "title": "Zuid-Amerika en twee andere ontwikkelingsregio's",
+        "question_number": 16,
+        "answer_text": "• Een juist gegeven uit bron 9 is: in Zuid-Amerika is het geboortecijfer / geboorteoverschot lager dan in Zuid-Azië en Sub-Sahara Afrika\n• Een juist gegeven uit bron 10 is: in Zuid-Amerika is het percentage kinderen lager dan in Zuid-Azië en Sub-Sahara Afrika",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "bron 9: in Zuid-Amerika is het geboortecijfer / geboorteoverschot lager dan in Zuid-Azië en Sub-Sahara Afrika"
+          },
+          {
+            "points": 1,
+            "description": "bron 10: in Zuid-Amerika is het percentage kinderen lager dan in Zuid-Azië en Sub-Sahara Afrika"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-zuid-amerika-en-twee-andere-ontwikkelingsregio-s-antw16.png"
+        ]
+      },
+      {
+        "title": "Zuid-Amerika en twee andere ontwikkelingsregio's",
+        "question_number": 17,
+        "answer_text": "Juiste oorzaken zijn:\n− De welvaart / economie is in Zuid-Amerikaanse landen verbeterd (waardoor de geboortecijfers zijn gedaald) (economische dimensie)\n− Veel regeringen in Zuid-Amerikaanse landen hebben een beleid van gezinsplanning gevoerd (waardoor de geboortecijfers zijn gedaald) (politieke dimensie)\n− Verstedelijking heeft geleid tot dalende geboortecijfers (sociaal-culturele dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-zuid-amerika-en-twee-andere-ontwikkelingsregio-s-antw17.png"
+        ]
+      },
+      {
+        "title": "Zuid-Amerika en twee andere ontwikkelingsregio's",
+        "question_number": 18,
+        "answer_text": "Een juiste redenering is:\n• Zuid-Amerika werd (op enkele landen na), in tegenstelling tot Sub-Sahara Afrika, gekoloniseerd door slechts twee landen (Spanje en Portugal)\n• zodat in veel Zuid-Amerikaanse landen dezelfde taal gesproken wordt / vergelijkbare sociale / culturele / politieke structuren bestaan (en interne relaties eenvoudiger tot stand komen)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Zuid-Amerika werd (op enkele landen na), in tegenstelling tot Sub-Sahara Afrika, gekoloniseerd door slechts twee landen (Spanje en Portugal)"
+          },
+          {
+            "points": 1,
+            "description": "zodat in veel Zuid-Amerikaanse landen dezelfde taal gesproken wordt / vergelijkbare sociale / culturele / politieke structuren bestaan (en interne relaties eenvoudiger tot stand komen)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-zuid-amerika-en-twee-andere-ontwikkelingsregio-s-antw18.png"
+        ]
+      },
+      {
+        "title": "Zuid-Amerika en twee andere ontwikkelingsregio's",
+        "question_number": 19,
+        "answer_text": "• Een juist antwoord is: bij oligarchische systemen ontstaan grote sociale / economische verschillen tussen de elite en het volk\n• Een juist antwoord is: populistische leiders stellen de eigen natie / het eigen volk (die door globalisering naar de achtergrond is verdrongen) weer centraal",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "bij oligarchische systemen ontstaan grote sociale / economische verschillen tussen de elite en het volk"
+          },
+          {
+            "points": 1,
+            "description": "populistische leiders stellen de eigen natie / het eigen volk (die door globalisering naar de achtergrond is verdrongen) weer centraal"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-zuid-amerika-en-twee-andere-ontwikkelingsregio-s-antw19.png"
+        ]
+      },
+      {
+        "title": "De Aconcagua, de hoogste berg van de Andes",
+        "question_number": 20,
+        "answer_text": "Een juiste uitleg is:\n• het Zuid-Amerikaanse continent begon (door het losbreken van Afrika / opbreken van Gondwanaland) zo'n 135 miljoen jaar geleden naar het westen te bewegen (oorzaak)\n• waardoor de westkant van het Zuid-Amerikaanse continent over (de zwaardere) oceanische korst werd geduwd (en er een actieve continentrand ontstond) (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "het Zuid-Amerikaanse continent begon (door het losbreken van Afrika / opbreken van Gondwanaland) zo'n 135 miljoen jaar geleden naar het westen te bewegen (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor de westkant van het Zuid-Amerikaanse continent over (de zwaardere) oceanische korst werd geduwd (en er een actieve continentrand ontstond) (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-de-aconcagua-de-hoogste-berg-van-de-andes-antw20.png"
+        ]
+      },
+      {
+        "title": "De Aconcagua, de hoogste berg van de Andes",
+        "question_number": 21,
+        "answer_text": "• Uit het antwoord moet blijken dat de dichtheid van de (jonge) oceanische korst te laag is / de (jonge) oceanische korst niet zwaar genoeg is (om de mantel in te duiken)\n• Juiste gevolgen zijn:\n− Er vinden vooral ondiepe aardbevingen plaats.\n− Er vinden aardbevingen ver landinwaarts plaats.\n− Er is een breed / uitgestrekt hoogland ontstaan.\n− Er ontbreekt actief vulkanisme (terwijl je dat bij subductie wel zou verwachten).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de dichtheid van de (jonge) oceanische korst is te laag / de (jonge) oceanische korst is niet zwaar genoeg (om de mantel in te duiken)"
+          },
+          {
+            "points": 2,
+            "description": "juiste gevolgen (per juist gevolg 1)"
+          }
+        ],
+        "grading_note": "Aan een juist gevolg 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-de-aconcagua-de-hoogste-berg-van-de-andes-antw21.png"
+        ]
+      },
+      {
+        "title": "De Aconcagua, de hoogste berg van de Andes",
+        "question_number": 22,
+        "answer_text": "• Uit het antwoord moet blijken dat de bergen in het noorden van Chili dichter bij de evenaar liggen dan de Aconcagua (en dat het er dus warmer is)\nUit de uitleg moet blijken dat\n• de Aconcagua (in tegenstelling tot de bergen in het noorden van Chili) onder invloed staat van vochtige aanlandige winden / lucht vanaf zee (oorzaak)\n• waardoor op de (west)hellingen van de bergen veel sneeuw valt / gletsjers zijn ontstaan (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de bergen in het noorden van Chili liggen dichter bij de evenaar dan de Aconcagua (en het is er dus warmer)"
+          },
+          {
+            "points": 1,
+            "description": "de Aconcagua staat (in tegenstelling tot de bergen in het noorden van Chili) onder invloed van vochtige aanlandige winden / lucht vanaf zee (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor op de (west)hellingen van de bergen veel sneeuw valt / gletsjers zijn ontstaan (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-de-aconcagua-de-hoogste-berg-van-de-andes-antw22.png"
+        ]
+      },
+      {
+        "title": "Waterbeheer in tijden van droogte",
+        "question_number": 23,
+        "answer_text": "• Juiste oorzaken zijn:\n− Nederland ligt benedenstrooms langs grote rivieren / langs de Rijn en de Maas (en heeft dus altijd watertoevoer van deze rivieren).\n− Nederland heeft gemiddeld een neerslagoverschot. / In Nederland is de neerslag gemiddeld groter dan de verdamping.\n• Door klimaatverandering komen lange droge perioden / langere perioden zonder neerslag vaker voor",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "beide juiste oorzaken"
+          },
+          {
+            "points": 1,
+            "description": "door klimaatverandering komen lange droge perioden / langere perioden zonder neerslag vaker voor"
+          }
+        ],
+        "grading_note": "Alleen als beide oorzaken genoemd worden, 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-waterbeheer-in-tijden-van-droogte-antw23.png"
+        ]
+      },
+      {
+        "title": "Waterbeheer in tijden van droogte",
+        "question_number": 24,
+        "answer_text": "Uit het antwoord moet blijken dat\n• met de spuisluizen / hoofdkranen in de Afsluitdijk water (uit het IJsselmeer) gespuid kan worden op de Waddenzee (waardoor het waterpeil in het IJsselmeer daalt)\nUit de redenering moet blijken dat\n• de kans op droogte / op zoetwatertekorten in de zomer groter is dan in de winter\n• zodat een hoger waterpeil in het IJsselmeer als zoetwaterbuffer moet dienen (voor het noorden van Nederland)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "met de spuisluizen / hoofdkranen in de Afsluitdijk kan water (uit het IJsselmeer) gespuid worden op de Waddenzee (waardoor het waterpeil in het IJsselmeer daalt)"
+          },
+          {
+            "points": 1,
+            "description": "de kans op droogte / op zoetwatertekorten is in de zomer groter dan in de winter"
+          },
+          {
+            "points": 1,
+            "description": "zodat een hoger waterpeil in het IJsselmeer als zoetwaterbuffer moet dienen (voor het noorden van Nederland)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-waterbeheer-in-tijden-van-droogte-antw24.png"
+        ]
+      },
+      {
+        "title": "Waterbeheer in tijden van droogte",
+        "question_number": 25,
+        "answer_text": "• Een juist argument vanuit de dimensie natuur is:\nDe ondergrond in het westen van Nederland bestaat voor een (groot) deel uit veen (dat onherstelbaar inklinkt bij droogte)\n• Juiste argumenten vanuit andere dimensies zijn:\n− In het westen van Nederland wonen de meeste mensen. (sociaal-culturele dimensie)\n− Het westen van Nederland is het economische kerngebied. (economische dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist argument vanuit de dimensie natuur: de ondergrond in het westen van Nederland bestaat voor een (groot) deel uit veen (dat onherstelbaar inklinkt bij droogte)"
+          },
+          {
+            "points": 1,
+            "description": "juist argument vanuit een andere dimensie"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-waterbeheer-in-tijden-van-droogte-antw25.png"
+        ]
+      },
+      {
+        "title": "Waterbeheer in tijden van droogte",
+        "question_number": 26,
+        "answer_text": "Uit het antwoord moet blijken dat door een (zoet)watertekort / extreme droogte in het westen van Nederland zout zeewater kan binnendringen / verzilting kan ontstaan.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "door een (zoet)watertekort / extreme droogte kan in het westen van Nederland zout zeewater binnendringen / verzilting ontstaan"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-waterbeheer-in-tijden-van-droogte-antw26.png"
+        ]
+      },
+      {
+        "title": "Buiksloterham: wijk van de toekomst",
+        "question_number": 27,
+        "answer_text": "creatieve stad - 3\nsmart city - 1\nsustainable city - 2",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "alle drie de antwoorden juist"
+          }
+        ],
+        "grading_note": "Alleen als alle drie de antwoorden juist zijn, 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-buiksloterham-wijk-van-de-toekomst-antw27.png"
+        ]
+      },
+      {
+        "title": "Buiksloterham: wijk van de toekomst",
+        "question_number": 28,
+        "answer_text": "Juiste redenen zijn:\n− In Buiksloterham liggen veel braakliggende terreinen.\n− Buiksloterham ligt vlak bij Amsterdam CS / vlak bij de binnenstad van Amsterdam.\n− Buiksloterham ligt aan het water.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste reden"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste reden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-buiksloterham-wijk-van-de-toekomst-antw28.png"
+        ]
+      },
+      {
+        "title": "Buiksloterham: wijk van de toekomst",
+        "question_number": 29,
+        "answer_text": "Juiste vraagstukken met bijbehorende oplossingen in Buiksloterham zijn:\n• Klimaatvraagstuk: in Buiksloterham worden drijvende woningen gebouwd / wordt water vastgehouden of tijdelijk opgeslagen in groene daken / wadi's / waterpleinen\n• Energie(transitie)vraagstuk: in Buiksloterham worden huizen gebouwd die in hun eigen energiebehoefte voorzien",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "klimaatvraagstuk: in Buiksloterham worden drijvende woningen gebouwd / wordt water vastgehouden of tijdelijk opgeslagen in groene daken / wadi's / waterpleinen"
+          },
+          {
+            "points": 1,
+            "description": "energie(transitie)vraagstuk: in Buiksloterham worden huizen gebouwd die in hun eigen energiebehoefte voorzien"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-buiksloterham-wijk-van-de-toekomst-antw29.png"
+        ]
+      },
+      {
+        "title": "Buiksloterham: wijk van de toekomst",
+        "question_number": 30,
+        "answer_text": "• Juiste argumenten voor Cityplot zijn:\n− De combinatie van (een groot aantal) sociale huurwoningen en koopappartementen draagt bij aan een diverse / gemengde bewonerssamenstelling.\n− De combinatie van wonen en werken draagt bij aan een gevoel van veiligheid.\n• Juiste tegenargumenten voor Cityplot zijn:\n− De diverse / gemengde bewonerssamenstelling kan leiden tot weinig sociale cohesie / conflicten.\n− De hoge bebouwingsdichtheid / drukke opzet van de buurt kan leiden tot onoverzichtelijkheid.\nof\n• Juiste argumenten voor Schoonschip zijn:\n− De bijzondere woningen dragen bij aan / De opzet van de buurt draagt bij aan een aantrekkelijke woonomgeving / mooie uitstraling van de wijk.\n− Het type woningen draagt bij aan een diverse / gemengde bewonerssamenstelling in de wijk.\n• Een juist tegenargument voor Schoonschip is:\n− Schoonschip is een (te) kleinschalig project.\n− Schoonschip is gericht op een zeer beperkte doelgroep.",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "juiste argumenten voor Cityplot / voor Schoonschip (per juist argument 1)"
+          },
+          {
+            "points": 1,
+            "description": "juist tegenargument voor Cityplot / voor Schoonschip"
+          }
+        ],
+        "grading_note": "Aan een juist argument 1 scorepunt toekennen.\nAan een juist argument 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2021-ii-buiksloterham-wijk-van-de-toekomst-antw30.png"
+        ]
+      }
+    ]
+  }
+}
