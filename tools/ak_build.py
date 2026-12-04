@@ -362,7 +362,18 @@ def main():
 
     # ---- split into themablokken
     blocks = []
+
+    def _norm_title(s):
+        # all kinds of dashes equal, whitespace collapsed
+        return re.sub(r"\s+", " ", re.sub(r"[‐‑‒–—−-]", "-", s)).strip().lower()
     for p in pages:
+        # A bron page that repeats the opgave title at the top (VWO-AK-25-II-O.pdf
+        # p15 "De Andes in Chili en Argentinië" above bron 11, page number 1)
+        # is NOT a new opgave: same name -> continuation of the current block.
+        if (p["title"] is not None and blocks
+                and _norm_title(p["title"][4]) == _norm_title(blocks[-1]["title"])):
+            blocks[-1]["pages"].append(p)
+            continue
         if p["title"] is not None and p["pagenum"] in (1, None):
             blocks.append(dict(title=p["title"][4], pages=[p]))
         else:
