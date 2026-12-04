@@ -547,8 +547,10 @@ def main():
                 if rest:
                     rest.sort(key=lambda l: (l[1], l[0]))
                     pending.append((p, rest))
-            elif mode == "bron" and qlines:
-                # continuation of the previous bron on this page
+            elif mode == "bron" and (qlines or (not p["heads"] and (p["images"] or p["draws"]))):
+                # continuation of the previous bron on this page; also a page
+                # with only figures and no text line at all (VWO-AK-23-II-O.pdf
+                # p17: the two maps of bron 12a/12b under the headings on p16)
                 last_bron["parts"].append((p, None, first_head_y))
             if p["heads"]:
                 mode = "bron"

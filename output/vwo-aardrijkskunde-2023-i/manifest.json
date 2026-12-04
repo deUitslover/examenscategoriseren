@@ -1,0 +1,97 @@
+{
+  "source": "VWO Aardrijkskunde 2023-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "exercises": [
+    {
+      "title": "Chokepoints: wereldwijde maritieme knelpunten",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld"
+      ]
+    },
+    {
+      "title": "Migratie naar de Arabische Golfstaten",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "De Volga en Kaspische zee",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek",
+        "Kaart 2: Geologische tijdschaal",
+        "Kaart 3: Azië"
+      ]
+    },
+    {
+      "title": "Portugal, surfers paradise!",
+      "question_numbers": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "kaarten": [
+        "Kaart 1: Spanje en Portugal",
+        "Kaart 2: Aarde Platentektoniek",
+        "Kaart 3: Geologische tijdschaal"
+      ]
+    },
+    {
+      "title": "Aardolie in Zuid-Amerika",
+      "question_numbers": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": [
+        "Kaart 1: Verschuiving van de continenten",
+        "Kaart 2: Aarde Platentektoniek"
+      ]
+    },
+    {
+      "title": "Waterbeheer in Fryslân",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "kaarten": [
+        "Kaart 1: Noord-Nederland"
+      ]
+    },
+    {
+      "title": "Verdozing van het Nederlandse landschap",
+      "question_numbers": [
+        29,
+        30,
+        31
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland"
+      ]
+    }
+  ]
+}
