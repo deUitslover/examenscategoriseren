@@ -1,0 +1,110 @@
+{
+  "source": "VWO Aardrijkskunde 2022-III",
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "exercises": [
+    {
+      "title": "Mobiliteit in megalopolis BosWash",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika staatkundig"
+      ]
+    },
+    {
+      "title": "De ontwikkeling van landen rondom de Middellandse Zee",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": [
+        "Kaart 1: Middellandse Zeegebied",
+        "Kaart 2: Europa"
+      ]
+    },
+    {
+      "title": "Uluru",
+      "question_numbers": [
+        9,
+        10,
+        11
+      ],
+      "kaarten": [
+        "Kaart 1: Australië en Nieuw-Zeeland",
+        "Kaart 2: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Het Turkanameer",
+      "question_numbers": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek",
+        "Kaart 2: Afrika natuurkundig",
+        "Kaart 3: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Bevolking en infrastructuur in de Andesregio",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika natuurkundig",
+        "Kaart 2: Zuid-Amerika staatkundig"
+      ]
+    },
+    {
+      "title": "De Galápagoseilanden",
+      "question_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek",
+        "Kaart 2: Aarde Klimaatgebieden / Zeestromen",
+        "Kaart 3: Grote Oceaan Tropisch weerpatroon"
+      ]
+    },
+    {
+      "title": "Droogte, de nieuwe uitdaging",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Nederland"
+      ]
+    },
+    {
+      "title": "Purmerend, van groeikern tot compacte woonstad",
+      "question_numbers": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Nederland"
+      ]
+    }
+  ]
+}

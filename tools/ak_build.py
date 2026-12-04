@@ -73,6 +73,10 @@ TAIL_RE = re.compile(r"^(Let op|Gebruik ongeveer|Noteer|Gebruik maximaal)", re.I
 
 
 def slugify(s):
+    # accents folded to the base letter ("Calabrië" -> "calabrie"); before this
+    # the "ë" was dropped (VWO-AK-22-I: "natuurgeweld-in-calabri", kept as is)
+    import unicodedata
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
     s = s.lower().replace("–", "-").replace("—", "-")
     s = re.sub(r"[^a-z0-9]+", "-", s)
     return s.strip("-")
