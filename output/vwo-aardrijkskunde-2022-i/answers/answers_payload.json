@@ -1,0 +1,614 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "source": "VWO Aardrijkskunde 2022-I",
+  "answers": [
+   {
+    "title": "Top 10 wereldsteden",
+    "question_number": 1,
+    "answer_text": "• a - hoger\n  b - lager\n• Zuid-Amerika",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "a - hoger, b - lager"
+     },
+     {
+      "points": 1,
+      "description": "Zuid-Amerika"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-antw1.png"
+    ]
+   },
+   {
+    "title": "Top 10 wereldsteden",
+    "question_number": 2,
+    "answer_text": "uitspraak 1 - juist\nuitspraak 2 - juist\nuitspraak 3 - juist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie antwoorden juist"
+     },
+     {
+      "points": 1,
+      "description": "twee antwoorden juist"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-antw2.png"
+    ]
+   },
+   {
+    "title": "Top 10 wereldsteden",
+    "question_number": 3,
+    "answer_text": "Uit de redenering moet blijken dat\n• in de GPCI (in tegenstelling tot veel andere ranglijsten van wereldsteden) geen indicatoren vanuit de politieke dimensie meegewogen worden\n• zodat een stad als Amsterdam zonder politieke functie op de GPCI een relatief hoge positie heeft",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in de GPCI worden (in tegenstelling tot veel andere ranglijsten van wereldsteden) geen indicatoren vanuit de politieke dimensie meegewogen"
+     },
+     {
+      "points": 1,
+      "description": "zodat een stad als Amsterdam zonder politieke functie op de GPCI een relatief hoge positie heeft"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-antw3.png"
+    ]
+   },
+   {
+    "title": "Top 10 wereldsteden",
+    "question_number": 4,
+    "answer_text": "Uit de uitleg moet blijken dat\n• een hoge score op de economische indicatoren van de steden Londen, New York en Tokyo een prijsopdrijvend effect op huizenprijzen / kosten voor levensonderhoud / ruimtegebruik in de stad heeft (oorzaak)\n• waardoor deze steden lager scoren op het gebied van milieu en leefbaarheid / sociaaleconomische indicatoren (gevolg)\nof\nUit de uitleg moet blijken dat\n• een hoge score op de economische indicatoren van de steden Londen, New York en Tokyo een positief effect op het investeringsklimaat heeft (oorzaak)\n• waardoor deze steden ook hoog scoren op het gebied van toegankelijkheid / onderzoek en ontwikkeling / culturele interactie (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "een hoge score op de economische indicatoren van Londen, New York en Tokyo heeft een prijsopdrijvend effect op huizenprijzen / kosten voor levensonderhoud / ruimtegebruik in de stad (oorzaak) — of: een positief effect op het investeringsklimaat (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor deze steden lager scoren op het gebied van milieu en leefbaarheid / sociaaleconomische indicatoren (gevolg) — of: waardoor deze steden ook hoog scoren op het gebied van toegankelijkheid / onderzoek en ontwikkeling / culturele interactie (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-antw4.png"
+    ]
+   },
+   {
+    "title": "Made in The Netherlands",
+    "question_number": 5,
+    "answer_text": "Juiste technologische innovaties zijn:\n− gebruik van grotere schepen / containers\n− verbetering van communicatiemiddelen / opkomst van internet",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste technologische innovatie"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste technologische innovatie"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-antw5.png"
+    ]
+   },
+   {
+    "title": "Made in The Netherlands",
+    "question_number": 6,
+    "answer_text": "• (Zuid)Oost-Azië\n• Uit het antwoord moet blijken dat robotisering (in Nederland) de productie van goederen minder afhankelijk maakt van (dure) arbeidskrachten",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "(Zuid)Oost-Azië"
+     },
+     {
+      "points": 1,
+      "description": "robotisering (in Nederland) maakt de productie van goederen minder afhankelijk van (dure) arbeidskrachten"
+     }
+    ],
+    "grading_note": "Bij de eerste deelscore moet het scorepunt ook worden toegekend indien in het antwoord West-Europa en/of Noord Amerika is genoemd.\nToelichting: Reshoring is het terughalen van bedrijfsactiviteiten. Omdat reshoring een nieuw begrip is, hebben leerlingen de vraag kunnen lezen als van waaruit de reshoring is geïnitieerd. Daarom kunnen aan antwoorden die ingaan op West-Europa en/of Noord-Amerika ook scorepunten worden toegekend.",
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-antw6.png"
+    ]
+   },
+   {
+    "title": "Made in The Netherlands",
+    "question_number": 7,
+    "answer_text": "Een juiste redenering is:\n• Nederland / Europa is voor essentiële goederen (te) afhankelijk van de productiecapaciteit van andere landen / van landen als China (wat de aanvoer kwetsbaar maakt)\n• en door op Europees niveau samen te werken zijn er meer (financiële) mogelijkheden voor (grootschalige) industriële productie (van essentiële goederen)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Nederland / Europa is voor essentiële goederen (te) afhankelijk van de productiecapaciteit van andere landen / van landen als China (wat de aanvoer kwetsbaar maakt)"
+     },
+     {
+      "points": 1,
+      "description": "en door op Europees niveau samen te werken zijn er meer (financiële) mogelijkheden voor (grootschalige) industriële productie (van essentiële goederen)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-antw7.png"
+    ]
+   },
+   {
+    "title": "Made in The Netherlands",
+    "question_number": 8,
+    "answer_text": "Juiste nadelen van offshoring op mondiaal schaalniveau zijn:\n− Transportstromen leiden tot (milieu)vervuiling.\n− De afhankelijkheid van landen wordt groter (waardoor productieprocessen kwetsbaar kunnen worden).\n− Transportstromen brengen (organisatorische) risico’s met zich mee.\n− Er vindt ruimtelijke afwenteling op / uitbuiting van andere landen plaats.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste nadeel"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste nadeel"
+     },
+     {
+      "points": 1,
+      "description": "derde juiste nadeel"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-antw8.png"
+    ]
+   },
+   {
+    "title": "De Seven Summits",
+    "question_number": 9,
+    "answer_text": "Aconcagua d\nDenali b\nKilimanjaro a\nPuncak Jaya c",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier antwoorden juist"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee antwoorden juist"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-de-seven-summits-antw9.png"
+    ]
+   },
+   {
+    "title": "De Seven Summits",
+    "question_number": 10,
+    "answer_text": "• Uit het antwoord moet blijken dat vóór de alpiene plooiingsfase oceanische korst (van de Tethyszee) onder de Euraziatische plaat werd geduwd / subductie plaatsvond\n• Uit het antwoord moet blijken dat ná de alpiene plooiingsfase twee continentale platen / de (continentale) Arabische plaat en de Euraziatische plaat met elkaar botsten (en de stollingsgesteenten omhoog geduwd worden)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "vóór de alpiene plooiingsfase werd oceanische korst (van de Tethyszee) onder de Euraziatische plaat geduwd / vond subductie plaats"
+     },
+     {
+      "points": 1,
+      "description": "ná de alpiene plooiingsfase botsten twee continentale platen / de (continentale) Arabische plaat en de Euraziatische plaat met elkaar (en worden de stollingsgesteenten omhoog geduwd)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-de-seven-summits-antw10.png"
+    ]
+   },
+   {
+    "title": "De Seven Summits",
+    "question_number": 11,
+    "answer_text": "Een juiste uitleg is:\n• In de zomer staat Mount Everest / de Himalaya onder invloed van een lagedrukgebied / een aanlandige (vochtige) wind / de (zuidoost)moesson (oorzaak)\n• waardoor (opstijgende) lucht condenseert en er (te) veel neerslag valt (voor een veilige beklimming) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in de zomer staat Mount Everest / de Himalaya onder invloed van een lagedrukgebied / een aanlandige (vochtige) wind / de (zuidoost)moesson (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor (opstijgende) lucht condenseert en er (te) veel neerslag valt (voor een veilige beklimming) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-de-seven-summits-antw11.png"
+    ]
+   },
+   {
+    "title": "De Seven Summits",
+    "question_number": 12,
+    "answer_text": "Uit de uitleg moet blijken dat\n• door klimaatverandering sneeuw / ijs op Antarctica zal smelten (oorzaak)\n• waardoor Antarctica door het afnemen van het gewicht (op het continent) / door het afnemen van de (ijs)massa omhoog zal komen / opgeheven zal worden (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "door klimaatverandering zal sneeuw / ijs op Antarctica smelten (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor Antarctica door het afnemen van het gewicht (op het continent) / door het afnemen van de (ijs)massa omhoog zal komen / opgeheven zal worden (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-de-seven-summits-antw12.png"
+    ]
+   },
+   {
+    "title": "Natuurgeweld in Calabrië",
+    "question_number": 13,
+    "answer_text": "• Uit het antwoord moet blijken dat met de schaal van Mercalli de intensiteit van een aardbeving / aardbevingsschade aan het aardoppervlak aangegeven wordt\n• Juiste antwoorden zijn:\n− Hazardmanagement is verbeterd.\n− Gebouwen zijn meer aardbevingsbestendig / beter gebouwd.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "met de schaal van Mercalli wordt de intensiteit van een aardbeving / aardbevingsschade aan het aardoppervlak aangegeven"
+     },
+     {
+      "points": 1,
+      "description": "een juist antwoord (hazardmanagement is verbeterd / gebouwen zijn meer aardbevingsbestendig / beter gebouwd)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabrie-antw13.png"
+    ]
+   },
+   {
+    "title": "Natuurgeweld in Calabrië",
+    "question_number": 14,
+    "answer_text": "• Uit het antwoord moet blijken dat naar het noordwesten toe / verder van de plaatgrens af de aardbevingshaarden / hypocentra steeds dieper liggen\n• Uit het antwoord moet blijken dat de (schuin) onderduikende (Afrikaanse) plaat (richting het noordwesten) steeds dieper onder de bovenliggende (Euraziatische) plaat contact maakt",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "naar het noordwesten toe / verder van de plaatgrens af liggen de aardbevingshaarden / hypocentra steeds dieper"
+     },
+     {
+      "points": 1,
+      "description": "de (schuin) onderduikende (Afrikaanse) plaat maakt (richting het noordwesten) steeds dieper onder de bovenliggende (Euraziatische) plaat contact"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabrie-antw14.png"
+    ]
+   },
+   {
+    "title": "Natuurgeweld in Calabrië",
+    "question_number": 15,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• in het najaar het (zomerse) hogedrukgebied boven het Middellandse Zeegebied verdwijnt / (naar het zuiden) verschuift\n• waardoor koude / vochtige lucht vanaf de Atlantische oceaan het Middellandse Zeegebied kan binnendringen\n• en deze koude / vochtige lucht boven de (nog) warme Middellandse Zee snel gedwongen wordt te stijgen / en boven de (nog) warme Middellandse Zee krachtige lagedrukgebieden ontstaan",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in het najaar verdwijnt het (zomerse) hogedrukgebied boven het Middellandse Zeegebied / verschuift het (naar het zuiden)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor koude / vochtige lucht vanaf de Atlantische oceaan het Middellandse Zeegebied kan binnendringen"
+     },
+     {
+      "points": 1,
+      "description": "en deze koude / vochtige lucht boven de (nog) warme Middellandse Zee snel gedwongen wordt te stijgen / en boven de (nog) warme Middellandse Zee krachtige lagedrukgebieden ontstaan"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabrie-antw15.png"
+    ]
+   },
+   {
+    "title": "Natuurgeweld in Calabrië",
+    "question_number": 16,
+    "answer_text": "Juiste kenmerken zijn:\n− Het dal is heel groot / breed (ten opzichte van de hoeveelheid water die (nu) door de rivier stroomt).\n− In het sediment zijn stroomgeulen (uit de winter) te zien die droog liggen.\n− Het dal is onbegroeid.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste kenmerk"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste kenmerk"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabrie-antw16.png"
+    ]
+   },
+   {
+    "title": "Armoede op het platteland in Zuid-Amerika",
+    "question_number": 17,
+    "answer_text": "Uit het antwoord moet blijken dat het terugdringen van rurale armoede kan leiden tot minder migratie naar de stad / tot minder urbanisatie.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "het terugdringen van rurale armoede kan leiden tot minder migratie naar de stad / tot minder urbanisatie"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-antw17.png"
+    ]
+   },
+   {
+    "title": "Armoede op het platteland in Zuid-Amerika",
+    "question_number": 18,
+    "answer_text": "• In Zuid-Amerika is de sociale ongelijkheid binnen landen groot / wordt sociale ongelijkheid door nationale gegevens (vaak) niet zichtbaar\n• Een juist punt van kritiek is: door onderzoeksgebieden aan te wijzen, worden bepaalde gebieden / mensen bij voorbaat al uitgesloten (van deelname aan het onderzoek / van hulp)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in Zuid-Amerika is de sociale ongelijkheid binnen landen groot / wordt sociale ongelijkheid door nationale gegevens (vaak) niet zichtbaar"
+     },
+     {
+      "points": 1,
+      "description": "juist punt van kritiek: door onderzoeksgebieden aan te wijzen, worden bepaalde gebieden / mensen bij voorbaat al uitgesloten (van deelname aan het onderzoek / van hulp)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-antw18.png"
+    ]
+   },
+   {
+    "title": "Armoede op het platteland in Zuid-Amerika",
+    "question_number": 19,
+    "answer_text": "Een juiste redenering is:\n• Door de aanleg van verharde wegen kunnen producten makkelijker van en naar de dorpen getransporteerd worden / wordt de toegang tot onderwijs / medische zorg / voedsel verbeterd\n• maar door de komst van producten kan de concurrentiepositie van lokale ondernemers en/of boeren ook onder druk komen te staan / maar voor de aanleg van wegen wordt bos gekapt en/of verdwijnt landbouwgrond",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "door de aanleg van verharde wegen kunnen producten makkelijker van en naar de dorpen getransporteerd worden / wordt de toegang tot onderwijs / medische zorg / voedsel verbeterd"
+     },
+     {
+      "points": 1,
+      "description": "maar door de komst van producten kan de concurrentiepositie van lokale ondernemers en/of boeren ook onder druk komen te staan / maar voor de aanleg van wegen wordt bos gekapt en/of verdwijnt landbouwgrond"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-antw19.png"
+    ]
+   },
+   {
+    "title": "Armoede op het platteland in Zuid-Amerika",
+    "question_number": 20,
+    "answer_text": "Juiste oplossingen vanuit de sociaal-culturele en politieke dimensie zijn:\n− bevolkingsparticipatie stimuleren\n− family planning organiseren\n− gezondheidszorg in rurale gebieden verbeteren\n− onderwijs in rurale gebieden verbeteren\n− publieke (nuts)voorzieningen aanleggen (water / elektriciteit)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oplossing"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oplossing"
+     },
+     {
+      "points": 1,
+      "description": "derde juiste oplossing"
+     }
+    ],
+    "grading_note": "Oplossingen die ingaan op de economische dimensie en dimensie natuur mogen niet goed gerekend worden.\nOplossingen die ingaan op demografische kenmerken mogen goed gerekend worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-antw20.png"
+    ]
+   },
+   {
+    "title": "Afvoer van de Amazone",
+    "question_number": 21,
+    "answer_text": "a Acanauê / 1\nb Manacapuru / 2\nc Altamira / 4\nd Óbidos / 3",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier antwoorden juist"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee antwoorden juist"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-antw21.png"
+    ]
+   },
+   {
+    "title": "Afvoer van de Amazone",
+    "question_number": 22,
+    "answer_text": "• Juiste oorzaken van het verschil in hoeveelheid sediment zijn:\n− Het zuidwestelijke deel van het stroomgebied is groter dan het noordelijke deel van het stroomgebied.\n− Het zuidwestelijke deel van het stroomgebied heeft meer reliëf / meer verval (en dus meer erosie) dan het noordelijke deel van het stroomgebied.\n− Het zuidwestelijke deel van het stroomgebied heeft minder vegetatie / meer bodemerosie dan het noordelijke deel van het stroomgebied.\n• Uit het antwoord moet blijken dat het sediment in de zijrivieren in het noordelijke deel van het stroomgebied van de Amazone afkomstig is van de geërodeerde humusrijke bodems / plantenrijke bodems / bodems met (veenachtig) restmateriaal (uit het tropisch regenwoud)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oorzaak van het verschil in hoeveelheid sediment"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oorzaak van het verschil in hoeveelheid sediment"
+     },
+     {
+      "points": 1,
+      "description": "het sediment in de zijrivieren in het noordelijke deel van het stroomgebied van de Amazone is afkomstig van de geërodeerde humusrijke bodems / plantenrijke bodems / bodems met (veenachtig) restmateriaal (uit het tropisch regenwoud)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-antw22.png"
+    ]
+   },
+   {
+    "title": "Afvoer van de Amazone",
+    "question_number": 23,
+    "answer_text": "Uit de uitleg moet blijken dat\n• door ontbossing (voor de hout- en papierindustrie) de bodem minder goed vastgehouden wordt (oorzaak)\n• waardoor er meer (bodem)erosie optreedt (en de Amazone meer sediment transporteert) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "door ontbossing (voor de hout- en papierindustrie) wordt de bodem minder goed vastgehouden (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor er meer (bodem)erosie optreedt (en de Amazone meer sediment transporteert) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-antw23.png"
+    ]
+   },
+   {
+    "title": "Afvoer van de Amazone",
+    "question_number": 24,
+    "answer_text": "Uit het antwoord moet blijken dat de overheersende zeestroom van het zuidoosten naar het noordwesten gaat.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de overheersende zeestroom gaat van het zuidoosten naar het noordwesten"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-antw24.png"
+    ]
+   },
+   {
+    "title": "Versterking van de Markermeerdijken",
+    "question_number": 25,
+    "answer_text": "Juiste antwoorden zijn:\n− Het Markermeer is een binnenmeer.\n− De Afsluitdijk is de primaire waterkering in het IJsselmeergebied.\n− Het waterniveau van het Markermeer kan gereguleerd worden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "een juist antwoord"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-antw25.png"
+    ]
+   },
+   {
+    "title": "Versterking van de Markermeerdijken",
+    "question_number": 26,
+    "answer_text": "Uit de uitleg moet blijken dat\n• bij een noordwesterstorm op de Waddenzee water spuien vanuit het IJsselmeer op de Waddenzee niet mogelijk is (en dus het waterpeil in het IJsselmeer stijgt) (oorzaak)\n• waardoor water spuien vanuit het Markermeer op het IJsselmeer bemoeilijkt wordt (en het waterpeil van het Markermeer dus ook stijgt) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "bij een noordwesterstorm op de Waddenzee is water spuien vanuit het IJsselmeer op de Waddenzee niet mogelijk (en stijgt dus het waterpeil in het IJsselmeer) (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor water spuien vanuit het Markermeer op het IJsselmeer bemoeilijkt wordt (en het waterpeil van het Markermeer dus ook stijgt) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-antw26.png"
+    ]
+   },
+   {
+    "title": "Versterking van de Markermeerdijken",
+    "question_number": 27,
+    "answer_text": "Een juiste redenering is:\n• In de toekomst kan door een toename van lange droge periodes (door klimaatverandering) inklinking (van het veen) plaatsvinden / verzilting optreden\n• zodat het mogelijk moet zijn om zoet water (vanuit het Markermeer) in te laten (om deze vormen van landdegradatie te voorkomen)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in de toekomst kan door een toename van lange droge periodes (door klimaatverandering) inklinking (van het veen) plaatsvinden / verzilting optreden"
+     },
+     {
+      "points": 1,
+      "description": "zodat het mogelijk moet zijn om zoet water (vanuit het Markermeer) in te laten (om deze vormen van landdegradatie te voorkomen)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-antw27.png"
+    ]
+   },
+   {
+    "title": "Versterking van de Markermeerdijken",
+    "question_number": 28,
+    "answer_text": "• Juiste argumenten van de lokale bevolking vóór de aanleg van deze oeverdijk zijn:\n− De mogelijkheden tot recreëren worden vergroot.\n− Het gevoel van veiligheid wordt vergroot.\n• Juiste argumenten van de lokale bevolking tegen de aanleg van deze oeverdijk zijn:\n− De oeverdijk verandert het landschap ter plekke.\n− De overlast van recreanten zal toenemen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "juist argument van de lokale bevolking vóór de aanleg van deze oeverdijk"
+     },
+     {
+      "points": 1,
+      "description": "juist argument van de lokale bevolking tegen de aanleg van deze oeverdijk"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-antw28.png"
+    ]
+   },
+   {
+    "title": "Brainport Eindhoven",
+    "question_number": 29,
+    "answer_text": "• Uit het antwoord moet blijken dat Nederlandse grootstedelijke gebieden (zoals Brainport Eindhoven en de Randstad) internationaal moeten kunnen concurreren met andere grootstedelijke gebieden\n• Uit het antwoord moet blijken dat (de ontwikkeling van) Brainport Eindhoven sterk gericht is op één sector",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Nederlandse grootstedelijke gebieden (zoals Brainport Eindhoven en de Randstad) moeten internationaal kunnen concurreren met andere grootstedelijke gebieden"
+     },
+     {
+      "points": 1,
+      "description": "(de ontwikkeling van) Brainport Eindhoven is sterk gericht op één sector"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-brainport-eindhoven-antw29.png"
+    ]
+   },
+   {
+    "title": "Brainport Eindhoven",
+    "question_number": 30,
+    "answer_text": "• Juiste voorbeelden van Brainport Eindhoven als smart city zijn:\n− Bedrijven en kennisinstituten zijn geclusterd in scienceparks / campussen.\n− Brainport Eindhoven is gericht op hightech-maakindustrie.\n• Juiste voorbeelden van Brainport Eindhoven als sustainable city zijn:\n− Er is een fietssnelweg aangelegd.\n− Er is geïnvesteerd in de verbetering van openbaar vervoer.\n− Er is ruimte voor groene zones tussen de steden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "juist voorbeeld van Brainport Eindhoven als smart city"
+     },
+     {
+      "points": 1,
+      "description": "juist voorbeeld van Brainport Eindhoven als sustainable city"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-brainport-eindhoven-antw30.png"
+    ]
+   },
+   {
+    "title": "Brainport Eindhoven",
+    "question_number": 31,
+    "answer_text": "• Juiste stedelijke vraagstukken die te maken hebben met duurzaamheid met bijbehorende oplossingen in Brainport Smart District, zijn:\n− klimaatvraagstuk: in Brainport Smart District wordt water vastgehouden of tijdelijk opgeslagen in (moes)tuinen / wadi's / (onverharde) waterpleinen\n− energie(transitie)vraagstuk: in Brainport Smart District worden huizen gebouwd die in hun eigen energiebehoefte voorzien\n• Juiste andere belangrijke stedelijke vraagstukken met bijbehorende oplossingen zijn:\n− bereikbaarheid: Brainport Smart District ligt dichtbij de snelweg en/of spoorlijn. / Er wordt in Brainport Smart District gebruikgemaakt van elektrische (deel)auto's.\n− leefbaarheid: In Brainport Smart District wordt de sociale cohesie door gezamenlijke (moes)tuinen bevorderd / is veel openbare ruimte / is sprake van (hoogwaardige) nieuwbouw van huizen.",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "twee klimaatvraagstukken juist én twee oplossingen juist"
+     },
+     {
+      "points": 1,
+      "description": "twee klimaatvraagstukken juist én één oplossing juist"
+     },
+     {
+      "points": 1,
+      "description": "één klimaatvraagstuk juist met bijbehorende oplossing juist"
+     },
+     {
+      "points": 1,
+      "description": "alleen twee oplossingen juist zonder het benoemen van de bijbehorende klimaatvraagstukken"
+     },
+     {
+      "points": 1,
+      "description": "juist ander belangrijk stedelijk vraagstuk met bijbehorende oplossing"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2022-i-brainport-eindhoven-antw31.png"
+    ]
+   }
+  ]
+ }
+}
