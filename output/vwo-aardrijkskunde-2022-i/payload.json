@@ -1,0 +1,1029 @@
+{
+ "exercises": [
+  {
+   "id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Top 10 wereldsteden",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "6aba0de4-ef08-4e0a-b819-b7015834bdb4",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Made in The Netherlands",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "De Seven Summits",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Natuurgeweld in Calabrië",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "08215832-541b-49d6-b837-edb471e03585",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Armoede op het platteland in Zuid-Amerika",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Afvoer van de Amazone",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Versterking van de Markermeerdijken",
+   "source": "VWO Aardrijkskunde 2022-I"
+  },
+  {
+   "id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "subject_name": "Aardrijkskunde",
+   "level": "VWO",
+   "title": "Brainport Eindhoven",
+   "source": "VWO Aardrijkskunde 2022-I"
+  }
+ ],
+ "context_blocks": [
+  {
+   "id": "788bae20-0edc-4391-8852-74dcddd3e7f1",
+   "exercise_id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "label": "bron 1: verstedelijking",
+   "image_url": "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-bron1.png",
+   "text_content": "bron 1\nVerstedelijking\nWereldkaart: percentage van de bevolking levend in stedelijk gebied, 2014 (minder dan 20, 20-40, 40-60, 60-80, 80 of meer, geen gegevens). Schaal 0-2500-5000 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "860b8c88-3e82-4c3c-af69-879983b70048",
+   "exercise_id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "label": "bron 2: top tien aantrekkelijkste wereldsteden",
+   "image_url": "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-bron2.png",
+   "text_content": "bron 2\nTop tien aantrekkelijkste wereldsteden\nToelichting bij de kaart top tien aantrekkelijkste wereldsteden\nDe Global Power City Index (GPCI) rangschikt wereldsteden op basis van hun aantrekkingskracht op mensen, kapitaal en ondernemingen. Dit gebeurt door steden op zes indicatoren te rangschikken. De aantrekkelijkste stad, Londen, neemt op de indicator culturele interactie de eerste positie in. Op de indicator milieu staat Londen op de tweeëntwintigste plek.\nWereldkaart met de top tien aantrekkelijkste wereldsteden volgens de Global Power City Index: 1 Londen, 2 New York, 3 Tokyo, 4 Parijs, 5 Singapore, 6 Amsterdam, 7 Seoul, 8 Berlijn, 9 Hongkong, 10 Sydney. Per stad een zeshoek met de positie op zes indicatoren (economie, onderzoek en ontwikkeling, culturele interactie, leefbaarheid, milieu, toegankelijkheid).",
+   "block_type": "inline"
+  },
+  {
+   "id": "76f7100a-cfaf-467f-868e-54990e536ce8",
+   "exercise_id": "6aba0de4-ef08-4e0a-b819-b7015834bdb4",
+   "label": "bron 3: Made in The Netherlands: reshoring",
+   "image_url": "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-bron3.png",
+   "text_content": "bron 3\nMade in The Netherlands: reshoring\nEen groeiende groep Nederlandse bedrijven haalt delen van hun productieketen terug uit lagelonenlanden. Ook steeds meer multinationals in andere landen in Europa en in de Verenigde Staten halen productie- activiteiten terug. Ongeveer 15% van de bedrijven in Nederland die delen van hun productieketen uitgeschoven hadden naar lagelonenlanden (offshoring) hebben hun productieactiviteiten weer teruggehaald naar Nederland. Naar aanleiding van de coronacrisis, waardoor tekorten aan medische beschermingsmiddelen ontstonden, bracht de Sociaal-Economische Raad (SER) in februari 2021 een verslag uit over de rol die reshoring kan spelen bij het versterken van de Nederlandse industrie.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d70517cf-d37b-4ba2-9b55-f8388e729b2c",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "label": "bron 4: de Seven Summits",
+   "image_url": "aardrijkskunde-vwo-2022-i-de-seven-summits-bron4.png",
+   "text_content": "bron 4\nDe Seven Summits\nIn 2017 heeft de Nederlandse bergbeklimmer Olivier Vriesendorp de top van de Mount Everest bereikt – met 8.848 meter de hoogste berg ter wereld. Daarmee voltooide hij de Seven Summits: het beklimmen van de hoogste berg van elk continent. In vijf jaar tijd wist Vriesendorp behalve de Mount Everest achtereenvolgens de Elbrus (Europa), Kilimanjaro (Afrika), Aconcagua (Zuid-Amerika), Denali (Noord-Amerika) Puncak Jaya (Oceanië) en Mount Vinson (Antarctica) te beklimmen.\nDe Seven Summits\nWereldkaart met de Seven Summits: Denali 6.194 m, Elbrus 5.642 m, Mount Everest 8.848 m, Kilimanjaro 5.895 m, Puncak Jaya 4.884 m, Aconcagua 6.962 m, Mount Vinson 4.892 m.",
+   "block_type": "inline"
+  },
+  {
+   "id": "083aff62-a471-48f5-b636-264d1101ae3d",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "label": "bron 5: landschappen rondom vier van de Seven Summits",
+   "image_url": "aardrijkskunde-vwo-2022-i-de-seven-summits-bron5.png",
+   "text_content": "bron 5\nLandschappen rondom vier van de Seven Summits\nVier foto's: a een besneeuwde vulkaan achter een savanne met een acacia; b besneeuwde bergen achter naaldbos; c rotsige bergtoppen boven tropische vegetatie; d een besneeuwde berg boven een droog, kaal dal.",
+   "block_type": "inline"
+  },
+  {
+   "id": "0e5d427b-bf00-4336-a03e-8ba48a79f3b0",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "label": "Kaart 1: Wereld Natuurkundig",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-wereld-natuurkundig.webp",
+   "text_content": "Wereld Natuurkundig (Alcarta 1e editie, kaartblad 214/215), schaal 1: 75.000.000. Natuurkundige wereldkaart met hoogte- en dieptekleuren, gebergten, rivieren, landijs en bergtoppen. De kaart toont de ligging en de omgeving van de Seven Summits (o.a. Aconcagua, Denali, Kilimanjaro, Puncak Jaya).",
+   "block_type": "kaart"
+  },
+  {
+   "id": "ae34e9d2-86db-4f82-b6a1-5432a6a87562",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "label": "Kaart 2: Middellandse Zeegebied Platentektoniek / Aarde Verschuiving van de continenten",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-middellandse-zeegebied-platentektoniek-en-verschuiving-van-de-continenten.webp",
+   "text_content": "Twee kaarten op één pagina. Middellandse Zeegebied Platentektoniek (Alcarta 1e editie, kaartblad 122B), schaal 1: 20.000.000: fasen van gebergtevorming, geologische bouw (o.a. precambrium, hercynisch, alpien), vulkanisch gebied, oceanische en continentale korst en plaatgrenzen (o.a. actieve subductie, opheffing, transforme en divergente plaatgrenzen) rond de Afrikaanse, Euraziatische en Arabische plaat. Aarde Verschuiving van de continenten (Grote Bosatlas 55e editie, kaartblad 239A): vijf wereldkaartjes van 225 miljoen jaar geleden tot nu, met de Tethyszee en de verschuiving van de continenten.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "07f46afa-8a1d-407f-93f1-1c72db8a6b4a",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "label": "Kaart 3: Aarde Klimaat",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-aarde-klimaat.webp",
+   "text_content": "Aarde Klimaat (Grote Bosatlas 55e editie, kaartblad 240A-D), vier wereldkaarten: temperatuur en neerslag in januari, temperatuur en neerslag in juli, luchtdruk en winden in januari, luchtdruk en winden in juli. Legenda o.a.: neerslag in mm, isothermen, hoge- en lagedrukgebieden, overheersende windrichting, ITCZ. De kaarten tonen o.a. het lagedrukgebied en de moesson boven Zuid-Azië in juli.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "468d3b52-3c94-421f-90b7-08e28a5c85ca",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "label": "Kaart 4: Zuidpoolgebied",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-zuidpoolgebied.webp",
+   "text_content": "Zuidpoolgebied (Alcarta 1e editie, kaartblad 213D), schaal 1: 36.000.000. Kaart van Antarctica met landijs (ijskap), shelfijs, pakijs, hoogte en de diepte van de omringende oceaan, met een klimaatdiagram. De kaart toont de dikke ijskap op Antarctica, waar Mount Vinson ligt.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "55b10b53-29fe-4abd-b8a5-46eb35558bf7",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "label": "bron 6: Calabrië: de punt van de laars van Italië",
+   "image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-bron6.png",
+   "text_content": "bron 6\nCalabrië: de punt van de laars van Italië\nCalabrië ligt op een plek waar de Afrikaanse plaat onder de Euraziatische plaat duikt. Er komen regelmatig aardbeving voor. Een van krachtigste aardbevingen, de Messina-aardbeving (op Sicilië), vond plaats in 1908. Deze aardbeving met een kracht van 7,1 op de schaal van Richter scoorde zeer hoog (XI) op de schaal van Mercalli. De aardbeving en de daaropvolgende tsunami zorgden voor 100.000 slachtoffers en voor verwoesting van steden als Messina en Reggio di Calabria.\nLigging Calabrië\nKaart: ligging Calabrië in het zuiden van Italië. Schaal 0-150-300 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "b92232aa-67c5-41ff-a009-29fff9f836c3",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "label": "bron 7: aardbevingen in Zuid-Italië (1970 - 2020)",
+   "image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-bron7.png",
+   "text_content": "bron 7\nAardbevingen in Zuid-Italië (1970 - 2020)\nKaart van Zuid-Italië met de aardbevingshaarden 1970-2020, ingedeeld naar diepte (0-33, 33-70, 70-150, 150-300, 300-500, 500-800 km) en magnitude (schaal van Richter 1-9), en de plaatgrens (subductie in de richting van de driehoekjes) tussen de Euraziatische plaat en de Afrikaanse plaat. Schaal 0-60-120 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "da506a18-db7a-44a2-9724-d3a7a18ccaab",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "label": "bron 8: Fiumara Amendolea",
+   "image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-bron8.png",
+   "text_content": "bron 8\nFiumara Amendolea\nFoto: het brede, met grind en zand gevulde, grotendeels droge dal van de Amendolea tussen bergen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "81dcb337-0a2b-46e9-971a-c12afbea7924",
+   "exercise_id": "08215832-541b-49d6-b837-edb471e03585",
+   "label": "bron 9: 'Poverty traps' in plattelandsgebieden in Zuid-Amerika",
+   "image_url": "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-bron9.png",
+   "text_content": "bron 9\n'Poverty traps' in plattelandsgebieden in Zuid-Amerika\nIn 2018 presenteerde de Voedsel- en Landbouworganisatie van de Verenigde Naties (de FAO) een onderzoek over rurale armoede in Zuid-Amerika. Uit dit onderzoek bleek dat tussen 1990 en 2014 de armoede op het platteland afnam. Na 2014 nam deze rurale armoede weer toe. Plattelandsgebieden waarin arme mensen wonen met een gebrek aan voedsel en voor wie de toegang tot basisvoorzieningen slecht is, worden door de FAO rurale poverty traps (armoedevallen) genoemd. De FAO geeft in het onderzoek een aantal oplossingen voor de bestrijding van armoede in deze rurale poverty traps:\n1 efficiënte en duurzame landbouwsectoren creëren;\n2 duurzaam milieubeleid voeren;\n3 niet-agrarische werkgelegenheid in plattelandsgebieden ontwikkelen;\n4 infrastructuur in plattelandsgebieden ontwikkelen.\nRurale poverty traps in Ecuador en Peru\nEcuador Peru\nTwee kaarten: rurale poverty traps in Ecuador en Peru. Legenda: gebieden die geselecteerd zijn voor het onderzoek, rurale poverty traps. Schaal Ecuador 0-80-160 km, Peru 0-160-320 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "e37ccb0c-7ad1-42f4-99c2-9afcbd68bdeb",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "bron 10: stroomstelsel van de Amazone",
+   "image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-bron10.png",
+   "text_content": "bron 10\nStroomstelsel van de Amazone\nHet stroomstelsel van de Amazone bestaat uit de Amazone zelf, de vaak wat geelgekleurde zijrivieren in het zuidwestelijk deel van het stroomgebied en de zwartgekleurde zijrivieren in het noordelijk deel van het stroomgebied. Nabij Óbidos passeert jaarlijks zo'n 1.200 miljoen ton sediment, waarvan 75% uiteindelijk de Atlantische Oceaan bereikt om vervolgens te sedimenteren langs de kust ten noordwesten van het mondingsgebied.\nSedimenttransport in het stroomstelsel van de Amazone\nKaart: sedimenttransport in het stroomstelsel van de Amazone, met de hoeveelheid sediment (bruine banden) en de plaatsen 1 Acanauê, 2 Manacapuru, 3 Óbidos, 4 Altamira. Schaal 0-400-800 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "31740c24-8a18-40eb-b275-a7820ae87aaa",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "bron 11: debietverloop bij de plaatsen Acanauê, Manacapuru, Óbidos en Altamira",
+   "image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-bron11.png",
+   "text_content": "bron 11\nDebietverloop bij de plaatsen Acanauê, Manacapuru, Óbidos en Altamira\nVier grafieken (a t/m d) van het debiet in m³/s (x1.000) per maand (feb-dec): a laag en vlak (rond 20), b hoog met piek rond juni (ca. 130), c laag met kleine piek in het voorjaar, d het hoogst met piek rond mei-juni (ca. 230).",
+   "block_type": "inline"
+  },
+  {
+   "id": "625fa656-0e92-48b7-88f7-9541972e610a",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "bron 12: Zuid-Amerika, temperatuur en neerslag in januari",
+   "image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-bron12.png",
+   "text_content": "bron 12\nZuid-Amerika, temperatuur en neerslag in januari\n1 : 60.000.000\nKaart van Zuid-Amerika met de neerslag in januari in mm (minder dan 25 tot 300 of meer) en isothermen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "3368a83b-7c7e-45c2-b045-9b74fd47b209",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "bron 13: Zuid-Amerika, temperatuur en neerslag in juli",
+   "image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-bron13.png",
+   "text_content": "bron 13\nZuid-Amerika, temperatuur en neerslag in juli\n1 : 60.000.000\nKaart van Zuid-Amerika met de neerslag in juli in mm (minder dan 25 tot 300 of meer) en isothermen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d21b4063-4351-4e79-8308-21a8c98af083",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "Kaart 1: Zuid-Amerika Natuurkundig",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-zuid-amerika-natuurkundig.webp",
+   "text_content": "Zuid-Amerika Natuurkundig (Grote Bosatlas 55e editie, kaartblad 220). Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren, meren en plaatsen. De kaart toont het reliëf in het stroomgebied van de Amazone: de Andes in het zuidwesten en het Hoogland van Guyana in het noorden.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "be9e7a65-6604-4939-b180-24b1c15c4586",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "Kaart 2: Amazonië Bodemgebruik en economie",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-amazonie-bodemgebruik-en-economie.webp",
+   "text_content": "Amazonië Bodemgebruik en economie (Grote Bosatlas 55e editie, kaartblad 231A), schaal 1: 18.000.000. Legenda: landschap en bodemgebruik (o.a. tropisch regenwoud, licht tropisch woud en struiksavanne, akkerland, grootschalige veehouderij, grootschalige houtkap, kolonisatie van landbouwgrond, beschermd bos), energie, mijnbouw, industrie (o.a. hout- en papierindustrie) en hoofdwegen. De kaart toont waar in het Amazonegebied hout- en papierindustrie en ontbossing voorkomen.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "970be0b9-174b-4d35-b2cb-ad725ff40deb",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "label": "Kaart 3: Aarde Klimaatgebieden / Zeestromen",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-aarde-klimaatgebieden-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden / Zeestromen (Grote Bosatlas 55e editie, kaartblad 244), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen en de warme en koude zeestromen, met inzetkaart van het mondiale stromingssysteem. De kaart toont de zeestroom langs de noordoostkust van Zuid-Amerika (van het zuidoosten naar het noordwesten).",
+   "block_type": "kaart"
+  },
+  {
+   "id": "ff4846d4-e7a3-4be2-9b27-8eadbeb4371d",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "label": "bron 14: versterking van de Markermeerdijken",
+   "image_url": "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-bron14.png",
+   "text_content": "bron 14\nVersterking van de Markermeerdijken\nDe Markermeerdijken liggen tussen Hoorn en Amsterdam en maken deel uit van het watersysteem IJsselmeer-Markermeer. Het beheer van dit watersysteem zorgt voor het gewenste waterniveau in het IJsselmeer en het Markermeer. De spuisluizen in de Houtribdijk spelen daarin een belangrijke rol. De Markermeerdijken werden in 2006 voor een groot deel afgekeurd, omdat ze niet sterk genoeg zouden zijn om het achterland te beschermen tegen hogere waterstanden in het Markermeer. Daarna werd onderzocht hoe deze dijken het best versterkt konden worden en uiteindelijk werd in 2019 begonnen met het versterken van de Markermeerdijken.\nWatersysteem IJsselmeer-Markermeer\nKaart: watersysteem IJsselmeer-Markermeer met de Waddenzee, Afsluitdijk, IJsselmeer, Houtribdijk, Markermeer en de Markermeerdijken tussen Hoorn en Amsterdam (met Schardam). Legenda: Markermeerdijken tussen Hoorn en Amsterdam, plaats, spuisluizen, gemaal dat kan dienen als in- en uitlaat. Schaal 0-10-20 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "30207f02-c23b-4c41-abc8-f2fce7af2692",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "label": "bron 15: de oeverdijk ten zuiden van Hoorn",
+   "image_url": "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-bron15.png",
+   "text_content": "bron 15\nDe oeverdijk ten zuiden van Hoorn\nDe Markermeerdijken zijn oude dijken die niet hoog en sterk genoeg zijn voor het veiligheidsniveau dat tegenwoordig gewenst is. Het stukje dijk direct ten zuiden van Hoorn was echter wel sterk genoeg. Toch is besloten om hier voor de oude dijk een 'oeverdijk' aan te leggen.\nAanleg van de oeverdijk direct ten zuiden van Hoorn\nArtist's impression van de oeverdijk direct ten zuiden van Hoorn\nFoto: aanleg van de oeverdijk direct ten zuiden van Hoorn (zandvlakte voor de oude dijk). Artist's impression van de oeverdijk met strand, wandelpaden en natuur.",
+   "block_type": "inline"
+  },
+  {
+   "id": "75df9049-31b9-4f38-ba47-2922f887577b",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "label": "Kaart 1: Nederland Grondsoorten",
+   "image_url": "aardrijkskunde-vwo-2022-i-kaart-nederland-grondsoorten.webp",
+   "text_content": "Nederland Grondsoorten (Alcarta 1e editie, kaartblad 18), schaal 1: 1.200.000. Kaart met de grondsoorten in Nederland (o.a. zeeklei, rivierklei, veen, zand, löss). De kaart laat zien dat het gebied rond het Markermeer en Schardam voor een groot deel uit veen en klei bestaat.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "84e56f5c-f895-4bfb-94aa-07c97c6be84f",
+   "exercise_id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "label": "bron 16: Brainport Eindhoven",
+   "image_url": "aardrijkskunde-vwo-2022-i-brainport-eindhoven-bron16.png",
+   "text_content": "bron 16\nBrainport Eindhoven\nBrainport Eindhoven is een samenwerkingsverband van gemeenten, kennisinstituten en multinationals in Zuidoost-Brabant. De regio vormt een van de economische kerngebieden van Nederland en is sterk gericht op de hightech-maakindustrie en creatieve industrie. Om het economisch vestigingsklimaat te verbeteren, zet Brainport Eindhoven zich in om bedrijven te trekken, aantrekkelijke woongebieden te ontwikkelen en goede voorzieningen te creëren. Bovendien wordt ingezet op het verbeteren van de leefbaarheid, de natuur en optimale bereikbaarheid. Ook worden in Brainport Eindhoven proeftuinen voor innovatie ingericht.\nOntwikkelingsplan Brainport Eindhoven\nKaart: ontwikkelingsplan Brainport Eindhoven met Eindhoven, Veldhoven, Best, Oirschot, Nuenen, Geldrop, Mierlo, Heeze en Helmond. Legenda: bebouwing, natuur/bosgebied, snelweg, doorgaande weg, snelfietspad, spoorweg, station, sciencepark. Schaal 0-2-4 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "c6114a2c-dc5f-4c64-bbba-9c0f7b1250cc",
+   "exercise_id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "label": "bron 17: de innovatieve wijk Brainport Smart District in Helmond",
+   "image_url": "aardrijkskunde-vwo-2022-i-brainport-eindhoven-bron17.png",
+   "text_content": "bron 17\nDe innovatieve wijk Brainport Smart District in Helmond\n'Living the future' is de slogan van Brainport Smart District: een nieuw te bouwen woonwijk als proeftuin voor innovatie. Overheden en kennisinstellingen zijn de sturende kracht achter de Helmondse wijk. In 2021 begint de bouw van vijftienhonderd woningen die de nieuwste inzichten over duurzaam bouwen, circulaire water- en afvalsystemen, energiebesparing, gezond leven en efficiënt vervoer verenigen. Het betreft woningen die energie opwekken met gevels vol zonnecellen, douchen met regenwater, elektrische auto's op afroep en sensoren in huis die je hartslag meten.\nArtist's impressions van Brainport Smart District in Helmond\nTwee artist's impressions van Brainport Smart District in Helmond: woningen, groen, kassen en moestuinen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "0fe95472-ae93-4a63-ac45-3a3f44b0276b",
+   "exercise_id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "label": "bron 18: locatie Brainport Smart District Helmond",
+   "image_url": "aardrijkskunde-vwo-2022-i-brainport-eindhoven-bron18.png",
+   "text_content": "bron 18\nLocatie Brainport Smart District Helmond\nKaart van de omgeving van Helmond met de locatie van Brainport Smart District (ten zuidwesten van Helmond, bij Mierlo). Legenda: bebouwing, natuur/bosgebied, Brainport Smart District, landbouwgebied, snelweg, doorgaande weg, spoorweg, kanaal, station, sciencepark. Schaal 0-1-2 km.",
+   "block_type": "inline"
+  }
+ ],
+ "questions": [
+  {
+   "id": "3bd61605-26b5-4189-8b91-e089d3e795b8",
+   "exercise_id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "question_number": 1,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "verstedelijkingsgraad",
+    "verstedelijkingstempo",
+    "economisch ontwikkelingspeil",
+    "verband",
+    "kaart lezen"
+   ],
+   "question_summary": "Het verband tussen ontwikkelingspeil, verstedelijkingsgraad en verstedelijkingstempo aanvullen en het afwijkende werelddeel noemen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-vraag1.png",
+   "question_text": "Gebruik bron 1. Er bestaat een verband tussen het economisch ontwikkelingspeil, de verstedelijkingsgraad en het verstedelijkingstempo. In het algemeen geldt: hoe hoger het ontwikkelingspeil, des te … a … de verstedelijkingsgraad en des te … b … het verstedelijkingstempo. 2p 1 Noteer de letters a en b op je antwoordblad en schrijf er hoger of lager achter, zodat een juist verband ontstaat. Noem vervolgens de naam van het werelddeel dat het meest afwijkt van dit verband.",
+   "context_block_ids": [
+    "788bae20-0edc-4391-8852-74dcddd3e7f1"
+   ]
+  },
+  {
+   "id": "07f37ece-c9ae-4627-89d5-b8996b9d8e08",
+   "exercise_id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "question_number": 2,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "wereldsteden",
+    "indicatoren",
+    "Global Power City Index",
+    "juist/onjuist",
+    "diagram lezen"
+   ],
+   "question_summary": "Uitspraken over de top tien aantrekkelijkste wereldsteden beoordelen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-vraag2.png",
+   "question_text": "Gebruik bron 2. Uitspraak 1: in de top tien aantrekkelijkste wereldsteden scoren westerse steden op de indicator leefbaarheid in het algemeen hoger dan niet-westerse steden. Uitspraak 2: Berlijn scoort op sociaal-culturele indicatoren beter dan op economische indicatoren. Uitspraak 3: de steden Singapore, Seoul en Hongkong zijn pas de laatste twintig jaar de top tien van aantrekkelijkste wereldsteden binnengedrongen. 2p 2 Geef voor elke uitspraak aan of die juist of onjuist is.",
+   "context_block_ids": [
+    "860b8c88-3e82-4c3c-af69-879983b70048"
+   ]
+  },
+  {
+   "id": "3a217b63-98d5-480d-b81d-ebb8844cb216",
+   "exercise_id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "question_number": 3,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "wereldsteden",
+    "ranglijst",
+    "indicatoren",
+    "dimensies",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren dat de hoge positie van Amsterdam komt doordat niet vanuit alle dimensies indicatoren worden meegewogen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-vraag3.png",
+   "question_text": "Gebruik bron 2. Amsterdam heeft in de Global Power City Index een hogere positie dan in veel andere ranglijsten van wereldsteden. 2p 3 Beredeneer dat de hoge positie van Amsterdam op de Global Power City Index tot stand komt doordat in deze ranglijst niet vanuit alle dimensies indicatoren meegewogen worden.",
+   "context_block_ids": [
+    "860b8c88-3e82-4c3c-af69-879983b70048"
+   ]
+  },
+  {
+   "id": "db04c294-42f2-44dd-b5f3-b16e41e8086f",
+   "exercise_id": "1fc55fcd-3f8e-4034-8404-4f5e4fe5d08b",
+   "question_number": 4,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "wereldsteden",
+    "economische dimensie",
+    "indicatoren",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Met de top drie wereldsteden uitleggen hoe de economische score de score op andere indicatoren beïnvloedt.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-top-10-wereldsteden-vraag4.png",
+   "question_text": "Gebruik bron 2. De score op economische indicatoren beïnvloedt de score op de andere indicatoren. 2p 4 Leg dit uit met de steden in de top drie. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "860b8c88-3e82-4c3c-af69-879983b70048"
+   ]
+  },
+  {
+   "id": "dedd69b1-10b8-4210-88c9-cd3536243b79",
+   "exercise_id": "6aba0de4-ef08-4e0a-b819-b7015834bdb4",
+   "question_number": 5,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "offshoring",
+    "technologische innovaties",
+    "ict",
+    "containerisatie",
+    "tijdruimtecompressie"
+   ],
+   "question_summary": "Twee technologische innovaties geven die het verplaatsen van productie naar andere regio's mogelijk maakten.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-vraag5.png",
+   "question_text": "Vanaf de jaren 80 maakten technologische innovaties het steeds vaker mogelijk om delen van de productieketen vanuit Nederland naar andere regio’s te verplaatsen. 2p 5 Geef twee technologische innovaties die deze verplaatsing van de productie mogelijk maakten.",
+   "context_block_ids": []
+  },
+  {
+   "id": "84eda64f-6e5d-40ee-a196-8d3248709892",
+   "exercise_id": "6aba0de4-ef08-4e0a-b819-b7015834bdb4",
+   "question_number": 6,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "reshoring",
+    "robotisering",
+    "lagelonenlanden",
+    "productieketen",
+    "arbeidskosten"
+   ],
+   "question_summary": "Aangeven vanuit welke regio reshoring plaatsvindt en waarom robotisering reshoring mogelijk maakt.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-vraag6.png",
+   "question_text": "Gebruik bron 3. De afgelopen tien jaar vindt steeds vaker reshoring plaats. Robotisering is een belangrijke ontwikkeling om reshoring in het productieproces mogelijk te maken. 2p 6 Geef aan\n− vanuit welke regio reshoring met name plaatsvindt;\n− waarom robotisering een belangrijke ontwikkeling is om reshoring in het productieproces mogelijk te maken.",
+   "context_block_ids": [
+    "76f7100a-cfaf-467f-868e-54990e536ce8"
+   ]
+  },
+  {
+   "id": "f8c23e9c-701a-497b-b093-e26640ba1912",
+   "exercise_id": "6aba0de4-ef08-4e0a-b819-b7015834bdb4",
+   "question_number": 7,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "reshoring",
+    "kwetsbaarheid productieketen",
+    "Europese samenwerking",
+    "schaalvoordelen",
+    "redeneren"
+   ],
+   "question_summary": "Het advies tot reshoring van essentiële productie en Europese samenwerking beredeneren.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-vraag7.png",
+   "question_text": "In de eerste maanden van de coronapandemie werd de noodzaak van reshoring duidelijk door een tekort aan medische beschermingsmiddelen. De Sociaal-Economische Raad adviseerde tot reshoring van essentiële productieprocessen en daarbij op Europees niveau samen te werken. 2p 7 Beredeneer dit advies van de Sociaal-Economische Raad.",
+   "context_block_ids": []
+  },
+  {
+   "id": "28b18472-0c1f-4173-881c-1dcff4855ba2",
+   "exercise_id": "6aba0de4-ef08-4e0a-b819-b7015834bdb4",
+   "question_number": 8,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhang en verscheidenheid in de wereld"
+    }
+   ],
+   "keywords": [
+    "offshoring",
+    "mondialisering",
+    "nadelen",
+    "transport",
+    "arbeidsomstandigheden"
+   ],
+   "question_summary": "Drie nadelen van offshoring op mondiaal schaalniveau geven.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-made-in-the-netherlands-vraag8.png",
+   "question_text": "Gebruik bron 3. In de jaren 80 was er enthousiasme over offshoring in het productieproces. Offshoring had kostenverlaging als grote voordeel, maar het had ook nadelen. 3p 8 Geef drie nadelen van offshoring op mondiaal schaalniveau.",
+   "context_block_ids": [
+    "76f7100a-cfaf-467f-868e-54990e536ce8"
+   ]
+  },
+  {
+   "id": "6c2a0b2f-4576-4abc-b38a-23990fad313d",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "question_number": 9,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "landschapszones",
+    "vegetatie",
+    "hoogtezones",
+    "foto's interpreteren",
+    "kaart lezen"
+   ],
+   "question_summary": "Foto's van landschappen koppelen aan vier bergen van de Seven Summits.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-de-seven-summits-vraag9.png",
+   "question_text": "Gebruik de bronnen 4 en 5 en het kaartenkatern. De foto's van bron 5 zijn genomen bij vier bergen van de Seven Summits: Aconcagua, Denali, Kilimanjaro en Puncak Jaya. 2p 9 Noteer de namen van deze bergen onder elkaar op je antwoordblad. Schrijf achter elke berg de letter van de juiste foto.",
+   "context_block_ids": [
+    "d70517cf-d37b-4ba2-9b55-f8388e729b2c",
+    "083aff62-a471-48f5-b636-264d1101ae3d",
+    "0e5d427b-bf00-4336-a03e-8ba48a79f3b0"
+   ]
+  },
+  {
+   "id": "0f0e5d2c-a736-4e76-82fa-8414d00222ac",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "question_number": 10,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "subductie",
+    "vulkanisme",
+    "alpiene plooiing",
+    "botsing continentale platen",
+    "Tethyszee"
+   ],
+   "question_summary": "Aangeven waardoor de Kaukasus vóór de alpiene plooiing vulkanisch actief was en de stollingsgesteenten daarna hoger kwamen te liggen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-de-seven-summits-vraag10.png",
+   "question_text": "Gebruik bron 4 en het kaartenkatern. De Elbrus ligt in de Kaukasus, een gebergte dat ontstond tijdens de alpiene plooiingsfase. Daarvóór was het gebied vulkanisch actief en werden stollingsgesteenten gevormd. Tijdens de alpiene plooiing kwamen de stollingsgesteenten steeds hoger te liggen. 2p 10 Geef aan waardoor\n− de Kaukasus vóór de alpiene plooiingsfase vulkanisch actief was;\n− de stollingsgesteenten in de Kaukasus daarna steeds hoger zijn komen te liggen.",
+   "context_block_ids": [
+    "d70517cf-d37b-4ba2-9b55-f8388e729b2c",
+    "ae34e9d2-86db-4f82-b6a1-5432a6a87562"
+   ]
+  },
+  {
+   "id": "8479790f-4607-48e3-a859-969a5ddc4bf8",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "question_number": 11,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "luchtdrukverdeling",
+    "moesson",
+    "lagedrukgebied",
+    "neerslag",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Met de luchtdrukverdeling uitleggen waarom Mount Everest in de zomer niet beklommen kan worden.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-de-seven-summits-vraag11.png",
+   "question_text": "Gebruik bron 4 en het kaartenkatern. In het algemeen worden de toppen van de Seven Summits beklommen in de zomer. Mount Everest vormt hierop een uitzondering. 2p 11 Leg met de luchtdrukverdeling uit dat Mount Everest in de zomer niet beklommen kan worden. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "d70517cf-d37b-4ba2-9b55-f8388e729b2c",
+    "07f46afa-8a1d-407f-93f1-1c72db8a6b4a"
+   ]
+  },
+  {
+   "id": "dc624599-5ca2-4a10-8d99-1fd9283c195e",
+   "exercise_id": "54dec7a5-e2ee-489d-a426-08d9c194dd0f",
+   "question_number": 12,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "isostasie",
+    "klimaatverandering",
+    "ijskap",
+    "opheffing",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waardoor Antarctica door klimaatverandering hoger komt te liggen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-de-seven-summits-vraag12.png",
+   "question_text": "Gebruik bron 4 en het kaartenkatern. Klimaatverandering kan ertoe leiden dat heel Antarctica, met daarop Mount Vinson, hoger komt te liggen. 2p 12 Leg dit uit. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "d70517cf-d37b-4ba2-9b55-f8388e729b2c",
+    "468d3b52-3c94-421f-90b7-08e28a5c85ca"
+   ]
+  },
+  {
+   "id": "c332d34d-e313-4ab3-910f-72755ab2795f",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "question_number": 13,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "aardbevingen",
+    "schaal van Mercalli",
+    "intensiteit",
+    "hazard management",
+    "kwetsbaarheid"
+   ],
+   "question_summary": "Aangeven wat de schaal van Mercalli meet en waardoor eenzelfde aardbeving nu minder slachtoffers zou eisen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-vraag13.png",
+   "question_text": "De Messina-aardbeving in 1908 (zie bron 6) scoorde hoog op de schaal van Mercalli. 2p 13 Geef aan\n− wat met de schaal van Mercalli aangegeven wordt;\n− waardoor eenzelfde aardbeving in Calabrië nu waarschijnlijk minder slachtoffers zal eisen.",
+   "context_block_ids": [
+    "55b10b53-29fe-4abd-b8a5-46eb35558bf7"
+   ]
+  },
+  {
+   "id": "0d3abda3-0ab3-4957-9af5-ea42809fd611",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "question_number": 14,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "subductie",
+    "aardbevingshaarden",
+    "diepte van aardbevingen",
+    "plaatgrens",
+    "kaart lezen"
+   ],
+   "question_summary": "Het verband tussen de diepte van aardbevingen en de afstand tot de plaatgrens geven en verklaren.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-vraag14.png",
+   "question_text": "Gebruik de bronnen 6 en 7. Er bestaat een verband tussen de diepte van de aardbevingen en de locaties van de aardbevingen ten opzichte van de plaatgrens. 2p 14 Geef aan\n− welk verband dit is;\n− waardoor dit verband ontstaat.",
+   "context_block_ids": [
+    "55b10b53-29fe-4abd-b8a5-46eb35558bf7",
+    "b92232aa-67c5-41ff-a009-29fff9f836c3"
+   ]
+  },
+  {
+   "id": "f3d5d8e5-6101-4a19-99b9-fd3ea1bb5206",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "question_number": 15,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "Middellandse Zeegebied",
+    "luchtdrukverdeling",
+    "najaarsbuien",
+    "zeewatertemperatuur",
+    "lagedrukgebied"
+   ],
+   "question_summary": "In drie stappen beschrijven waardoor in het Middellandse Zeegebied juist in het najaar hevige regenbuien ontstaan.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-vraag15.png",
+   "question_text": "Calabrië wordt net als andere regio's in het Middellandse Zeegebied in het najaar vaak getroffen door hevige regenbuien waardoor overstromingen kunnen ontstaan. 3p 15 Beschrijf in drie stappen waardoor in het Middellandse Zeegebied juist in het najaar hevige regenbuien kunnen ontstaan. Begin je beschrijving met de veranderende luchtdrukverdeling in het najaar.",
+   "context_block_ids": []
+  },
+  {
+   "id": "0710c148-1814-455d-8de2-fc727dd91199",
+   "exercise_id": "5fde4a12-2f85-4094-960a-f61879d47636",
+   "question_number": 16,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "fiumara",
+    "rivierdal",
+    "verwilderde rivier",
+    "sedimentatie",
+    "foto interpreteren"
+   ],
+   "question_summary": "Twee kenmerken van het dal op een foto geven waaruit blijkt dat de Amendolea een fiumara is.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-natuurgeweld-in-calabri-vraag16.png",
+   "question_text": "Gebruik bron 8. Bron 8 toont de Amendolea, een rivier in het zuiden van Calabrië, die alleen in de winter veel water afvoert. Zo'n rivier wordt een fiumara genoemd. 2p 16 Geef twee kenmerken van het dal op de foto waaruit je kunt afleiden dat de Amendolea een fiumara is.",
+   "context_block_ids": [
+    "da506a18-db7a-44a2-9724-d3a7a18ccaab"
+   ]
+  },
+  {
+   "id": "cd385cba-46f7-4f84-82ae-c76acf427dee",
+   "exercise_id": "08215832-541b-49d6-b837-edb471e03585",
+   "question_number": 17,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "rurale armoede",
+    "land-stadmigratie",
+    "bevolkingsdruk",
+    "verstedelijking",
+    "pushfactoren"
+   ],
+   "question_summary": "Aangeven waarom het terugdringen van rurale armoede kan leiden tot minder bevolkingsdruk in steden.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-vraag17.png",
+   "question_text": "Het bestrijden van rurale armoede draagt niet alleen bij aan de afname van armoede in plattelandsgebieden, maar ook aan de afname van de armoede en de bevolkingsdruk in steden (zie bron 9). 1p 17 Geef aan waarom het terugdringen van rurale armoede kan leiden tot een afname van de bevolkingsdruk in steden.",
+   "context_block_ids": [
+    "81dcb337-0a2b-46e9-971a-c12afbea7924"
+   ]
+  },
+  {
+   "id": "2f6296a5-a729-4432-805c-8842bd2dc551",
+   "exercise_id": "08215832-541b-49d6-b837-edb471e03585",
+   "question_number": 18,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "regionale verschillen",
+    "schaalniveau",
+    "armoede",
+    "methode",
+    "kritiek"
+   ],
+   "question_summary": "Aangeven waarom inzoomen op deelgebieden in Zuid-Amerika belangrijk is en kritiek op de methode van de FAO geven.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-vraag18.png",
+   "question_text": "Gebruik bron 9. Bij het onderzoek naar rurale poverty traps heeft de FAO ingezoomd op deelgebieden binnen landen. 2p 18 Geef\n− de reden waarom het inzoomen op deelgebieden binnen landen juist in Zuid-Amerika van belang is;\n− een punt van kritiek op de methode die de FAO bij dit onderzoek gehanteerd heeft.",
+   "context_block_ids": [
+    "81dcb337-0a2b-46e9-971a-c12afbea7924"
+   ]
+  },
+  {
+   "id": "45cf9a71-b2f9-446f-bf1d-88c14869d282",
+   "exercise_id": "08215832-541b-49d6-b837-edb471e03585",
+   "question_number": 19,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "infrastructuur",
+    "bereikbaarheid",
+    "plattelandsontwikkeling",
+    "voordelen en nadelen",
+    "redeneren"
+   ],
+   "question_summary": "Beredeneren welke voor- en nadelen verharde wegen hebben voor de bevolking van plattelandsgebieden.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-vraag19.png",
+   "question_text": "Om rurale armoede te bestrijden wil de FAO de bereikbaarheid van plattelandsgebieden verbeteren door verharde wegen aan te leggen. Deze oplossing kan echter ook nadelen hebben. 2p 19 Beredeneer dat de lokale bevolking van deze plattelandsgebieden zowel voordelen als nadelen kan ondervinden van deze verharde wegen.",
+   "context_block_ids": []
+  },
+  {
+   "id": "bbe1f2c7-2fc5-4dd5-a7f2-ac782b7d2680",
+   "exercise_id": "08215832-541b-49d6-b837-edb471e03585",
+   "question_number": 20,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "rurale armoede",
+    "dimensies",
+    "politieke dimensie",
+    "sociaal-culturele dimensie",
+    "oplossingen"
+   ],
+   "question_summary": "Vanuit de politieke en sociaal-culturele dimensie drie oplossingen voor rurale armoede in Zuid-Amerika geven.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-armoede-op-het-platteland-in-zuid-amerika-vraag20.png",
+   "question_text": "Gebruik bron 9. De FAO benadert de oplossingen voor rurale armoede in Zuid-Amerika vooral vanuit de economische dimensie en vanuit de dimensie natuur. 3p 20 Geef vanuit de andere twee dimensies drie oplossingen voor de bestrijding van rurale armoede in Zuid-Amerika.",
+   "context_block_ids": [
+    "81dcb337-0a2b-46e9-971a-c12afbea7924"
+   ]
+  },
+  {
+   "id": "a5a07d96-6cec-4479-9df9-ab029ffc3b56",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "question_number": 21,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "debiet",
+    "afvoerregime",
+    "neerslag",
+    "stroomgebied",
+    "grafiek lezen"
+   ],
+   "question_summary": "Debietgrafieken koppelen aan plaatsen in het stroomstelsel van de Amazone.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-vraag21.png",
+   "question_text": "Gebruik de bronnen 10 tot en met 13. Bron 11 geeft het debietverloop bij de plaatsen Acanauê, Manacapuru, Óbidos en Altamira uit bron 10 weer. 2p 21 Noteer de letters a tot en met d van bron 11 onder elkaar op je antwoordblad. Schrijf achter elke letter de bijbehorende plaats uit bron 10.",
+   "context_block_ids": [
+    "e37ccb0c-7ad1-42f4-99c2-9afcbd68bdeb",
+    "31740c24-8a18-40eb-b275-a7820ae87aaa",
+    "625fa656-0e92-48b7-88f7-9541972e610a",
+    "3368a83b-7c7e-45c2-b045-9b74fd47b209"
+   ]
+  },
+  {
+   "id": "778d44fb-cbd9-400f-89b0-b5d78f1c3db1",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "question_number": 22,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "sedimenttransport",
+    "erosie",
+    "reliëf",
+    "Andes",
+    "zwartwaterrivieren"
+   ],
+   "question_summary": "Oorzaken geven van het verschil in sedimenttransport en de zwarte kleur van zijrivieren van de Amazone.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-vraag22.png",
+   "question_text": "Gebruik bron 10 en het kaartenkatern. De zijrivieren in het zuidwestelijke deel van het stroomgebied van de Amazone transporteren meer sediment en hebben een andere kleur dan de zijrivieren in het noordelijke deel van het stroomgebied van de Amazone. 3p 22 Geef\n− twee oorzaken waardoor de zijrivieren in het zuidwestelijke deel van dit stroomgebied meer sediment transporteren dan de zijrivieren in het noordelijke deel van dit stroomgebied;\n− de oorzaak waardoor de kleur van het sediment in de zijrivieren in het noordelijke deel van dit stroomgebied vooral zwart is.",
+   "context_block_ids": [
+    "e37ccb0c-7ad1-42f4-99c2-9afcbd68bdeb",
+    "d21b4063-4351-4e79-8308-21a8c98af083"
+   ]
+  },
+  {
+   "id": "e0c8914c-2588-4e56-ab57-2d9198b76cd2",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "question_number": 23,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    }
+   ],
+   "keywords": [
+    "ontbossing",
+    "bodemerosie",
+    "hout- en papierindustrie",
+    "sedimentafvoer",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen dat een toename van de hout- en papierindustrie leidt tot meer sedimentafvoer van de Amazone.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-vraag23.png",
+   "question_text": "Gebruik de kaart Brazilië Amazonië Bodemgebruik en economie in het kaartenkatern. In het Amazonegebied is veel hout- en papierindustrie. 2p 23 Leg uit dat een toename van de hout- en papierindustrie leidt tot meer sedimentafvoer van de Amazone. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "be9e7a65-6604-4939-b180-24b1c15c4586"
+   ]
+  },
+  {
+   "id": "61fa1722-d87d-4464-9cc4-baabec9cdbfb",
+   "exercise_id": "44b97cae-80f9-4892-8dea-bd7bfb5503be",
+   "question_number": 24,
+   "topics": [
+    {
+     "domain": "Gebieden",
+     "subdomain": "Afbakening en gebiedskenmerken (Zuid-Amerika)"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "De aarde als natuurlijk systeem; samenhangen en diversiteit"
+    }
+   ],
+   "keywords": [
+    "zeestromen",
+    "sedimentatie",
+    "kusttransport",
+    "monding",
+    "kaart lezen"
+   ],
+   "question_summary": "De oorzaak geven waardoor het meeste sediment van de Amazone ten noordwesten van de monding terechtkomt.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-afvoer-van-de-amazone-vraag24.png",
+   "question_text": "Gebruik bron 10 en het kaartenkatern. Het meeste sediment uit de Amazone komt ten noordwesten van de monding terecht. 1p 24 Geef hiervan de oorzaak.",
+   "context_block_ids": [
+    "e37ccb0c-7ad1-42f4-99c2-9afcbd68bdeb",
+    "970be0b9-174b-4d35-b2cb-ad725ff40deb"
+   ]
+  },
+  {
+   "id": "cae1a2c3-d43e-4f13-a363-6704562a2c91",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "question_number": 25,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "primaire waterkering",
+    "dijkring",
+    "Deltaprogramma",
+    "binnenmeer",
+    "kaart lezen"
+   ],
+   "question_summary": "Met een kaart aangeven waarom je de aanduiding van de Markermeerdijken als primaire waterkering ter discussie kunt stellen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-vraag25.png",
+   "question_text": "Gebruik bron 14. In het Deltaprogramma worden de Markermeerdijken tussen Hoorn en Amsterdam aangeduid als een primaire waterkering. 1p 25 Geef met de kaart in bron 14 aan waarom je deze aanduiding van de Markermeerdijken ter discussie kan stellen.",
+   "context_block_ids": [
+    "ff4846d4-e7a3-4be2-9b27-8eadbeb4371d"
+   ]
+  },
+  {
+   "id": "35e508a6-8088-40a0-9a52-37ec35bb449b",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "question_number": 26,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "waterbeheer",
+    "spuien",
+    "noordwesterstorm",
+    "waterpeil",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waardoor een noordwesterstorm op de Waddenzee ook het waterpeil van het Markermeer laat stijgen.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-vraag26.png",
+   "question_text": "Gebruik bron 14. 2p 26 Leg uit dat door een noordwesterstorm op de Waddenzee ook het waterpeil van het Markermeer stijgt. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "ff4846d4-e7a3-4be2-9b27-8eadbeb4371d"
+   ]
+  },
+  {
+   "id": "b2e1d4c7-c3f6-47ad-9ac7-8057cc0b828d",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "question_number": 27,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "inklinking",
+    "verzilting",
+    "veen",
+    "watertekort",
+    "klimaatverandering",
+    "gemaal"
+   ],
+   "question_summary": "Beredeneren waarom gemaal Schardam in de toekomst vaker als inlaat gebruikt zal worden.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-vraag27.png",
+   "question_text": "Gebruik bron 14 en de kaart Nederland Grondsoorten in het kaartenkatern. In 2017 is het gemaal Schardam vernieuwd. Dit nieuwe gemaal heeft behalve een verbeterde waterafvoercapaciteit ook een inlaat gekregen. 2p 27 Beredeneer waarom dit gemaal in de toekomst steeds vaker ook als inlaat gebruikt zal worden.",
+   "context_block_ids": [
+    "ff4846d4-e7a3-4be2-9b27-8eadbeb4371d",
+    "75df9049-31b9-4f38-ba47-2922f887577b"
+   ]
+  },
+  {
+   "id": "dee7b5c9-9757-460a-86d0-2b688b53f1f9",
+   "exercise_id": "85603a64-a2a1-4620-912e-b26728745bf1",
+   "question_number": 28,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "integraal waterbeheer",
+    "oeverdijk",
+    "recreatie",
+    "lokale bevolking",
+    "argumenten"
+   ],
+   "question_summary": "Argumenten van de lokale bevolking voor en tegen de aanleg van een oeverdijk geven.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-versterking-van-de-markermeerdijken-vraag28.png",
+   "question_text": "Gebruik bron 15. De Markermeerdijk direct ten zuiden van Hoorn voldeed al aan de veiligheidseisen. Toch werd in het kader van integraal waterbeheer een oeverdijk aangelegd. De meningen van de lokale bevolking over de aanleg van deze oeverdijk waren verdeeld. 2p 28 Geef een argument dat de lokale bevolking zou kunnen hebben gehad\n− vóór de aanleg van deze oeverdijk;\n− tegen de aanleg van deze oeverdijk.",
+   "context_block_ids": [
+    "30207f02-c23b-4c41-abc8-f2fce7af2692"
+   ]
+  },
+  {
+   "id": "99f11631-88f3-4965-bea0-0549e7cf4d3b",
+   "exercise_id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "question_number": 29,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "ruimtelijk beleid",
+    "economische kerngebieden",
+    "Structuurvisie Randstad 2040",
+    "sectoraal beleid",
+    "concurrentiepositie"
+   ],
+   "question_summary": "De doelstelling van het ruimtelijk beleid voor Brainport Eindhoven en de Randstad geven en de aansluiting bij sectoraal beleid.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-brainport-eindhoven-vraag29.png",
+   "question_text": "Gebruik bron 16. Het ruimtelijk beleid ten aanzien van Brainport Eindhoven heeft overeenkomsten met de Structuurvisie Randstad 2040. 2p 29 Geef aan\n− welke doelstelling de overheid heeft met het ruimtelijk beleid ten aanzien van Brainport Eindhoven en de Randstad.\n− waarom de ontwikkeling van Brainport Eindhoven ook past in het sectoraal beleid van de overheid.",
+   "context_block_ids": [
+    "84e56f5c-f895-4bfb-94aa-07c97c6be84f"
+   ]
+  },
+  {
+   "id": "5ae36471-a710-45b9-8bc5-f095102729a1",
+   "exercise_id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "question_number": 30,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "smart city",
+    "sustainable city",
+    "stedelijke concepten",
+    "kenniseconomie",
+    "voorbeelden"
+   ],
+   "question_summary": "Voorbeelden geven van Brainport Eindhoven als smart city en als sustainable city.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-brainport-eindhoven-vraag30.png",
+   "question_text": "Gebruik bron 16. Stedelijke ontwikkeling in Brainport Eindhoven volgt de concepten van de stad als smart city en van de stad als sustainable city. 2p 30 Geef een voorbeeld van Brainport Eindhoven\n− als smart city;\n− als sustainable city.",
+   "context_block_ids": [
+    "84e56f5c-f895-4bfb-94aa-07c97c6be84f"
+   ]
+  },
+  {
+   "id": "a20a7d46-3d79-4e8f-8563-5162b0b3c6c9",
+   "exercise_id": "8ace9232-fb78-49f1-922c-7234b0e8de46",
+   "question_number": 31,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "duurzaamheid",
+    "stedelijke vraagstukken",
+    "energietransitie",
+    "klimaatadaptief bouwen",
+    "woonwijk"
+   ],
+   "question_summary": "Stedelijke vraagstukken over duurzaamheid en de oplossingen in Brainport Smart District geven.",
+   "question_image_url": "aardrijkskunde-vwo-2022-i-brainport-eindhoven-vraag31.png",
+   "question_text": "Gebruik de bronnen 17 en 18. Bij het ontwerp van Brainport Smart District in Helmond is onder andere rekening gehouden met stedelijke vraagstukken over duurzaamheid. 3p 31 Noteer op je antwoordblad twee stedelijke vraagstukken die te maken hebben met duurzaamheid. Geef\n− voor elk van deze twee vraagstukken een oplossing die daarvoor in Brainport Smart District in Helmond bedacht is;\n− een ander belangrijk stedelijk vraagstuk met een oplossing die daarvoor in Brainport Smart District in Helmond bedacht is.",
+   "context_block_ids": [
+    "c6114a2c-dc5f-4c64-bbba-9c0f7b1250cc",
+    "0fe95472-ae93-4a63-ac45-3a3f44b0276b"
+   ]
+  }
+ ]
+}

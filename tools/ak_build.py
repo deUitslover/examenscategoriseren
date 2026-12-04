@@ -60,7 +60,8 @@ import fitz
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from crop_frame import (ZOOM, display_width, find_vraag_lines, format_block_text,  # noqa: E402
                         get_exam_window, render, stack, vraag_wipe_boxes,
-                        wipe_all_except, window_for, _footer_limit, _header_limit, POINTS_RE)
+                        wipe_all_except, window_for, _footer_limit, _header_limit, POINTS_RE,
+                        content_boxes, _width_bucket)
 from crop_check import check_crop, get_blocks  # noqa: E402
 from footer import footer_hashes  # noqa: E402
 
@@ -77,9 +78,63 @@ def slugify(s):
     return s.strip("-")
 
 
+def side_strips(page):
+    """Landscape pages (VWO-AK-22-I-O.pdf p3, bron 2) carry the running
+    header/footer ROTATED in the side margins: "www.examenstick.nl", page
+    number and "www.havovwo.nl" left of a tall vertical hairline, the exam
+    name and havovwo logo right of another one. Returns (xl, xr): content
+    with x1 <= xl or x0 >= xr is page furniture. (0, page width) if the page
+    has no such rules (every portrait page)."""
+    W = page.rect.width
+    xl, xr = 0.0, W
+    if page.rect.width <= page.rect.height:
+        return xl, xr
+    for d in page.get_drawings():
+        r = d["rect"]
+        if r.width < 2 and r.height > 0.6 * page.rect.height:
+            if r.x1 < 80:
+                xl = max(xl, r.x1 + 0.5)
+            elif r.x0 > W - 80:
+                xr = min(xr, r.x0 - 0.5)
+    return xl, xr
+
+
+def ak_block_text(page, y0, y1):
+    """crop_frame.format_block_text() limited to the area between the side
+    strips (side_strips()), so the rotated running header/footer of a
+    landscape page never ends up in the text."""
+    xl, xr = side_strips(page)
+    if (xl, xr) == (0.0, page.rect.width):
+        return format_block_text(page, y0, y1)
+    return format_block_text(page, y0, y1, x0=xl, x1=xr)
+
+
+def ak_exam_window(doc, margin=6.0):
+    """crop_frame.get_exam_window(), but for landscape pages the content in
+    the rotated side strips (side_strips()) does not stretch the window."""
+    windows = get_exam_window(doc, margin=margin)
+    hashes = footer_hashes(doc)
+    acc = {}
+    for page in doc:
+        xl, xr = side_strips(page)
+        if (xl, xr) == (0.0, page.rect.width):
+            continue
+        limit, head = _footer_limit(page, hashes), _header_limit(page)
+        key = _width_bucket(page.rect.width)
+        for x0, y0, x1, y1 in content_boxes(page):
+            if y0 >= limit or y1 <= head or x1 <= xl or x0 >= xr:
+                continue
+            a = acc.setdefault(key, [x0, x1])
+            a[0], a[1] = min(a[0], x0), max(a[1], x1)
+    for key, (x0, x1) in acc.items():
+        windows[key] = (max(0.0, x0 - margin), x1 + margin)
+    return windows
+
+
 def page_lines(page):
     """(x0, y0, x1, y1, text, size, bold) per text line."""
     out = []
+    xl, xr = side_strips(page)
     for b in page.get_text("dict")["blocks"]:
         if b.get("type") == 1:
             continue
@@ -91,6 +146,8 @@ def page_lines(page):
             size = max(s["size"] for s in spans)
             bold = all("Bold" in s["font"] for s in spans)
             x0, y0, x1, y1 = line["bbox"]
+            if x1 <= xl or x0 >= xr:
+                continue
             out.append((x0, y0, x1, y1, text, size, bold))
     return out
 
@@ -134,12 +191,15 @@ def analyse_page(doc, pno, hashes):
             if BIJ_RE.match(l[4]) and l[1] < title[3] + 60:
                 head = max(head, l[3] + 0.5)
     body = [l for l in lines if l[1] >= head - 0.5 and l[1] < limit and l is not title]
+    xl, xr = side_strips(page)
     images = [tuple(x[:4]) for x in get_blocks(page)
-              if x[4] == "image" and x[1] < limit and x[3] > head]
+              if x[4] == "image" and x[1] < limit and x[3] > head and x[2] > xl and x[0] < xr]
     draws = []
     for d in page.get_drawings():
         r = d["rect"]
         if r.y0 >= limit or r.y1 <= head:
+            continue
+        if r.x1 <= xl + 1 or r.x0 >= xr - 1:
             continue
         if r.width * r.height > 0.8 * page.rect.width * page.rect.height:
             continue
@@ -281,7 +341,7 @@ def main():
 
     doc = fitz.open(args.pdf)
     hashes = footer_hashes(doc)
-    windows = get_exam_window(doc)
+    windows = ak_exam_window(doc)
     pages = [analyse_page(doc, i, hashes) for i in range(len(doc)) if i not in args.skip_page]
     # Remove the footer graphics (logo, badge, QR code) from the IN-MEMORY
     # document once every page has been analysed: a bron kader that runs into
@@ -439,7 +499,7 @@ def main():
                                     t = max(t, pp["head"] + 0.5)
                                 imgs.append(render(pp["page"], t, b, window_for(windows, pp["page"]),
                                                    wipe=vraag_wipe_boxes(pp["page"], t, b)))
-                                texts.append(format_block_text(pp["page"], y0 + 0.5, y1 - 0.5))
+                                texts.append(ak_block_text(pp["page"], y0 + 0.5, y1 - 0.5))
                             ctxs.append(dict(kind="ctx", n=nctx, image=save(imgs, f"{base}-context{nctx}.png"),
                                              text="\n".join(texts), before_vraag=num))
                         # "N@>y": the lines above the context block ("Gebruik bron 12.")
@@ -473,7 +533,7 @@ def main():
                         pw = window_for(windows, pp["page"])
                         imgs.append(render(pp["page"], t, b, pw,
                                            wipe=clamp_wipe(wipe_all_except(pp["page"], t, b, pw, keep), keep)))
-                        texts.append(format_block_text(pp["page"], y0 + 0.5, y1 - 0.5))
+                        texts.append(ak_block_text(pp["page"], y0 + 0.5, y1 - 0.5))
                     for l in intro + vl:
                         used.add(id(l))
                     questions.append(dict(number=num, image=save(imgs, f"{base}-vraag{num}.png"),
@@ -549,8 +609,9 @@ def main():
                 # ... and so does a kader whose bottom line sits below the
                 # footer top (VWO-AK-21-I-O.pdf bron 4: box to y=785.3, footer
                 # images from y=774). The footer images themselves were
-                # removed from the in-memory document (see main()).
-                kad = [d[3] for d in p["draws"] if lo - 4 <= d[1] < hi and d[3] < p["limit"] + 20]
+                # removed from the in-memory document (see main()). VWO-AK-21-III-O.pdf
+                # bron 18: kader to y=790.5, hence limit + 25.
+                kad = [d[3] for d in p["draws"] if lo - 4 <= d[1] < hi and d[3] < p["limit"] + 25]
                 if kad and max(kad) > ly1:
                     ly1 = max(kad) + 1.0
                     b = min(max(b, ly1 + 1), ly1 + 1)
@@ -569,7 +630,7 @@ def main():
                 for s in sl:
                     if s["kind"] != "image" or s["bbox"][1] < p["limit"]:
                         warnings.append(f"bron {c['nums']} p{p['pno']}: crop slices {s['snippet'][:40]!r}")
-                texts.append(format_block_text(page, y0, y1))
+                texts.append(ak_block_text(page, y0, y1))
             numtag = "-".join(str(n) for n in c["nums"])
             c["n"] = numtag
             c["image"] = save(imgs, f"{base}-bron{numtag}.png")
