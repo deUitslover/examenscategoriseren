@@ -1,0 +1,629 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "source": "VWO Aardrijkskunde 2025-I",
+  "answers": [
+   {
+    "title": "BRICS en G7",
+    "question_number": 1,
+    "answer_text": "• Een voorbeeld van een politiek kenmerk is: de G7-landen zijn allemaal democratische (rechts)staten / landen met vrijheid van meningsuiting (terwijl bij BRICS ook landen horen met autoritaire / dictatoriale regimes).\n• Een voorbeeld van een cultureel kenmerk is: de G7-landen worden (in het algemeen / op Japan na) gekenmerkt door een Westerse cultuur / overwegend christelijke traditie (terwijl tussen de landen van BRICS grotere cultuurverschillen bestaan).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een politiek kenmerk is: de G7-landen zijn allemaal democratische (rechts)staten / landen met vrijheid van meningsuiting (terwijl bij BRICS ook landen horen met autoritaire / dictatoriale regimes)."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een cultureel kenmerk is: de G7-landen worden (in het algemeen / op Japan na) gekenmerkt door een Westerse cultuur / overwegend christelijke traditie (terwijl tussen de landen van BRICS grotere cultuurverschillen bestaan)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-brics-en-g7-antw1.png"
+    ]
+   },
+   {
+    "title": "BRICS en G7",
+    "question_number": 2,
+    "answer_text": "Een voorbeeld van een juist antwoord is: Saudi-Arabië en Iran willen (met hun toetreding tot BRICS) hun politiek macht / culturele invloed uitbreiden (om tegenwicht te bieden aan de G7-landen).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Saudi-Arabië en Iran willen (met hun toetreding tot BRICS) hun politiek macht / culturele invloed uitbreiden (om tegenwicht te bieden aan de G7-landen)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-brics-en-g7-antw2.png"
+    ]
+   },
+   {
+    "title": "BRICS en G7",
+    "question_number": 3,
+    "answer_text": "• India\n• Een voorbeeld van een juist antwoord is: India heeft (door het gedaalde vruchtbaarheidscijfer / de dalende groene druk) de komende decennia relatief veel mensen in de werkende leeftijdsklassen / een lage demografische druk.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "India"
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist antwoord is: India heeft (door het gedaalde vruchtbaarheidscijfer / de dalende groene druk) de komende decennia relatief veel mensen in de werkende leeftijdsklassen / een lage demografische druk."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-brics-en-g7-antw3.png"
+    ]
+   },
+   {
+    "title": "BRICS en G7",
+    "question_number": 4,
+    "answer_text": "• Voorbeelden van juiste economische argumenten vóór de stelling zijn:\n  − China zal dan het hoogste bbp ter wereld hebben.\n  − China heeft de laatste decennia veel geïnvesteerd (in grondstoffen) in andere landen (en dat zal zich in de toekomst uitbetalen).\n• Voorbeelden van juiste politieke argumenten vóór de stelling zijn:\n  − China heeft zijn politieke / militaire invloed de laatste jaren sterk uitgebreid.\n  − Het politieke systeem in China is in de mogelijkheid om snel / daadkrachtig / slagvaardig besluiten te nemen.\n• Uit het demografische argument tegen de stelling moet blijken dat de bevolkingsomvang van China de komende decennia (sterk) zal gaan dalen / China (sterk) zal vergrijzen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "een juist economisch argument vóór de stelling"
+     },
+     {
+      "points": 1,
+      "description": "een juist politiek argument vóór de stelling"
+     },
+     {
+      "points": 1,
+      "description": "Uit het demografische argument tegen de stelling moet blijken dat de bevolkingsomvang van China de komende decennia (sterk) zal gaan dalen / China (sterk) zal vergrijzen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-brics-en-g7-antw4.png"
+    ]
+   },
+   {
+    "title": "Ontwikkelingen in de ruimtevaart",
+    "question_number": 5,
+    "answer_text": "• Uit het antwoord moet blijken dat de Verenigde Staten en de Sovjet-Unie in de periode 1960 - 1990 streden om de (hegemoniale / geopolitieke) macht in de wereld.\n• Uit het antwoord moet blijken dat de dominante positie van de Verenigde Staten en de Sovjet-Unie in het aantal raketlanceringen afgenomen is / er nu meerdere landen zijn met een aanzienlijk aandeel in het aantal raketlanceringen.\n• Uit het antwoord moet blijken dat de rol van staten / overheden afgenomen is, doordat raketten steeds vaker worden gelanceerd door commerciële bedrijven.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de Verenigde Staten en de Sovjet-Unie in de periode 1960 - 1990 streden om de (hegemoniale / geopolitieke) macht in de wereld."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de dominante positie van de Verenigde Staten en de Sovjet-Unie in het aantal raketlanceringen afgenomen is / er nu meerdere landen zijn met een aanzienlijk aandeel in het aantal raketlanceringen."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de rol van staten / overheden afgenomen is, doordat raketten steeds vaker worden gelanceerd door commerciële bedrijven."
+     }
+    ],
+    "grading_note": "Aan een antwoord dat bij de eerste deelscore alléén verwijst naar de Koude Oorlog geen scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-ontwikkelingen-in-de-ruimtevaart-antw5.png"
+    ]
+   },
+   {
+    "title": "Ontwikkelingen in de ruimtevaart",
+    "question_number": 6,
+    "answer_text": "Een juist antwoord bevat de volgende elementen:\n• Een voorbeeld vanuit verbeterde / snellere communicatie gekoppeld aan een schaalniveau.\n• Een voorbeeld vanuit verbeterd / sneller transport gekoppeld aan een ander schaalniveau.\n\nEen voorbeeld van een juist antwoord is:\n• Door satellietcommunicatie is overal ter wereld / ook ver op zee (ook in gebieden zonder internetaansluiting) communicatie mogelijk.\n• Door satellietdata kan met navigatiesystemen sneller / makkelijk binnenlands vervoer / transport plaatsvinden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld vanuit verbeterde / snellere communicatie gekoppeld aan een schaalniveau."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld vanuit verbeterd / sneller transport gekoppeld aan een ander schaalniveau."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-ontwikkelingen-in-de-ruimtevaart-antw6.png"
+    ]
+   },
+   {
+    "title": "Ontwikkelingen in de ruimtevaart",
+    "question_number": 7,
+    "answer_text": "Voorbeelden van juiste redenen zijn:\n− India / China / Japan hebben zelf voldoende financiële mogelijkheden om een ruimtevaartprogramma uit te voeren.\n− India en China / Japan en China zijn concurrenten van elkaar.\n− Kleinere / (Semi-)perifere landen in Azië hebben andere prioriteiten dan het opzetten van een gezamenlijk ruimtevaartprogramma.\n− De samenwerking in Azië / ASEAN is vooral gericht op economische integratie.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-ontwikkelingen-in-de-ruimtevaart-antw7.png"
+    ]
+   },
+   {
+    "title": "Ontwikkelingen in de ruimtevaart",
+    "question_number": 8,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• In de ruimte bestaan geen staatkundige grenzen (tussen landen) / hebben landen geen territorium / De ruimte is van iedereen,\n• zodat er geen wetgeving in de ruimte is / landen (en bedrijven) vrij hun gang kunnen gaan.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In de ruimte bestaan geen staatkundige grenzen (tussen landen) / hebben landen geen territorium / De ruimte is van iedereen,"
+     },
+     {
+      "points": 1,
+      "description": "zodat er geen wetgeving in de ruimte is / landen (en bedrijven) vrij hun gang kunnen gaan."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-ontwikkelingen-in-de-ruimtevaart-antw8.png"
+    ]
+   },
+   {
+    "title": "De uitbarsting van La Soufrière",
+    "question_number": 9,
+    "answer_text": "a - b - e - c - d",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "a - b - e - c - d"
+     },
+     {
+      "points": 1,
+      "description": "als door het weglaten van een foutief geplaatste letter een verder foutloze reeks ontstaat"
+     }
+    ],
+    "grading_note": "Als door het weglaten van een foutief geplaatste letter een verder foutloze reeks ontstaat, 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-uitbarsting-van-la-soufriere-antw9.png"
+    ]
+   },
+   {
+    "title": "De uitbarsting van La Soufrière",
+    "question_number": 10,
+    "answer_text": "• Uit de omschrijving moet blijken dat een pyroklastische stroom een (heet) mengsel / (hete) wolk van vulkanisch materiaal is die bij een vulkaanuitbarsting (op hoge snelheid) van een vulkaanhelling stroomt.\n• hazard management",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de omschrijving moet blijken dat een pyroklastische stroom een (heet) mengsel / (hete) wolk van vulkanisch materiaal is die bij een vulkaanuitbarsting (op hoge snelheid) van een vulkaanhelling stroomt."
+     },
+     {
+      "points": 1,
+      "description": "hazard management"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-uitbarsting-van-la-soufriere-antw10.png"
+    ]
+   },
+   {
+    "title": "De uitbarsting van La Soufrière",
+    "question_number": 11,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• de vulkanische as (door de enorme kracht van de uitbarsting) hoger kwam dan de luchtlaag waarin de noordoostpassaat waait / de overheersende wind waait,\n• waardoor de vulkanische as (met de straalstroom mee) naar het oosten werd geblazen / niet (met de noordoostpassaat mee) in westelijke richting werd geblazen (en dus in Barbados terecht kwam).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de vulkanische as (door de enorme kracht van de uitbarsting) hoger kwam dan de luchtlaag waarin de noordoostpassaat waait / de overheersende wind waait,"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de vulkanische as (met de straalstroom mee) naar het oosten werd geblazen / niet (met de noordoostpassaat mee) in westelijke richting werd geblazen (en dus in Barbados terecht kwam)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-uitbarsting-van-la-soufriere-antw11.png"
+    ]
+   },
+   {
+    "title": "De uitbarsting van La Soufrière",
+    "question_number": 12,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• bij / ten oosten van Barbados subductie plaatsvindt (van de Zuid-Amerikaanse plaat onder de Caribische plaat),\n• waarbij sedimenten van de onderduikende plaat (Zuid-Amerikaanse plaat) worden afgeschraapt\n• die accumuleren / ophopen / plooien tot boven de zeespiegel (en een eiland hebben gevormd).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "bij / ten oosten van Barbados subductie plaatsvindt (van de Zuid-Amerikaanse plaat onder de Caribische plaat),"
+     },
+     {
+      "points": 1,
+      "description": "waarbij sedimenten van de onderduikende plaat (Zuid-Amerikaanse plaat) worden afgeschraapt"
+     },
+     {
+      "points": 1,
+      "description": "die accumuleren / ophopen / plooien tot boven de zeespiegel (en een eiland hebben gevormd)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-uitbarsting-van-la-soufriere-antw12.png"
+    ]
+   },
+   {
+    "title": "Iceberg Alley",
+    "question_number": 13,
+    "answer_text": "a 4\nb 2\nc 3\nd 1",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-iceberg-alley-antw13.png"
+    ]
+   },
+   {
+    "title": "Iceberg Alley",
+    "question_number": 14,
+    "answer_text": "• Een voorbeeld van een juiste oorzaak waardoor het aantal ijsbergen kan toenemen, is: door temperatuurstijging zullen makkelijker / sneller stukken ijs van het landijs / een gletsjer afbreken en in zee terecht komen.\n• Voorbeelden van juiste oorzaken waardoor het aantal ijsbergen kan afnemen, zijn:\n  − Door temperatuurstijging is er steeds minder landijs / zijn er minder gletsjers / bereiken gletsjers de zee niet meer.\n  − Door temperatuurstijging zullen de ijsbergen al verder noordelijk gesmolten zijn.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "een juiste oorzaak waardoor het aantal ijsbergen kan toenemen"
+     },
+     {
+      "points": 1,
+      "description": "een juiste oorzaak waardoor het aantal ijsbergen kan afnemen"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-iceberg-alley-antw14.png"
+    ]
+   },
+   {
+    "title": "Iceberg Alley",
+    "question_number": 15,
+    "answer_text": "Uit het antwoord moet blijken dat ijsbergen (uit Groenland) worden getransporteerd door een koude zeestroom (waardoor de ijsbergen niet snel smelten).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat ijsbergen (uit Groenland) worden getransporteerd door een koude zeestroom (waardoor de ijsbergen niet snel smelten)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-iceberg-alley-antw15.png"
+    ]
+   },
+   {
+    "title": "Iceberg Alley",
+    "question_number": 16,
+    "answer_text": "Uit de beschrijving moet blijken dat door het smelten van de ijskap\n• de hoeveelheid zoetwater (met een lagere dichtheid) in het zeewater toeneemt / het zoutgehalte in het zeewater lager wordt,\n• waardoor het zeewater moeilijker naar de bodem zinkt\n• en de circulatie van zeestromen / de warme Golfstroom in de Atlantische Oceaan zal vertragen / afzwakken / verplaatsen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de hoeveelheid zoetwater (met een lagere dichtheid) in het zeewater toeneemt / het zoutgehalte in het zeewater lager wordt,"
+     },
+     {
+      "points": 1,
+      "description": "waardoor het zeewater moeilijker naar de bodem zinkt"
+     },
+     {
+      "points": 1,
+      "description": "en de circulatie van zeestromen / de warme Golfstroom in de Atlantische Oceaan zal vertragen / afzwakken / verplaatsen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-iceberg-alley-antw16.png"
+    ]
+   },
+   {
+    "title": "Het drielandenpunt Venezuela, Guyana en Brazilië",
+    "question_number": 17,
+    "answer_text": "uitspraak 1: juist / onjuist\nuitspraak 2: onjuist\nuitspraak 3: juist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-het-drielandenpunt-venezuela-guyana-en-brazilie-antw17.png"
+    ]
+   },
+   {
+    "title": "Het drielandenpunt Venezuela, Guyana en Brazilië",
+    "question_number": 18,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• in de periode oktober - maart de ITCZ ten zuiden van de Guyanasavanne / het Hoogland van Guyana ligt,\n• waardoor de Guyanasavanne (als het gebied onder invloed van de noordoostpassaat staat) aan de lijzijde van het Hoogland van Guyana / van het omliggende gebergte komt te liggen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in de periode oktober - maart de ITCZ ten zuiden van de Guyanasavanne / het Hoogland van Guyana ligt,"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de Guyanasavanne (als het gebied onder invloed van de noordoostpassaat staat) aan de lijzijde van het Hoogland van Guyana / van het omliggende gebergte komt te liggen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-het-drielandenpunt-venezuela-guyana-en-brazilie-antw18.png"
+    ]
+   },
+   {
+    "title": "Het drielandenpunt Venezuela, Guyana en Brazilië",
+    "question_number": 19,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de Roraima tafelberg een geïsoleerde / moeilijk toegankelijke ligging heeft, (oorzaak)\n• waardoor planten- en diersoorten op het plateau van de Roraima tafelberg zich zonder invloeden van buitenaf konden ontwikkelen / uit andere gebieden zich niet op het plateau van de Roraima tafelberg konden vestigen. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de Roraima tafelberg een geïsoleerde / moeilijk toegankelijke ligging heeft, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor planten- en diersoorten op het plateau van de Roraima tafelberg zich zonder invloeden van buitenaf konden ontwikkelen / uit andere gebieden zich niet op het plateau van de Roraima tafelberg konden vestigen. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-het-drielandenpunt-venezuela-guyana-en-brazilie-antw19.png"
+    ]
+   },
+   {
+    "title": "Het drielandenpunt Venezuela, Guyana en Brazilië",
+    "question_number": 20,
+    "answer_text": "De juiste beschrijving moet de volgende drie stappen bevatten:\n• Goudaders ontstaan bij (langzame / partiële) stolling van magma.\n• Door exogene krachten / verwering en/of erosie worden (de bovenliggende gesteenten en) deze goudaders afgebroken tot gouddeeltjes.\n• De gouddeeltjes worden door rivieren (naar Guyana en Suriname) getransporteerd (waarbij de gouddeeltjes worden afgezet).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Goudaders ontstaan bij (langzame / partiële) stolling van magma."
+     },
+     {
+      "points": 1,
+      "description": "Door exogene krachten / verwering en/of erosie worden (de bovenliggende gesteenten en) deze goudaders afgebroken tot gouddeeltjes."
+     },
+     {
+      "points": 1,
+      "description": "De gouddeeltjes worden door rivieren (naar Guyana en Suriname) getransporteerd (waarbij de gouddeeltjes worden afgezet)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-het-drielandenpunt-venezuela-guyana-en-brazilie-antw20.png"
+    ]
+   },
+   {
+    "title": "De fast fashion desert in Chili",
+    "question_number": 21,
+    "answer_text": "• Een voorbeeld van een juist antwoord is: bij neoliberaal beleid legt de overheid bedrijven relatief weinig regels op (zodat handelaren eenvoudig afgedankte kleding kunnen opkopen / dumpen).\n• Voorbeelden van juiste antwoorden zijn:\n  − Bij neoliberaal beleid kunnen (sociale) voorzieningen voor een deel van de bevolking (door marktwerking) minder toegankelijk / betaalbaar worden.\n  − Bij neoliberaal beleid zijn belastingen (relatief) laag (zodat de welvaartverschillen zullen toenemen).\n• gini-coëfficiënt / Lorenzcurve",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist antwoord is: bij neoliberaal beleid legt de overheid bedrijven relatief weinig regels op (zodat handelaren eenvoudig afgedankte kleding kunnen opkopen / dumpen)."
+     },
+     {
+      "points": 1,
+      "description": "een juist antwoord over (sociale) voorzieningen / belastingen bij neoliberaal beleid"
+     },
+     {
+      "points": 1,
+      "description": "gini-coëfficiënt / Lorenzcurve"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-fast-fashion-desert-in-chili-antw21.png"
+    ]
+   },
+   {
+    "title": "De fast fashion desert in Chili",
+    "question_number": 22,
+    "answer_text": "Uit het antwoord moeten blijken dat\n• Chili de nadelige gevolgen ondervindt van de consumptie van kleding in andere (vooral centrum)landen\n• en de kleding binnen Chili in een afgelegen / perifeer gebied wordt gedumpt.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Chili de nadelige gevolgen ondervindt van de consumptie van kleding in andere (vooral centrum)landen"
+     },
+     {
+      "points": 1,
+      "description": "en de kleding binnen Chili in een afgelegen / perifeer gebied wordt gedumpt."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-fast-fashion-desert-in-chili-antw22.png"
+    ]
+   },
+   {
+    "title": "De fast fashion desert in Chili",
+    "question_number": 23,
+    "answer_text": "Uit het antwoord moet blijken dat er sprake is van afwenteling in tijd / het lang duurt voordat alle kleding vergaan is.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat er sprake is van afwenteling in tijd / het lang duurt voordat alle kleding vergaan is."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-fast-fashion-desert-in-chili-antw23.png"
+    ]
+   },
+   {
+    "title": "De fast fashion desert in Chili",
+    "question_number": 24,
+    "answer_text": "Uit het antwoord moet blijken dat Chili geen perifeer land meer is / tegenwoordig een semi-perifeer land is (en geen meer geld zou hoeven te verdienen aan het opkopen van afgedankte kleding).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat Chili geen perifeer land meer is / tegenwoordig een semi-perifeer land is (en geen meer geld zou hoeven te verdienen aan het opkopen van afgedankte kleding)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-de-fast-fashion-desert-in-chili-antw24.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 25,
+    "answer_text": "Juiste voorbeelden zijn:\n− VINEX-wijken (zoals Ypenburg) worden tegen bestaande steden aangebouwd. (lokaal schaalniveau)\n− De uitbreiding van glastuinbouw vindt vooral plaats op plekken waar al glastuinbouw is. (regionaal schaalniveau)\n− Landelijke gebieden (zoals het Groene Hart) worden onbebouwd gelaten. (nationaal / regionaal schaalniveau)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste voorbeeld"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste voorbeeld (mits op een ander schaalniveau dan het eerste)"
+     }
+    ],
+    "grading_note": "De schaalniveaus hoeven niet expliciet in het antwoord genoemd te worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw25.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 26,
+    "answer_text": "Uit het antwoord moet blijken dat de Randstad internationaal met andere grootstedelijke gebieden in Europa moet kunnen concurreren.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de Randstad internationaal met andere grootstedelijke gebieden in Europa moet kunnen concurreren."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw26.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 27,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• In VINEX-wijken staan vooral (dure) koopwoningen\n• waar met name mensen uit hogere inkomensgroepen / (jonge) tweeverdieners uit de stad naartoe verhuisden,\n• zodat mensen uit lagere inkomensgroepen geconcentreerd in de wijken in de stad bleven wonen (en er meer scheiding ontstond).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In VINEX-wijken staan vooral (dure) koopwoningen"
+     },
+     {
+      "points": 1,
+      "description": "waar met name mensen uit hogere inkomensgroepen / (jonge) tweeverdieners uit de stad naartoe verhuisden,"
+     },
+     {
+      "points": 1,
+      "description": "zodat mensen uit lagere inkomensgroepen geconcentreerd in de wijken in de stad bleven wonen (en er meer scheiding ontstond)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw27.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 28,
+    "answer_text": "Een juiste beschrijving moet de onderstaande stappen bevatten:\n• De (zuid-noord gerichte) zeestroom erodeert de Zandmotor / transporteert zand van de Zandmotor naar het noorden.\n• Getijdewerking / Golven zorgen ervoor dat het (extra aangevoerde) zand op het strand wordt gelegd.\n• Wind zorgt ervoor dat het zand (vanaf het strand) bijdraagt aan (extra) duinvorming.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De (zuid-noord gerichte) zeestroom erodeert de Zandmotor / transporteert zand van de Zandmotor naar het noorden."
+     },
+     {
+      "points": 1,
+      "description": "Getijdewerking / Golven zorgen ervoor dat het (extra aangevoerde) zand op het strand wordt gelegd."
+     },
+     {
+      "points": 1,
+      "description": "Wind zorgt ervoor dat het zand (vanaf het strand) bijdraagt aan (extra) duinvorming."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw28.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 29,
+    "answer_text": "• Juiste voorbeelden van actuele ruimtelijke vraagstukken zijn: het duurzaamheidsvraagstuk / leefbaarheidsvraagstuk / klimaatvraagstuk / / woningnood\n• Uit het antwoord moet blijken dat deze ruimtelijke vraagstukken niet stoppen bij stads- / gemeente- / of provinciegrenzen (en ze dus beter op nationaal schaalniveau aangepakt kunnen worden).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste voorbeelden van actuele ruimtelijke vraagstukken zijn: het duurzaamheidsvraagstuk / leefbaarheidsvraagstuk / klimaatvraagstuk / / woningnood"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat deze ruimtelijke vraagstukken niet stoppen bij stads- / gemeente- / of provinciegrenzen (en ze dus beter op nationaal schaalniveau aangepakt kunnen worden)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw29.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 30,
+    "answer_text": "Voorbeelden van juiste redenen zijn:\nEen hogere grondwaterstand in het veenweidegebied\n− gaat verdroging tegen.\n− gaat bodemdaling tegen.\n− gaat verzilting tegen.\n− zorgt voor een toename van de biodiversiteit.\n− vermindert de uitstoot van broeikasgassen / CO₂.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw30.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 31,
+    "answer_text": "Voorbeelden van juiste redenen zijn:\n− Regenwater infiltreert in de (zandige) duinen / in het (onbebouwde) natuurgebied langs de kust.\n− Onder de duinen bevindt zich van nature een zoetwaterbel (die aangevuld kan worden met water van elders).\n− De duinen fungeren als natuurlijke zuivering van het water.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw31.png"
+    ]
+   },
+   {
+    "title": "Nationale regie op de ruimtelijke ordening",
+    "question_number": 32,
+    "answer_text": "• Voorbeelden van een juist voordeel zijn:\n  − Door stroomopwaarts water te bergen / extra ruimte te maken voor rivieren kan wateroverlast in stroomafwaarts gelegen (grootstedelijke) gebieden (zoals Rotterdam) voorkomen worden.\n  − Er ontstaat meer ruimte voor natuur / recreatie.\n• Een voorbeeld van een juist nadeel is: als bewoonde gebieden / gebieden met economische activiteit onder water gezet worden, zal de schade aanzienlijk zijn / zullen bewoners gecompenseerd moeten worden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "een juist voordeel"
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist nadeel is: als bewoonde gebieden / gebieden met economische activiteit onder water gezet worden, zal de schade aanzienlijk zijn / zullen bewoners gecompenseerd moeten worden."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-vwo-2025-i-nationale-regie-op-de-ruimtelijke-ordening-antw32.png"
+    ]
+   }
+  ]
+ }
+}
