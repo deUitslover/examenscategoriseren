@@ -1,0 +1,97 @@
+{
+  "source": "VWO Aardrijkskunde 2026-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "VWO",
+  "exercises": [
+    {
+      "title": "De marathon van New York",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: New York Bevolking (193A-C)"
+      ]
+    },
+    {
+      "title": "Het leefgebied van de Sami",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Noord-Europa",
+        "Kaart 2: Aarde Klimaatgebieden en zeestromen",
+        "Kaart 3: Europa Economie (80A t/m 80F)"
+      ]
+    },
+    {
+      "title": "De Indische plaat",
+      "question_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek"
+      ]
+    },
+    {
+      "title": "Fysische geografie van Peru",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika Natuurkundig"
+      ]
+    },
+    {
+      "title": "Migratie vanuit Venezuela",
+      "question_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Amerika Staatkundig",
+        "Kaart 2: Zuid-Amerika Natuurkundig"
+      ]
+    },
+    {
+      "title": "Bebouwing aan de Nederlandse kust",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Nederland"
+      ]
+    },
+    {
+      "title": "De stad als gezonde leefomgeving",
+      "question_numbers": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "kaarten": []
+    }
+  ]
+}

@@ -68,6 +68,11 @@ from footer import footer_hashes  # noqa: E402
 BRON_RE = re.compile(r"^bron\s+(\d+)([a-z]?)$", re.I)
 START_RE = re.compile(r"^Gebruik (de |het |in het )?(bron|kaartenkatern)", re.I)
 BIJ_RE = re.compile(r"^Bij deze opgave (hoort|horen)", re.I)
+# 2026 layout (VWO-AK-26-I-O.pdf): opgave heading "Opgave 2 − Het leefgebied van
+# de Sami" (11.6pt TrebuchetMS-Bold) and a domain bar ("Wereld en Aarde") above it.
+OPGAVE_RE = re.compile(r"^Opgave\s+\d+\s*[‐‑‒–—−-]\s*(.+)$")
+_DOM = r"(Wereld|Aarde|Gebieden|Leefomgeving)"
+DOMAIN_RE = re.compile(rf"^{_DOM}(\s+en\s+{_DOM})?$")
 END_RE = re.compile(r"Noteer alleen (de nummers|letters en cijfers|de letters?)[^.]*\.\s*$", re.I)
 TAIL_RE = re.compile(r"^(Let op|Gebruik ongeveer|Noteer|Gebruik maximaal)", re.I)
 
@@ -165,11 +170,22 @@ def analyse_page(doc, pno, hashes):
         if l[1] >= limit and re.fullmatch(r"\d+", l[4]):
             pagenum = int(l[4])
     title, head = None, 0.0
-    for l in lines:
+    # domain bar at the top of a 2026 page: never content, never a title
+    dom = [l for l in lines if l[1] < 80 and l[6] and DOMAIN_RE.match(l[4])]
+    lines = [l for l in lines if l not in dom]
+    for l in dom:
+        head = max(head, l[3] + 0.5)
+    opg = [l for l in lines if l[1] < 160 and l[6] and OPGAVE_RE.match(l[4])]
+    if opg:
+        # the title is the name without "Opgave N − " (the same in every year)
+        l = opg[0]
+        title = (l[0], l[1], l[2], l[3], OPGAVE_RE.match(l[4]).group(1).strip(), l[5], l[6])
+        head = max(head, l[3])
+    for l in ([] if opg else lines):
         # a "bron 11" heading printed at 14pt (HAVO-GS-23-I-O.pdf p17) is not a title
         if l[1] < 130 and l[5] >= 13.5 and l[6] and not BRON_RE.match(l[4]):
             title, head = l, l[3]
-    if title is None and pagenum == 1:
+    if title is None and pagenum == 1 and not opg:
         # Some block titles are printed at 12pt instead of 14pt
         # (HAVO-GS-24-II-O.pdf "Ontdekkers en Hervormers", "Tijd van
         # Wereldoorlogen"): on a page numbered 1, accept the topmost line
@@ -194,7 +210,8 @@ def analyse_page(doc, pno, hashes):
         for l in lines:
             if BIJ_RE.match(l[4]) and l[1] < title[3] + 60:
                 head = max(head, l[3] + 0.5)
-    body = [l for l in lines if l[1] >= head - 0.5 and l[1] < limit and l is not title]
+    body = [l for l in lines if l[1] >= head - 0.5 and l[1] < limit and l is not title
+            and l not in opg]
     xl, xr = side_strips(page)
     images = [tuple(x[:4]) for x in get_blocks(page)
               if x[4] == "image" and x[1] < limit and x[3] > head and x[2] > xl and x[0] < xr]
@@ -220,6 +237,8 @@ def vraag_number(vl, v):
     # are not bold). Checked first because a "Let op:"-line printed further
     # left than the vraag text (HAVO-GS-23-II-O.pdf vraag 8) would otherwise
     # stop the leftmost-line scan below.
+    if v.get("number"):  # 2026 layout: crop_frame read it from "Vraag 13"
+        return v["number"]
     bold = [l for l in vl if l[6] and re.fullmatch(r"\d{1,2}", l[4])]
     if bold:
         return int(min(bold, key=lambda l: l[0])[4])
@@ -313,15 +332,21 @@ def main():
                     help="P:OLD:NEW: the bron heading 'bron OLD' on 0-based page P is really "
                          "bron NEW (HAVO-GS-24-II-O.pdf p6: the Punch-prent that vraag 11 "
                          "uses as bron 6 is headed 'bron 1')")
+    ap.add_argument("--bron-at", action="append", default=[],
+                    help="P:N: page P (0-based) is bron N although it has no 'bron N' heading "
+                         "(VWO-AK-26-I-O.pdf p1: bron 1 is a kader without heading); a "
+                         "synthetic heading is placed just above the page's first content")
     ap.add_argument("--tail", action="append", default=[],
                     help="N@y: everything between the end of vraag N and y belongs to vraag N "
                          "(an answer table under the vraag, VWO-AK-21-II-O.pdf vraag 8)")
     args = ap.parse_args()
     tails = {int(t.split("@")[0]): float(t.split("@")[1]) for t in args.tail}
+    bron_at = {int(b.split(":")[0]): b.split(":")[1] for b in args.bron_at}
     drop_bron = {(d.split("@")[0], int(d.split("@")[1])) for d in args.drop_bron}
     renum = {(int(r.split(":")[0]), r.split(":")[1]): r.split(":")[2] for r in args.renum}
     drops = {(int(d.split("@")[0]), int(d.split("@")[1])) for d in args.drop}
     orphan = []
+    warnings_pre = []
     cuts = {int(c.split("@")[0]): float(c.split("@")[1]) for c in args.cut}
 
     m = re.match(r"(vwo|havo)-aardrijkskunde-(\d{4})-([ivx]+)$", args.slug)
@@ -347,6 +372,14 @@ def main():
     hashes = footer_hashes(doc)
     windows = ak_exam_window(doc)
     pages = [analyse_page(doc, i, hashes) for i in range(len(doc)) if i not in args.skip_page]
+    for p in pages:
+        if p["pno"] in bron_at and not p["heads"]:
+            ys = [l[1] for l in p["lines"]] + [b[1] for b in p["images"]] + [d[1] for d in p["draws"]]
+            y = max(min(ys) - 2, p["head"] + 0.5)
+            h = (p["page"].rect.width / 2, y, p["page"].rect.width / 2, y,
+                 f"bron {bron_at[p['pno']]}", 12.0, True)
+            p["heads"] = [h]
+            warnings_pre.append(f"p{p['pno']}: geen bronkop, behandeld als bron {bron_at[p['pno']]} (--bron-at)")
     # Remove the footer graphics (logo, badge, QR code) from the IN-MEMORY
     # document once every page has been analysed: a bron kader that runs into
     # the footer band can then be rendered whole without a QR code on top of
@@ -381,7 +414,7 @@ def main():
                 sys.exit(f"page {p['pno']}: content before the first block title")
             blocks[-1]["pages"].append(p)
 
-    warnings = []
+    warnings = list(warnings_pre)
     draft = {"blocks": [], "width": None}
     widths = set()
 
