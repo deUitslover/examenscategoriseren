@@ -67,10 +67,31 @@ def find_question_starts(lines, question_numbers):
         # lone letter, so letter_pat alone misses it.
         letter_note_pat = re.compile(r"^[A-F]\s+\S")
         merged_mc_pat = re.compile(rf"^{n}\s+[A-F]$")
+        # Layout from 2026 on (VWO-AK-26-I-CV.pdf): no "Vraag / Antwoord /
+        # Scores" header row; every answer starts with a row "Vraag" + bold
+        # "N" + "maximumscore K", where "Vraag" and "N" are usually two
+        # separate lines at the same y0 (sometimes merged into "Vraag N").
+        # Matched first and only on lines starting with "Vraag", so older
+        # layouts (whose header "Vraag" line is followed by "Antwoord", not
+        # a number) are unaffected.
+        vraag_merged_pat = re.compile(rf"^Vraag\s+{n}\b")
         found = None
         for i in range(cursor, len(lines)):
             pi, y0, y1, text = lines[i]
             t = text.strip()
+            if vraag_merged_pat.match(t):
+                found = (pi, y0)
+                cursor = i + 1
+                break
+            if t == "Vraag":
+                nxt = [
+                    lines[j] for j in range(i + 1, min(len(lines), i + 4))
+                    if lines[j][0] == pi and abs(lines[j][1] - y0) < 1.5
+                ]
+                if any(w[3].strip() == str(n) for w in nxt):
+                    found = (pi, y0)
+                    cursor = i + 1
+                    break
             if merged_mc_pat.match(t):
                 found = (pi, y0)
                 cursor = i + 1
