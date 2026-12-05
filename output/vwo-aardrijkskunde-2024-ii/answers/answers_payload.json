@@ -1,0 +1,632 @@
+{
+  "payload": {
+    "subject_name": "Aardrijkskunde",
+    "level": "VWO",
+    "source": "VWO Aardrijkskunde 2024-II",
+    "answers": [
+      {
+        "title": "Landenvergelijking MINT-landen",
+        "question_number": 1,
+        "answer_text": "• Indonesië ligt in een regio met een groeiende economie / dicht bij grote opkomende landen (China / India) / aan drukbevaren handelsroutes.\n• Uit het antwoord moet blijken dat het aandeel mensen werkzaam in de primaire sector zal afnemen / secundaire (en/of tertiaire) sector zal toenemen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Indonesië ligt in een regio met een groeiende economie / dicht bij grote opkomende landen (China / India) / aan drukbevaren handelsroutes."
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat het aandeel mensen werkzaam in de primaire sector zal afnemen / secundaire (en/of tertiaire) sector zal toenemen."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-antw1.png"
+        ]
+      },
+      {
+        "title": "Landenvergelijking MINT-landen",
+        "question_number": 2,
+        "answer_text": "Een juiste uitleg is:\n• Nigeria heeft op dit moment een groter aandeel jongeren / relatief minder mensen in de (arbeids)productieve leeftijdsgroep (dan de andere MINT-landen, (oorzaak)\n• waardoor de kosten (van bijvoorbeeld onderwijs) relatief hoog zijn ten opzichte van het bnp / de belastinginkomsten. (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Nigeria heeft op dit moment een groter aandeel jongeren / relatief minder mensen in de (arbeids)productieve leeftijdsgroep (dan de andere MINT-landen, (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor de kosten (van bijvoorbeeld onderwijs) relatief hoog zijn ten opzichte van het bnp / de belastinginkomsten. (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-antw2.png"
+        ]
+      },
+      {
+        "title": "Landenvergelijking MINT-landen",
+        "question_number": 3,
+        "answer_text": "Hoe hoger de economische complexiteit (ECI), hoe hoger het bnp per hoofd van een land.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Hoe hoger de economische complexiteit (ECI), hoe hoger het bnp per hoofd van een land."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-antw3.png"
+        ]
+      },
+      {
+        "title": "Landenvergelijking MINT-landen",
+        "question_number": 4,
+        "answer_text": "• Ik ben het eens met deze stelling.\n  Juiste argumenten vóór de stelling zijn:\n  − De export van Mexico is vooral gericht op één land.\n  − Het (drugsgerelateerde) geweld maakt Mexico kwetsbaar.\n\nof\n\n• Ik ben het oneens met deze stelling.\n  Juiste argumenten tegen de stelling zijn:\n  − Mexico maakt deel uit van een van de machtigste / grootste handelsblokken ter wereld / de NAFTA.\n  − De export van Mexico bestaat uit hoogwaardige industrieproducten / grondstoffen waar (in de Verenigde Staten) veel vraag naar is.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste argument (vóór of tegen de stelling)"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste argument (vóór of tegen de stelling)"
+          }
+        ],
+        "grading_note": "Per juist argument 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-antw4.png"
+        ]
+      },
+      {
+        "title": "Landenvergelijking MINT-landen",
+        "question_number": 5,
+        "answer_text": "Een juiste redenering is:\n• Bij het opstellen van landenlijstjes als BRIC en MINT worden geen kenmerken meegewogen vanuit de politieke dimensie / alleen kenmerken meegewogen vanuit de economische en sociaal-culturele dimensie,\n• terwijl (bijvoorbeeld) ook politieke ontwikkelingen een belangrijke rol spelen in de (economische) ontwikkeling van landen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Bij het opstellen van landenlijstjes als BRIC en MINT worden geen kenmerken meegewogen vanuit de politieke dimensie / alleen kenmerken meegewogen vanuit de economische en sociaal-culturele dimensie,"
+          },
+          {
+            "points": 1,
+            "description": "terwijl (bijvoorbeeld) ook politieke ontwikkelingen een belangrijke rol spelen in de (economische) ontwikkeling van landen."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-landenvergelijking-mint-landen-antw5.png"
+        ]
+      },
+      {
+        "title": "Digitalisering in Afrika",
+        "question_number": 6,
+        "answer_text": "uitspraak 1: juist\nuitspraak 2: onjuist\nuitspraak 3: onjuist",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie juiste antwoorden"
+          },
+          {
+            "points": 1,
+            "description": "twee juiste antwoorden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-antw6.png"
+        ]
+      },
+      {
+        "title": "Digitalisering in Afrika",
+        "question_number": 7,
+        "answer_text": "Een juiste redenering is:\n• In Afrika werken veel mensen in de informele sector / hebben veel mensen geen vast inkomen,\n• zodat zij geen bankrekening hebben en geen abonnement kunnen / willen afsluiten.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "In Afrika werken veel mensen in de informele sector / hebben veel mensen geen vast inkomen,"
+          },
+          {
+            "points": 1,
+            "description": "zodat zij geen bankrekening hebben en geen abonnement kunnen / willen afsluiten."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-antw7.png"
+        ]
+      },
+      {
+        "title": "Digitalisering in Afrika",
+        "question_number": 8,
+        "answer_text": "Juiste redenen zijn:\n− Technologiehubs als Konza Technopolis zullen zorgen voor een toename van het aantal hoogopgeleide mensen.\n− Door technologiehubs als Konza Technopolis worden buitenlandse bedrijven en/of buitenlands kapitaal aangetrokken.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste reden"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste reden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-antw8.png"
+        ]
+      },
+      {
+        "title": "Digitalisering in Afrika",
+        "question_number": 9,
+        "answer_text": "Een juiste redenering is:\n• Door de investeringen kan Kenia zich sneller / beter ontwikkelen dan andere landen / buurlanden (en kunnen de economische verschillen tussen landen groter worden),\n• maar ook kan deze regio binnen Kenia zich sneller / beter ontwikkelen dan andere regio’s in Kenia (en kunnen de economische verschillen binnen Kenia groter worden).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Door de investeringen kan Kenia zich sneller / beter ontwikkelen dan andere landen / buurlanden (en kunnen de economische verschillen tussen landen groter worden),"
+          },
+          {
+            "points": 1,
+            "description": "maar ook kan deze regio binnen Kenia zich sneller / beter ontwikkelen dan andere regio’s in Kenia (en kunnen de economische verschillen binnen Kenia groter worden)."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-digitalisering-in-afrika-antw9.png"
+        ]
+      },
+      {
+        "title": "Geschiedenis van de platentektoniek",
+        "question_number": 10,
+        "answer_text": "a (mid)oceanische rug\nb (diepzee)trog\nc lithosfeer",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie juiste antwoorden"
+          },
+          {
+            "points": 1,
+            "description": "twee juiste antwoorden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-antw10.png"
+        ]
+      },
+      {
+        "title": "Geschiedenis van de platentektoniek",
+        "question_number": 11,
+        "answer_text": "Een juiste redenering is:\n• Aan de westkant van Noorwegen / Bij Schotland en/of Ierland en aan de oostkant van Groenland liggen gebergten die zijn ontstaan tijdens de Caledonische plooiingsfase / met dezelfde ouderdom,\n• waaruit aardwetenschappers de conclusie trokken dat deze gebergten ooit één waren / aan elkaar vast gezeten moeten hebben (en door sea-floor-spreading / divergentie van elkaar weg geduwd zijn).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Aan de westkant van Noorwegen / Bij Schotland en/of Ierland en aan de oostkant van Groenland liggen gebergten die zijn ontstaan tijdens de Caledonische plooiingsfase / met dezelfde ouderdom,"
+          },
+          {
+            "points": 1,
+            "description": "waaruit aardwetenschappers de conclusie trokken dat deze gebergten ooit één waren / aan elkaar vast gezeten moeten hebben (en door sea-floor-spreading / divergentie van elkaar weg geduwd zijn)."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-antw11.png"
+        ]
+      },
+      {
+        "title": "Geschiedenis van de platentektoniek",
+        "question_number": 12,
+        "answer_text": "subductie / convergentie / slab pull",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "subductie / convergentie / slab pull"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-antw12.png"
+        ]
+      },
+      {
+        "title": "Geschiedenis van de platentektoniek",
+        "question_number": 13,
+        "answer_text": "a (Hawaii): 2 en 6\nb (Centraal-Amerika): 3 en 5\nc (Himalaya): 4 en 8\nd (Zuidoost-Indische rug): 1 en 7",
+        "scoring_steps": [
+          {
+            "points": 3,
+            "description": "acht juiste antwoorden"
+          },
+          {
+            "points": 2,
+            "description": "zeven of zes juiste antwoorden"
+          },
+          {
+            "points": 1,
+            "description": "vijf of vier juiste antwoorden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-geschiedenis-van-de-platentektoniek-antw13.png"
+        ]
+      },
+      {
+        "title": "Overstromingen in Venetië",
+        "question_number": 14,
+        "answer_text": "Een juiste beschrijving moet onderstaande drie stappen bevatten:\n• In de periode oktober - april zijn er vaak stormen / harde winden (vanuit het zuiden) op de Adriatische Zee / in het Middellandse Zeegebied.\n• De Golf van Venetië heeft periodiek te maken met extra hoge vloed / springtij (waardoor het zeewater hoger staat).\n• Het noordelijk deel van de Adriatische Zee is een doodlopende zeearm, waardoor het zeewater (bij storm / harde wind vanuit het zuiden) opgestuwd wordt.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "In de periode oktober - april zijn er vaak stormen / harde winden (vanuit het zuiden) op de Adriatische Zee / in het Middellandse Zeegebied."
+          },
+          {
+            "points": 1,
+            "description": "De Golf van Venetië heeft periodiek te maken met extra hoge vloed / springtij (waardoor het zeewater hoger staat)."
+          },
+          {
+            "points": 1,
+            "description": "Het noordelijk deel van de Adriatische Zee is een doodlopende zeearm, waardoor het zeewater (bij storm / harde wind vanuit het zuiden) opgestuwd wordt."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-antw14.png"
+        ]
+      },
+      {
+        "title": "Overstromingen in Venetië",
+        "question_number": 15,
+        "answer_text": "• Juiste oorzaken op regionaal schaalniveau zijn:\n  − bodemdaling door grondwateronttrekking\n  − bodemdaling door (het gewicht van) bebouwing (op de relatief zwakke ondergrond)\n• Uit het antwoord moet blijken dat door opwarming van de aarde / klimaatverandering de zeespiegel stijgt.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "een juiste oorzaak op regionaal schaalniveau"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat door opwarming van de aarde / klimaatverandering de zeespiegel stijgt."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-antw15.png"
+        ]
+      },
+      {
+        "title": "Overstromingen in Venetië",
+        "question_number": 16,
+        "answer_text": "Een juiste redenering is:\n• Enerzijds is Venetië een toeristische stad met cultureel erfgoed dat beschermd moet worden / een stad met veel inwoners die beschermd moeten worden tegen overstromingen, (sociaal-culturele dimensie)\n• anderzijds moet het havengebied wel bereikbaar blijven voor de scheepvaart. (economische dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Enerzijds is Venetië een toeristische stad met cultureel erfgoed dat beschermd moet worden / een stad met veel inwoners die beschermd moeten worden tegen overstromingen, (sociaal-culturele dimensie)"
+          },
+          {
+            "points": 1,
+            "description": "anderzijds moet het havengebied wel bereikbaar blijven voor de scheepvaart. (economische dimensie)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-overstromingen-in-venetie-antw16.png"
+        ]
+      },
+      {
+        "title": "Grondstoffen in Suriname",
+        "question_number": 17,
+        "answer_text": "• Uit het antwoord moet blijken de bodem door het vochtige en warme klimaat / het tropisch regenwoudklimaat in Suriname makkelijk verweert / oxideert (waarbij bauxiet gevormd wordt).\n• Uit het antwoord moet blijken dat het laaggelegen (kust)gebied van Suriname aan een passieve continentrand ligt (waar de omstandigheden voor het ontstaan van aardolie gunstig zijn).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken de bodem door het vochtige en warme klimaat / het tropisch regenwoudklimaat in Suriname makkelijk verweert / oxideert (waarbij bauxiet gevormd wordt)."
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat het laaggelegen (kust)gebied van Suriname aan een passieve continentrand ligt (waar de omstandigheden voor het ontstaan van aardolie gunstig zijn)."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-antw17.png"
+        ]
+      },
+      {
+        "title": "Grondstoffen in Suriname",
+        "question_number": 18,
+        "answer_text": "Een juist antwoord is:\n• Grootschalige mijnbouwgebieden / mijnen in Suriname zijn (vooral) in handen van buitenlandse multinationals\n• en op lokaal / regionaal / op een lager schaalniveau wordt grond van de lokale bevolking ingenomen door (illegale) Braziliaanse mijnbouwers / goudzoekers uit andere landen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Grootschalige mijnbouwgebieden / mijnen in Suriname zijn (vooral) in handen van buitenlandse multinationals"
+          },
+          {
+            "points": 1,
+            "description": "en op lokaal / regionaal / op een lager schaalniveau wordt grond van de lokale bevolking ingenomen door (illegale) Braziliaanse mijnbouwers / goudzoekers uit andere landen."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-antw18.png"
+        ]
+      },
+      {
+        "title": "Grondstoffen in Suriname",
+        "question_number": 19,
+        "answer_text": "Juiste aanwijzingen zijn:\n− De export van Suriname bestaat voornamelijk uit één product (met een sterk wisselende prijs op de wereldmarkt).\n− De export van Suriname is voor ongeveer 70% gericht op slechts twee landen.\n− Het exportpakket van Suriname bestaat voornamelijk uit goederen uit de primaire sector / onbewerkte producten.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste aanwijzing"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste aanwijzing"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-antw19.png"
+        ]
+      },
+      {
+        "title": "Grondstoffen in Suriname",
+        "question_number": 20,
+        "answer_text": "• Juiste redenen vanuit de dimensie natuur zijn:\n  − De kleinschalige en traditionele goudwinning beslaat in totaal een groter oppervlak / is veel meer versnipperd dan de goudwinning door grootschalige multinationals.\n  − Bij de kleinschalige en traditionele goudwinning wordt giftig kwik gebruikt om goud van het erts te scheiden.\n• Juiste redenen vanuit de politieke dimensie zijn:\n  − De kleinschalige en traditionele goudwinning is in tegenstelling tot de goudwinning door grootschalige multinationals vaak illegaal.\n  − Het naleven van / De controle op milieuregels bij de kleinschalige en traditionele goudwinning is lastiger dan bij de goudwinning door grootschalige multinationals.\n• Een juiste reden vanuit de economische dimensie is:\n  − De Surinaamse staat loopt inkomsten mis doordat de kleinschalige en traditionele goudwinning niet in handen van de staat is.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "een juiste reden vanuit de dimensie natuur"
+          },
+          {
+            "points": 1,
+            "description": "een juiste reden vanuit de politieke dimensie"
+          },
+          {
+            "points": 1,
+            "description": "Een juiste reden vanuit de economische dimensie is: De Surinaamse staat loopt inkomsten mis doordat de kleinschalige en traditionele goudwinning niet in handen van de staat is."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-grondstoffen-in-suriname-antw20.png"
+        ]
+      },
+      {
+        "title": "Sociale ongelijkheid en de politieke toekomst van Zuid-Amerika",
+        "question_number": 21,
+        "answer_text": "uitspraak 1: onjuist\nuitspraak 2: onjuist\nuitspraak 3: juist",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie juiste antwoorden"
+          },
+          {
+            "points": 1,
+            "description": "twee juiste antwoorden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-antw21.png"
+        ]
+      },
+      {
+        "title": "Sociale ongelijkheid en de politieke toekomst van Zuid-Amerika",
+        "question_number": 22,
+        "answer_text": "• Venezuela\n• Uit het antwoord moet blijken dat Frans-Guyana een (overzees) departement van Frankrijk is.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Venezuela"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat Frans-Guyana een (overzees) departement van Frankrijk is."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-antw22.png"
+        ]
+      },
+      {
+        "title": "Sociale ongelijkheid en de politieke toekomst van Zuid-Amerika",
+        "question_number": 23,
+        "answer_text": "scenario a: oligarchie\nscenario b: populisme\nscenario d: democratie",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "drie juiste toekomstscenario's"
+          }
+        ],
+        "grading_note": "Alleen als drie juiste toekomstscenario's worden gegeven 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-antw23.png"
+        ]
+      },
+      {
+        "title": "Sociale ongelijkheid en de politieke toekomst van Zuid-Amerika",
+        "question_number": 24,
+        "answer_text": "Een juiste redenering is:\n• Het sociaal-economisch beleid in Zuid-Amerikaanse landen is vanaf het einde van de twintigste eeuw gericht op economische groei en vermindering van armoede / op de afname van sociale ongelijkheid,\n• zodat een welvarende / geschoolde / participerende middenklasse ontstaan is (die meer politieke vrijheden opeist).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Het sociaal-economisch beleid in Zuid-Amerikaanse landen is vanaf het einde van de twintigste eeuw gericht op economische groei en vermindering van armoede / op de afname van sociale ongelijkheid,"
+          },
+          {
+            "points": 1,
+            "description": "zodat een welvarende / geschoolde / participerende middenklasse ontstaan is (die meer politieke vrijheden opeist)."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-sociale-ongelijkheid-en-de-politieke-toekomst-van-zuid-amerika-antw24.png"
+        ]
+      },
+      {
+        "title": "De Waal bij Ewijk",
+        "question_number": 25,
+        "answer_text": "c - a - d - b",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "c - a - d - b"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-antw25.png"
+        ]
+      },
+      {
+        "title": "De Waal bij Ewijk",
+        "question_number": 26,
+        "answer_text": "Uit de uitleg moet blijken dat\n• door de aanleg van kribben de stroming in de Waal (in het midden van de rivier) sterker werd, (oorzaak)\n• waardoor ijsschotsen beter konden afstromen naar zee / niet meer konden opstuwen tot ijsdammen (en de kans op dijkdoorbraken afnam). (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "door de aanleg van kribben de stroming in de Waal (in het midden van de rivier) sterker werd, (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor ijsschotsen beter konden afstromen naar zee / niet meer konden opstuwen tot ijsdammen (en de kans op dijkdoorbraken afnam). (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-antw26.png"
+        ]
+      },
+      {
+        "title": "De Waal bij Ewijk",
+        "question_number": 27,
+        "answer_text": "• Uit het antwoord moet blijken dat de kribben verlaagd zijn / het aantal kribben verminderd is.\n• Juiste oorzaken zijn:\n  − De verdamping in de winter is (veel) kleiner dan in de andere seizoenen.\n  − Vegetatie gebruikt in de winter nauwelijks / geen water.\n  − De al verzadigde bodem neemt geen water op.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de kribben verlaagd zijn / het aantal kribben verminderd is."
+          },
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": "Per juiste oorzaak 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-antw27.png"
+        ]
+      },
+      {
+        "title": "De Waal bij Ewijk",
+        "question_number": 28,
+        "answer_text": "Een juiste redenering is:\n• (Deels) droogstaande en volstaande (neven)geulen zorgen voor een dynamisch / afwisselend landschap,\n• zodat gevarieerde leefomgevingen voor flora en/of fauna worden gecreëerd / de biodiversiteit zal stijgen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "(Deels) droogstaande en volstaande (neven)geulen zorgen voor een dynamisch / afwisselend landschap,"
+          },
+          {
+            "points": 1,
+            "description": "zodat gevarieerde leefomgevingen voor flora en/of fauna worden gecreëerd / de biodiversiteit zal stijgen."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-de-waal-bij-ewijk-antw28.png"
+        ]
+      },
+      {
+        "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+        "question_number": 29,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• in deze periode gezinsvorming plaatsvond bij de (na-oorlogse) babyboomgeneratie / de (na-oorlogse) babyboomgeneratie in de reproductieve leeftijd kwam\n• en dat deze groep door groeiende economische mogelijkheden verhuisde naar gebieden / dorpen buiten de stad waar meer ruimte / rust was (om kinderen te laten opgroeien).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "in deze periode gezinsvorming plaatsvond bij de (na-oorlogse) babyboomgeneratie / de (na-oorlogse) babyboomgeneratie in de reproductieve leeftijd kwam"
+          },
+          {
+            "points": 1,
+            "description": "en dat deze groep door groeiende economische mogelijkheden verhuisde naar gebieden / dorpen buiten de stad waar meer ruimte / rust was (om kinderen te laten opgroeien)."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-antw29.png"
+        ]
+      },
+      {
+        "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+        "question_number": 30,
+        "answer_text": "• galerijflats / hoogbouw in het groen\n• Uit het antwoord moet blijken dat dit type woningbouw niet aansloot bij de woonwensen van mensen die toen op zoek waren naar een woning / potentiële bewoners.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "galerijflats / hoogbouw in het groen"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat dit type woningbouw niet aansloot bij de woonwensen van mensen die toen op zoek waren naar een woning / potentiële bewoners."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-antw30.png"
+        ]
+      },
+      {
+        "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+        "question_number": 31,
+        "answer_text": "Juiste kenmerken zijn:\n− onregelmatig stratenpatroon / veel vertakkingen in het stratenpatroon\n− veel hofjes / woonerven\n− één doorgaande (rond)weg / weinig doorgaande wegen\n− veel speelveldjes / speeltuintjes\n− veel openbaar groen",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie juiste kenmerken"
+          },
+          {
+            "points": 1,
+            "description": "twee juiste kenmerken"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-antw31.png"
+        ]
+      },
+      {
+        "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+        "question_number": 32,
+        "answer_text": "Uit het antwoord moet blijken dat de voorzieningen in bloemkoolkoolwijken gericht zijn op (jonge) gezinnen / fysiek-ruimtelijke structuur van bloemkoolwijken gericht is op (jonge) gezinnen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de voorzieningen in bloemkoolkoolwijken gericht zijn op (jonge) gezinnen / fysiek-ruimtelijke structuur van bloemkoolwijken gericht is op (jonge) gezinnen."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-antw32.png"
+        ]
+      },
+      {
+        "title": "Hebben bloemkoolwijken de eeuwige jeugd?",
+        "question_number": 33,
+        "answer_text": "Een juiste redenering is:\n• In (de nabijheid van) nieuwe groeikernen zijn er voor gezinnen vaak betaalbaardere / nieuwere vergelijkbare gezinsvriendelijke alternatieven voor de bloemkoolwijken uit de jaren 70 / 80,\n• terwijl er in de oorspronkelijke grote steden vaak minder gezinsvriendelijke woonwijken zijn (en de bloemkoolwijken daar dus vooral gezinnen aantrekken)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "In (de nabijheid van) nieuwe groeikernen zijn er voor gezinnen vaak betaalbaardere / nieuwere vergelijkbare gezinsvriendelijke alternatieven voor de bloemkoolwijken uit de jaren 70 / 80,"
+          },
+          {
+            "points": 1,
+            "description": "terwijl er in de oorspronkelijke grote steden vaak minder gezinsvriendelijke woonwijken zijn (en de bloemkoolwijken daar dus vooral gezinnen aantrekken)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-vwo-2024-ii-hebben-bloemkoolwijken-de-eeuwige-jeugd-antw33.png"
+        ]
+      }
+    ]
+  }
+}
