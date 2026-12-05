@@ -84,6 +84,21 @@ ZOOM = 4
 # "2𝑝" (Cambria Math italic p, HAVO-WISB-23-II-O.pdf vraag 8) counts as a points marker too
 POINTS_RE = re.compile(r"^\s*\d+\s*[p\U0001D45D](?=\s|$)")
 
+# Vraag layout from 2026 on (VWO-AK-26-I-O.pdf): "Vraag 13" in the left
+# column (sometimes "Vraag" and the bold "13" as two lines on one row), the
+# vraag in bold, and the points AFTER the vraag: "(1 punt)" / "(2 punten)",
+# possibly one per bullet. Only matched at the left margin (x0 <
+# VRAAG_MAX_X0) so a sentence in an inleiding that starts with "Vraag" never
+# counts. This is an EXTRA start marker: pages without it are handled
+# exactly as before.
+VRAAG_RE = re.compile(r"^Vraag(?:\s*$|\s+(\d{1,2})(?=\s|$))")
+# line spacing in the 2026 layout is ~18pt for 12pt text, so consecutive
+# lines of one vraag are ~6pt apart -- right at the default max_gap. A blank
+# line between paragraphs is ~23pt.
+VRAAG_2026_GAP = 10.0
+PUNT_RE = re.compile(r"\(\s*\d+\s*punt(?:en)?\s*\)")
+VRAAG_MAX_X0 = 100.0
+
 # Generous indent allowed when first collecting a vraag's own marker ROW
 # (see find_vraag_lines): wide enough for a sub-bullet's indented text
 # (~142.7, ~68pt right of a "1p"/"2p" marker at ~74.7) but well short of
@@ -273,6 +288,10 @@ def find_vraag_lines(page, y0=None, y1=None, max_gap=6.0, column_slack=60.0):
     starts = [i for i, l in enumerate(lines) if POINTS_RE.match(l[4])]
 
     result = []
+    vstarts = [i for i, l in enumerate(lines) if l[0] < VRAAG_MAX_X0 and VRAAG_RE.match(l[4])]
+    if vstarts:
+        result = _find_vraag_lines_2026(lines, vstarts, y0, y1, max(max_gap, VRAAG_2026_GAP),
+                                        _bold_keys(page))
     for i in starts:
         sx0, sy0, sx1, sy1, stext = lines[i]
         if y0 is not None and sy1 <= y0:
@@ -381,7 +400,79 @@ def find_vraag_lines(page, y0=None, y1=None, max_gap=6.0, column_slack=60.0):
             "y1": max(g[3] for g in group),
             "text": " ".join(g[4] for g in sorted(group, key=lambda l: (l[1], l[0]))),
         })
+    if vstarts:
+        result.sort(key=lambda v: v["y0"])
     return result
+
+
+def _bold_keys(page):
+    """(round(x0), round(y0)) of every text line whose visible spans are all bold."""
+    keys = set()
+    for b in page.get_text("dict")["blocks"]:
+        if b.get("type") == 1:
+            continue
+        for line in b["lines"]:
+            spans = [sp for sp in line["spans"] if sp["text"].strip()]
+            if spans and all("Bold" in sp["font"] or sp["flags"] & 16 for sp in spans):
+                keys.add((round(line["bbox"][0]), round(line["bbox"][1])))
+    return keys
+
+
+def _find_vraag_lines_2026(lines, vstarts, y0, y1, max_gap, bold_keys):
+    """find_vraag_lines() for the 2026 layout (see VRAAG_RE). A vraag starts
+    at the "Vraag"-row (marker, number and first bold line), continues with
+    the following lines of the body column while the vertical gap stays
+    <= max_gap, and ends after the LAST "(N punt/punten)": once a points
+    line has been seen, only bold lines (more vraag text / bullets, "Je
+    uitleg moet een oorzaak-gevolgrelatie bevatten."), bullet lines and
+    further points lines continue the vraag. Result dicts carry an extra
+    "number" (the vraagnummer)."""
+    out = []
+    starts = [lines[i] for i in vstarts]
+    for st in starts:
+        sx0, sy0, sx1, sy1, stext = st
+        if y0 is not None and sy1 <= y0:
+            continue
+        if y1 is not None and sy0 >= y1:
+            continue
+        row = [l for l in lines if l[1] < sy1 and l[3] > sy0]
+        row.sort(key=lambda l: l[0])
+        num = VRAAG_RE.match(stext).group(1)
+        if num is None:
+            nl = [l for l in row if re.fullmatch(r"\d{1,2}", l[4])]
+            num = nl[0][4] if nl else None
+        row_bottom = max(l[3] for l in row)
+        nxt = min((s[1] for s in starts if s[1] > sy1), default=1e9)
+        body = [l for l in row if l is not st and not re.fullmatch(r"\d{1,2}", l[4])]
+        body_x0 = min((l[0] for l in body), default=sx0 + 60)
+        rest = sorted((l for l in lines if l[1] >= row_bottom - 0.5 and l not in row
+                       and l[1] < nxt - 0.5 and l[0] >= body_x0 - 6), key=lambda l: (l[1], l[0]))
+        group = list(row)
+        seen_punt = any(PUNT_RE.search(l[4]) for l in row)
+        prev_y1 = row_bottom
+        for cand in rest:
+            if cand[1] - prev_y1 > max_gap:
+                break
+            if seen_punt:
+                bold = (round(cand[0]), round(cand[1])) in bold_keys
+                if not (PUNT_RE.search(cand[4]) or cand[4].lstrip().startswith(("•", "−", "-"))
+                        or bold):
+                    break
+            group.append(cand)
+            prev_y1 = max(prev_y1, cand[3])
+            if PUNT_RE.search(cand[4]):
+                seen_punt = True
+        out.append({
+            "x0": min(g[0] for g in group),
+            "y0": min(g[1] for g in group),
+            "x1": max(g[2] for g in group),
+            "y1": max(g[3] for g in group),
+            # sorted per visual row: the first bold line of a vraag sits ~2pt
+            # higher than the "Vraag" label next to it
+            "text": " ".join(g[4] for g in sorted(group, key=lambda l: (round((l[1] + l[3]) / 8), l[0]))),
+            "number": int(num) if num else None,
+        })
+    return out
 
 
 # --------------------------------------------------------- wipe planning
