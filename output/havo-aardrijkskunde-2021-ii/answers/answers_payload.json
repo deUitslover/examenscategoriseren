@@ -1,0 +1,617 @@
+{
+  "payload": {
+    "subject_name": "Aardrijkskunde",
+    "level": "HAVO",
+    "source": "HAVO Aardrijkskunde 2021-II",
+    "answers": [
+      {
+        "title": "Globalisering van Nike",
+        "question_number": 1,
+        "answer_text": "• semi-periferie\n• Uit het antwoord moet blijken dat de lonen in deze landen (relatief) laag zijn",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "semi-periferie"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de lonen in deze landen (relatief) laag zijn"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-globalisering-van-nike-antw1.png"
+        ]
+      },
+      {
+        "title": "Globalisering van Nike",
+        "question_number": 2,
+        "answer_text": "Juiste argumenten zijn:\n− In de kleinere, door onderaannemers ingehuurde bedrijven is het productieproces lastiger te controleren / te waarborgen / zichtbaar te maken dan in grote fabrieken.\n− In de kleinere, door onderaannemers ingehuurde bedrijven zijn de arbeidsomstandigheden vaak minder goed dan in grote fabrieken met meer arbeiders.\n− In de kleinere, door onderaannemers ingehuurde bedrijven kunnen arbeiders zich minder goed verenigen (in bijvoorbeeld een vakbond) dan in grote fabrieken.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste argument"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste argument"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-globalisering-van-nike-antw2.png"
+        ]
+      },
+      {
+        "title": "Globalisering van Nike",
+        "question_number": 3,
+        "answer_text": "• Een juist voorbeeld wat betreft technologische innovatie is: Nike had als groeidoelstelling om in 2020 600% meer omzet te behalen met de verkoop via internet / digitale handel\n• Een juist voorbeeld wat betreft vrijhandel is: Nike had als groeidoelstelling om in 2020 in China 110% meer omzet te behalen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Een juist voorbeeld wat betreft technologische innovatie is: Nike had als groeidoelstelling om in 2020 600% meer omzet te behalen met de verkoop via internet / digitale handel"
+          },
+          {
+            "points": 1,
+            "description": "Een juist voorbeeld wat betreft vrijhandel is: Nike had als groeidoelstelling om in 2020 in China 110% meer omzet te behalen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-globalisering-van-nike-antw3.png"
+        ]
+      },
+      {
+        "title": "Globalisering van Nike",
+        "question_number": 4,
+        "answer_text": "Een juiste redenering is:\n• Het basisontwerp van (het logo van) Nike is een uiting van de Amerikaanse kledingstijl / een Amerikaans symbool / een teken van amerikanisering\n• maar door de individuele (kleur)keuzes kan de ontwerper uiting geven aan een stijl die past bij de eigen identiteit / wensen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Het basisontwerp van (het logo van) Nike is een uiting van de Amerikaanse kledingstijl / een Amerikaans symbool / een teken van amerikanisering"
+          },
+          {
+            "points": 1,
+            "description": "maar door de individuele (kleur)keuzes kan de ontwerper uiting geven aan een stijl die past bij de eigen identiteit / wensen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-globalisering-van-nike-antw4.png"
+        ]
+      },
+      {
+        "title": "Botswana in trek: migratie",
+        "question_number": 5,
+        "answer_text": "Juiste oorzaken zijn:\n− Er is sprake van wereldwijde economische groei. / Steeds meer mensen hebben de financiële mogelijkheid te migreren.\n− De kennis van gebieden / migratieroutes / migratiemogelijkheden is (door betere communicatiemiddelen) toegenomen.\n− De totale wereldbevolking is (in absoluut aantal) toegenomen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-antw5.png"
+        ]
+      },
+      {
+        "title": "Botswana in trek: migratie",
+        "question_number": 6,
+        "answer_text": "Juiste redenen zijn:\n− Botswana ligt landlocked / heeft geen directe toegang tot zee. (dimensie natuur)\n− Een groot deel van Botswana is te droog / niet geschikt voor landbouw. (dimensie natuur)\n− De uitvoer van Botswana gaat vooral naar één land / naar het Verenigd Koninkrijk. (economische dimensie)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste reden, elk vanuit een andere dimensie"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste reden, elk vanuit een andere dimensie"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-antw6.png"
+        ]
+      },
+      {
+        "title": "Botswana in trek: migratie",
+        "question_number": 7,
+        "answer_text": "Juiste redenen met bijbehorende landen zijn:\n− afstand / nabijheid: Malawi, Namibië, Zambia, Zimbabwe, Zuid-Afrika\n− historische banden / taal: India, Verenigd Koninkrijk, Zuid-Afrika, Australië",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste reden met bijbehorend land"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste reden met bijbehorend land"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-antw7.png"
+        ]
+      },
+      {
+        "title": "Botswana in trek: migratie",
+        "question_number": 8,
+        "answer_text": "• Zuid-Afrika\nUit de redenering moet blijken dat\n• Botswana de laatste dertig jaar een constant groeiende economie / welvaart heeft (en dus migranten uit de regio aantrekt)\n• maar dat Zuid-Afrika nog altijd welvarender is / meer ontwikkelingsmogelijkheden heeft dan Botswana (en dus ook migranten uit Botswana trekt)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Zuid-Afrika"
+          },
+          {
+            "points": 1,
+            "description": "Uit de redenering moet blijken dat Botswana de laatste dertig jaar een constant groeiende economie / welvaart heeft (en dus migranten uit de regio aantrekt)"
+          },
+          {
+            "points": 1,
+            "description": "maar dat Zuid-Afrika nog altijd welvarender is / meer ontwikkelingsmogelijkheden heeft dan Botswana (en dus ook migranten uit Botswana trekt)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-antw8.png"
+        ]
+      },
+      {
+        "title": "Hawaii, eilandenketen in het midden van de Grote Oceaan",
+        "question_number": 9,
+        "answer_text": "a, b, e",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie letters juist"
+          },
+          {
+            "points": 1,
+            "description": "twee letters juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-antw9.png"
+        ]
+      },
+      {
+        "title": "Hawaii, eilandenketen in het midden van de Grote Oceaan",
+        "question_number": 10,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• Mauna Loa en Kilauea op een tektonische plaat / op de Pacifische plaat liggen, die langzaam (naar het westen) beweegt (en de Mauna Loa en Kilauea nu boven een hotspot liggen)\n• en dat deze vulkanen uiteindelijk niet meer boven de hotspot liggen / van de hotspot worden weggeduwd (en dus niet meer actief zullen zijn)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Mauna Loa en Kilauea liggen op een tektonische plaat / op de Pacifische plaat, die langzaam (naar het westen) beweegt (en de Mauna Loa en Kilauea liggen nu boven een hotspot)"
+          },
+          {
+            "points": 1,
+            "description": "en dat deze vulkanen uiteindelijk niet meer boven de hotspot liggen / van de hotspot worden weggeduwd (en dus niet meer actief zullen zijn)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-antw10.png"
+        ]
+      },
+      {
+        "title": "Hawaii, eilandenketen in het midden van de Grote Oceaan",
+        "question_number": 11,
+        "answer_text": "Uit de beschrijving moet blijken dat\n• de wind op de eilanden van Hawaii bijna altijd uit het noordoosten komt / op de eilanden van Hawaii bijna altijd de noordoostpassaat waait\n• waarbij de vochtige lucht (aan de noordoostkant van de eilanden) tegen de hoge vulkanen wordt gedwongen te stijgen (en daarbij afkoelt en condenseert)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de wind op de eilanden van Hawaii komt bijna altijd uit het noordoosten / op de eilanden van Hawaii waait bijna altijd de noordoostpassaat"
+          },
+          {
+            "points": 1,
+            "description": "waarbij de vochtige lucht (aan de noordoostkant van de eilanden) tegen de hoge vulkanen wordt gedwongen te stijgen (en daarbij afkoelt en condenseert)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-antw11.png"
+        ]
+      },
+      {
+        "title": "Hawaii, eilandenketen in het midden van de Grote Oceaan",
+        "question_number": 12,
+        "answer_text": "• Op de lager gelegen hellingen overheerst chemische verwering\n• Op de lager gelegen hellingen zijn de temperaturen hoger / zijn de temperatuurschommelingen kleiner / valt meer neerslag (dan op de toppen van de vulkanen)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Op de lager gelegen hellingen overheerst chemische verwering"
+          },
+          {
+            "points": 1,
+            "description": "Op de lager gelegen hellingen zijn de temperaturen hoger / zijn de temperatuurschommelingen kleiner / valt meer neerslag (dan op de toppen van de vulkanen)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-antw12.png"
+        ]
+      },
+      {
+        "title": "Sarek National Park in Zweden",
+        "question_number": 13,
+        "answer_text": "De juiste antwoorden zijn:\n− In het noorden van Zweden komen het Df- / boreaal klimaat en het ET- / toendraklimaat voor.\n− hoogteligging / reliëf\n− Sarek National Park heeft een ET- / toendraklimaat.",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "twee antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-antw13.png"
+        ]
+      },
+      {
+        "title": "Sarek National Park in Zweden",
+        "question_number": 14,
+        "answer_text": "Juiste oorzaken zijn:\n− Het noorden van Zweden ligt (voor een groot deel van het jaar) aan de lijzijde / regenschaduw van een gebergte.\n− Het noorden van Zweden staat (voor een groot deel van het jaar) onder invloed van aflandige winden.\n− Het noorden van Zweden staat (voor een groot deel van het jaar) onder invloed van een hogedrukgebied / dalende lucht.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-antw14.png"
+        ]
+      },
+      {
+        "title": "Sarek National Park in Zweden",
+        "question_number": 15,
+        "answer_text": "glaciale erosie / erosie door ijs / gletsjers",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "glaciale erosie / erosie door ijs / gletsjers"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-antw15.png"
+        ]
+      },
+      {
+        "title": "Sarek National Park in Zweden",
+        "question_number": 16,
+        "answer_text": "Uit de uitleg moet blijken dat\n• de temperatuur in de lente / zomer hoog is (oorzaak)\n• waardoor veel sediment dat in de gletsjers zit, vrijkomt / waardoor de erosiekracht van de rivier groot is (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de temperatuur in de lente / zomer is hoog (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor veel sediment dat in de gletsjers zit, vrijkomt / waardoor de erosiekracht van de rivier groot is (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-antw16.png"
+        ]
+      },
+      {
+        "title": "Brazilië als BRIC-land",
+        "question_number": 17,
+        "answer_text": "• Een juist economisch kenmerk is: de BRIC-landen hebben (in het algemeen) een groeiende economie\n• Een juist demografisch kenmerk is: de BRIC-landen hebben veel inwoners",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Een juist economisch kenmerk is: de BRIC-landen hebben (in het algemeen) een groeiende economie"
+          },
+          {
+            "points": 1,
+            "description": "Een juist demografisch kenmerk is: de BRIC-landen hebben veel inwoners"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-antw17.png"
+        ]
+      },
+      {
+        "title": "Brazilië als BRIC-land",
+        "question_number": 18,
+        "answer_text": "• X - China\n• Y - Verenigde Staten",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "X - China"
+          },
+          {
+            "points": 1,
+            "description": "Y - Verenigde Staten"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-antw18.png"
+        ]
+      },
+      {
+        "title": "Brazilië als BRIC-land",
+        "question_number": 19,
+        "answer_text": "• Juiste kenmerken van Brazilië die typerend zijn voor een perifeer land:\n− Een groot deel van de export van Brazilië bestaat (net als in perifere landen) uit grondstoffen / agrarische producten.\n− Een groot deel van de import van Brazilië bestaat (net als in perifere landen) uit eindproducten.\n• Juiste kenmerken van Brazilië die typerend zijn voor een centrumland:\n− Het vruchtbaarheidscijfer is (met 1,73) (net als in centrumlanden) laag.\n− De export naar product en bestemming is (net als in centrumlanden) niet eenzijdig.\n− Het percentage werkenden in de tertiaire sector is (met 63%)(net als in centrumlanden) hoog.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist kenmerk van Brazilië dat typerend is voor een perifeer land"
+          },
+          {
+            "points": 1,
+            "description": "juist kenmerk van Brazilië dat typerend is voor een centrumland"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-antw19.png"
+        ]
+      },
+      {
+        "title": "Brazilië als BRIC-land",
+        "question_number": 20,
+        "answer_text": "Een juiste argumentatie voor de stelling is:\n• De landen die nu boven Brazilië staan, zijn vooral centrumlanden waar de economie niet sterk meer groeit / stabiliseert\n• maar Brazilië kan door een verschuiving richting de secundaire en tertiaire sector / door de toenemende vraag naar agrarische producten en/of grondstoffen nog economische groei bewerkstelligen (en het bnp van Brazilië zal daardoor hoger worden dan dat van de centrumlanden die erboven staan)\n• Juiste tegenargumenten zijn:\n− Door verduurzaming (van de wereldeconomie) neemt de vraag naar grondstoffen (waar Brazilië afhankelijk van is) af.\n− De politieke situatie in Brazilië is niet altijd stabiel gebleken.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "De landen die nu boven Brazilië staan, zijn vooral centrumlanden waar de economie niet sterk meer groeit / stabiliseert"
+          },
+          {
+            "points": 1,
+            "description": "maar Brazilië kan door een verschuiving richting de secundaire en tertiaire sector / door de toenemende vraag naar agrarische producten en/of grondstoffen nog economische groei bewerkstelligen (en het bnp van Brazilië zal daardoor hoger worden dan dat van de centrumlanden die erboven staan)"
+          },
+          {
+            "points": 1,
+            "description": "juist tegenargument: Door verduurzaming (van de wereldeconomie) neemt de vraag naar grondstoffen (waar Brazilië afhankelijk van is) af. / De politieke situatie in Brazilië is niet altijd stabiel gebleken."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-antw20.png"
+        ]
+      },
+      {
+        "title": "Het wereldkampioenschap voetbal in Brazilië",
+        "question_number": 21,
+        "answer_text": "• Uit het antwoord moet blijken dat het beeld van Brazilië (vanuit de culturele dimensie) voor veel mensen dat van dans, kleding, muziek en/of religie is\n• Uit het antwoord moet blijken dat het beeld van Brazilië (vanuit de dimensie natuur) voor veel mensen dat van (bedreigd) regenwoud is",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat het beeld van Brazilië (vanuit de culturele dimensie) voor veel mensen dat van dans, kleding, muziek en/of religie is"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat het beeld van Brazilië (vanuit de dimensie natuur) voor veel mensen dat van (bedreigd) regenwoud is"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-antw21.png"
+        ]
+      },
+      {
+        "title": "Het wereldkampioenschap voetbal in Brazilië",
+        "question_number": 22,
+        "answer_text": "Uit de uitleg moet blijken dat\n• in de maanden juni en juli boven (een groot deel van) Brazilië een hogedrukgebied ligt / (een groot deel van) Brazilië te maken heeft met dalende luchtstromen (oorzaak)\n• waardoor de (dalende) lucht opwarmt / wolken oplossen en er weinig neerslag valt (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "in de maanden juni en juli ligt boven (een groot deel van) Brazilië een hogedrukgebied / heeft (een groot deel van) Brazilië te maken met dalende luchtstromen (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor de (dalende) lucht opwarmt / wolken oplossen en er weinig neerslag valt (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-antw22.png"
+        ]
+      },
+      {
+        "title": "Het wereldkampioenschap voetbal in Brazilië",
+        "question_number": 23,
+        "answer_text": "• In de maanden juni en juli zijn de temperaturen in (het zuiden van) Brazilië relatief laag / is het winter in (het zuiden van) Brazilië\n• Manaus",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "In de maanden juni en juli zijn de temperaturen in (het zuiden van) Brazilië relatief laag / is het winter in (het zuiden van) Brazilië"
+          },
+          {
+            "points": 1,
+            "description": "Manaus"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-antw23.png"
+        ]
+      },
+      {
+        "title": "Het wereldkampioenschap voetbal in Brazilië",
+        "question_number": 24,
+        "answer_text": "Een juiste uitleg is:\n• Grote delen van de savanne / cerrado / caatinga worden ontgonnen voor de landbouw (oorzaak)\n• waardoor het leefgebied van zeldzame soorten (als het driebandgordeldier) kleiner wordt (en de dieren kunnen uitsterven) (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Grote delen van de savanne / cerrado / caatinga worden ontgonnen voor de landbouw (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor het leefgebied van zeldzame soorten (als het driebandgordeldier) kleiner wordt (en de dieren kunnen uitsterven) (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-antw24.png"
+        ]
+      },
+      {
+        "title": "De Zuidwestelijke Delta",
+        "question_number": 25,
+        "answer_text": "a: Tweede Deltacommissie, nationaal\nb: Rijkswaterstaat, nationaal\nc: waterschap, regionaal",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "drie juiste overheidsinstanties"
+          },
+          {
+            "points": 1,
+            "description": "drie juiste schaalniveaus"
+          }
+        ],
+        "grading_note": "Een scorepunt alleen toekennen bij drie juiste overheidsinstanties.\nEen scorepunt alleen toekennen bij drie juiste schaalniveaus.",
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-antw25.png"
+        ]
+      },
+      {
+        "title": "De Zuidwestelijke Delta",
+        "question_number": 26,
+        "answer_text": "Uit de uitleg moet blijken dat\n• bij een zware noordwesterstorm het zeewater bij de kust wordt opgestuwd / de Maeslantkering gesloten wordt (oorzaak)\n• waardoor rivieren hun water niet / minder goed op zee kwijt kunnen / het water van de rivieren (tijdelijk) wordt opgeslagen in de Zuidwestelijke Delta (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "bij een zware noordwesterstorm wordt het zeewater bij de kust opgestuwd / wordt de Maeslantkering gesloten (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor rivieren hun water niet / minder goed op zee kwijt kunnen / het water van de rivieren (tijdelijk) wordt opgeslagen in de Zuidwestelijke Delta (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-antw26.png"
+        ]
+      },
+      {
+        "title": "De Zuidwestelijke Delta",
+        "question_number": 27,
+        "answer_text": "Uit het antwoord moet blijken dat de Westerschelde (in tegenstelling tot de andere wateren in de Zuidwestelijke Delta) in open verbinding staat met zee / niet is afgesloten door een dam / waterkering.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de Westerschelde (in tegenstelling tot de andere wateren in de Zuidwestelijke Delta) in open verbinding staat met zee / niet is afgesloten door een dam / waterkering"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-antw27.png"
+        ]
+      },
+      {
+        "title": "De Zuidwestelijke Delta",
+        "question_number": 28,
+        "answer_text": "• De Zuidwestelijke Delta heeft per jaar een overstromingskans van 1 op 4.000 jaar en het dijkringgebied waarin de Randstad ligt, heeft per jaar een overstromingskans van 1 op 10.000\n• Juiste argumenten voor de stelling zijn:\n− De Randstad is dichter bevolkt dan de Zuidwestelijke Delta.\n− De economische waarde van de Randstad is hoger dan die van de Zuidwestelijke Delta.\n• Juiste argumenten tegen de stelling zijn:\n− Elke inwoner in Nederland zou in een even (on)veilig gebied moeten wonen.\n− Het gevoel van onveiligheid is in de Zuidwestelijke Delta na de watersnoodramp van 1953 nog altijd aanwezig.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "De Zuidwestelijke Delta heeft per jaar een overstromingskans van 1 op 4.000 jaar en het dijkringgebied waarin de Randstad ligt, heeft per jaar een overstromingskans van 1 op 10.000"
+          },
+          {
+            "points": 1,
+            "description": "juist argument voor de stelling"
+          },
+          {
+            "points": 1,
+            "description": "juist argument tegen de stelling"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-antw28.png"
+        ]
+      },
+      {
+        "title": "Transities in de gemeente Groningen",
+        "question_number": 29,
+        "answer_text": "• Uit het antwoord moet blijken dat de gemeente Groningen digitale technologie / kennis van onderwijs- en onderzoeksinstellingen inzet (om de leefbaarheid van de stad te verbeteren)\n• Uit het antwoord moet blijken dat de gemeente Groningen inzet op duurzaamheid / duurzame energie / doorfietsroutes",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de gemeente Groningen digitale technologie / kennis van onderwijs- en onderzoeksinstellingen inzet (om de leefbaarheid van de stad te verbeteren)"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de gemeente Groningen inzet op duurzaamheid / duurzame energie / doorfietsroutes"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-antw29.png"
+        ]
+      },
+      {
+        "title": "Transities in de gemeente Groningen",
+        "question_number": 30,
+        "answer_text": "Uit het antwoord moet blijken dat door soortgelijke bedrijven bij elkaar te plaatsen het delen van kennis / nieuwe inzichten / informatie beter / sneller gaat.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat door soortgelijke bedrijven bij elkaar te plaatsen het delen van kennis / nieuwe inzichten / informatie beter / sneller gaat"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-antw30.png"
+        ]
+      },
+      {
+        "title": "Transities in de gemeente Groningen",
+        "question_number": 31,
+        "answer_text": "Een juiste redenering is:\n• Door de aanleg van het doorfietsroutenetwerk is de gemeente Groningen directer / veiliger / sneller te bereiken voor fietsers (met een elektrische fiets) uit de omliggende dorpen / steden\n• zodat de afstand die fietsers kunnen afleggen naar voorzieningen toeneemt / het potentiële aantal klanten voor de voorzieningen toeneemt",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Door de aanleg van het doorfietsroutenetwerk is de gemeente Groningen directer / veiliger / sneller te bereiken voor fietsers (met een elektrische fiets) uit de omliggende dorpen / steden"
+          },
+          {
+            "points": 1,
+            "description": "zodat de afstand die fietsers kunnen afleggen naar voorzieningen toeneemt / het potentiële aantal klanten voor de voorzieningen toeneemt"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-antw31.png"
+        ]
+      },
+      {
+        "title": "Transities in de gemeente Groningen",
+        "question_number": 32,
+        "answer_text": "• De aanleg van de fietssnelweg tussen Groningen en Assen vereist bestuurlijke samenwerking over de gemeente- en/of provinciegrenzen heen (en dat vertraagt het proces)\n• Een juiste reden is:\n− Het aantal mensen dat dagelijks (per fiets) forenst tussen Groningen en Assen is relatief beperkt.\n− De afstand tussen Groningen en Assen is (met zo’n 25 kilometer) (te) groot om (dagelijks) te fietsen.\n− De steden Groningen en Assen zijn (al) met elkaar verbonden door een treinverbinding.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "De aanleg van de fietssnelweg tussen Groningen en Assen vereist bestuurlijke samenwerking over de gemeente- en/of provinciegrenzen heen (en dat vertraagt het proces)"
+          },
+          {
+            "points": 1,
+            "description": "juiste reden: Het aantal mensen dat dagelijks (per fiets) forenst tussen Groningen en Assen is relatief beperkt. / De afstand tussen Groningen en Assen is (met zo’n 25 kilometer) (te) groot om (dagelijks) te fietsen. / De steden Groningen en Assen zijn (al) met elkaar verbonden door een treinverbinding."
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-antw32.png"
+        ]
+      }
+    ]
+  }
+}

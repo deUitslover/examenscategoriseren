@@ -1,0 +1,605 @@
+{
+  "payload": {
+    "subject_name": "Aardrijkskunde",
+    "level": "HAVO",
+    "source": "HAVO Aardrijkskunde 2021-I",
+    "answers": [
+      {
+        "title": "Burkina Faso, Frankrijk en Vietnam",
+        "question_number": 1,
+        "answer_text": "Juiste voorbeelden zijn:\n− Vietnam exporteert tegenwoordig meer bewerkte producten (zoals elektronica, textiel en schoenen) / industrieproducten (dan Burkina Faso dat voornamelijk grondstoffen exporteert).\n− Vietnam is voor de export (in tegenstelling tot Burkina Faso) minder afhankelijk van één land (geworden).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste voorbeeld"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste voorbeeld"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-burkina-faso-frankrijk-en-vietnam-antw1.png"
+        ]
+      },
+      {
+        "title": "Burkina Faso, Frankrijk en Vietnam",
+        "question_number": 2,
+        "answer_text": "Een juiste redenering is:\n• In Burkina Faso zijn (in tegenstelling tot in Vietnam) meerdere etnische groepen / worden (in tegenstelling tot in Vietnam) veel verschillende talen gesproken\n• zodat in Burkina Faso het Frans als verbindende taal moest gaan dienen (terwijl dat in Vietnam niet nodig was)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "In Burkina Faso zijn (in tegenstelling tot in Vietnam) meerdere etnische groepen / worden (in tegenstelling tot in Vietnam) veel verschillende talen gesproken"
+          },
+          {
+            "points": 1,
+            "description": "zodat in Burkina Faso het Frans als verbindende taal moest gaan dienen (terwijl dat in Vietnam niet nodig was)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-burkina-faso-frankrijk-en-vietnam-antw2.png"
+        ]
+      },
+      {
+        "title": "Burkina Faso, Frankrijk en Vietnam",
+        "question_number": 3,
+        "answer_text": "Burkina Faso: cirkeldiagram 2, leeftijdsdiagram 5\nFrankrijk: cirkeldiagram 3, leeftijdsdiagram 4\nVietnam: cirkeldiagram 1, leeftijdsdiagram 6",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "drie cirkeldiagrammen juist"
+          },
+          {
+            "points": 1,
+            "description": "drie leeftijdsdiagrammen juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-burkina-faso-frankrijk-en-vietnam-antw3.png"
+        ]
+      },
+      {
+        "title": "Burkina Faso, Frankrijk en Vietnam",
+        "question_number": 4,
+        "answer_text": "Juiste oorzaken zijn:\n− Burkina Faso heeft (in tegenstelling tot Vietnam) geen directe toegang tot zee / ligt land-locked.\n− Burkina Faso ligt (in tegenstelling tot Vietnam) in een perifeer gebied / niet in een regio met een hoge welvaart.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-burkina-faso-frankrijk-en-vietnam-antw4.png"
+        ]
+      },
+      {
+        "title": "Globalisering in de bosbouw",
+        "question_number": 5,
+        "answer_text": "• De (semi)aride zone: het is daar te droog voor de groei van bomen\n• De polaire zone: het is daar te koud / te droog voor de groei van bomen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "De (semi)aride zone: het is daar te droog voor de groei van bomen"
+          },
+          {
+            "points": 1,
+            "description": "De polaire zone: het is daar te koud / te droog voor de groei van bomen"
+          }
+        ],
+        "grading_note": "Alleen als de combinatie van landschapszone en daarbij behorende oorzaak juist is, 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-globalisering-in-de-bosbouw-antw5.png"
+        ]
+      },
+      {
+        "title": "Globalisering in de bosbouw",
+        "question_number": 6,
+        "answer_text": "• Uit het antwoord moet blijken dat de oppervlakte van het bosgebied in centrumlanden over het algemeen weinig verandert (of toeneemt) / dat de oppervlakte van het bosgebied vooral in perifere landen afneemt\n• Uit het antwoord moet blijken dat uit de kaart niet op te maken is dat centrumlanden verantwoordelijk zijn voor de boskap in perifere landen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de oppervlakte van het bosgebied in centrumlanden over het algemeen weinig verandert (of toeneemt) / dat de oppervlakte van het bosgebied vooral in perifere landen afneemt"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat uit de kaart niet op te maken is dat centrumlanden verantwoordelijk zijn voor de boskap in perifere landen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-globalisering-in-de-bosbouw-antw6.png"
+        ]
+      },
+      {
+        "title": "Globalisering in de bosbouw",
+        "question_number": 7,
+        "answer_text": "Brazilië",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Brazilië"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-globalisering-in-de-bosbouw-antw7.png"
+        ]
+      },
+      {
+        "title": "Globalisering in de bosbouw",
+        "question_number": 8,
+        "answer_text": "• Juiste redenen vanuit de economische dimensie zijn:\n− In arme Afrikaanse landen zijn inwoners voor hun brandstof / energie afhankelijk van hout.\n− Met de verkoop van hout wordt geld verdiend.\n• Een juiste reden vanuit de politieke dimensie is:\nIn een deel van de Afrikaanse landen heeft het tegengaan van / de controle op (illegaal) kappen van bos weinig prioriteit\n• Een juiste reden vanuit de sociaal-culturele dimensie is:\nVeel landen in Afrika hebben een sterke bevolkingsgroei (waardoor de vraag naar (landbouw)grond groot is)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juiste reden vanuit de economische dimensie: In arme Afrikaanse landen zijn inwoners voor hun brandstof / energie afhankelijk van hout. / Met de verkoop van hout wordt geld verdiend."
+          },
+          {
+            "points": 1,
+            "description": "juiste reden vanuit de politieke dimensie: In een deel van de Afrikaanse landen heeft het tegengaan van / de controle op (illegaal) kappen van bos weinig prioriteit"
+          },
+          {
+            "points": 1,
+            "description": "juiste reden vanuit de sociaal-culturele dimensie: Veel landen in Afrika hebben een sterke bevolkingsgroei (waardoor de vraag naar (landbouw)grond groot is)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-globalisering-in-de-bosbouw-antw8.png"
+        ]
+      },
+      {
+        "title": "Goudkoorts in California",
+        "question_number": 9,
+        "answer_text": "• de Pacifische plaat en de Noord-Amerikaanse plaat\n• transforme plaatgrens / langs elkaar schuivende platen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "de Pacifische plaat en de Noord-Amerikaanse plaat"
+          },
+          {
+            "points": 1,
+            "description": "transforme plaatgrens / langs elkaar schuivende platen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-goudkoorts-in-california-antw9.png"
+        ]
+      },
+      {
+        "title": "Goudkoorts in California",
+        "question_number": 10,
+        "answer_text": "De beschrijving moet deze drie opeenvolgende stappen bevatten:\n• Door gebergtevorming / opheffing / plooiing (van de Sierra Nevada) zijn goudaders uit de diepe ondergrond omhoog geduwd\n• Door exogene krachten / verwering en/of erosie worden (de bovenliggende gesteenten en) deze goudaders afgebroken tot gouddeeltjes\n• Door rivieren worden deze gouddeeltjes richting Coloma getransporteerd / bij Coloma neergelegd",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Door gebergtevorming / opheffing / plooiing (van de Sierra Nevada) zijn goudaders uit de diepe ondergrond omhoog geduwd"
+          },
+          {
+            "points": 1,
+            "description": "Door exogene krachten / verwering en/of erosie worden (de bovenliggende gesteenten en) deze goudaders afgebroken tot gouddeeltjes"
+          },
+          {
+            "points": 1,
+            "description": "Door rivieren worden deze gouddeeltjes richting Coloma getransporteerd / bij Coloma neergelegd"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-goudkoorts-in-california-antw10.png"
+        ]
+      },
+      {
+        "title": "Goudkoorts in California",
+        "question_number": 11,
+        "answer_text": "glaciale erosie / erosie door gletsjers",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "glaciale erosie / erosie door gletsjers"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-goudkoorts-in-california-antw11.png"
+        ]
+      },
+      {
+        "title": "Goudkoorts in California",
+        "question_number": 12,
+        "answer_text": "• Het gebied ten westen van de Sierra Nevada heeft een maritiem klimaat / Cs-klimaat en het gebied ten oosten van de Sierra Nevada heeft een droog klimaat / woestijnklimaat / BW-klimaat\n• Uit het antwoord moet blijken dat het gebied ten westen van de Sierra Nevada onder invloed staat van de matigende invloed van zee / het gebied ten oosten van de Sierra Nevada aan de lijzijde / regenschaduw van het gebergte ligt",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Het gebied ten westen van de Sierra Nevada heeft een maritiem klimaat / Cs-klimaat en het gebied ten oosten van de Sierra Nevada heeft een droog klimaat / woestijnklimaat / BW-klimaat"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat het gebied ten westen van de Sierra Nevada onder invloed staat van de matigende invloed van zee / het gebied ten oosten van de Sierra Nevada aan de lijzijde / regenschaduw van het gebergte ligt"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-goudkoorts-in-california-antw12.png"
+        ]
+      },
+      {
+        "title": "De langste zeilwedstrijd ter wereld",
+        "question_number": 13,
+        "answer_text": "stelling 1 - juist\nstelling 2 - juist\nstelling 3 - onjuist",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "drie antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "twee antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-langste-zeilwedstrijd-ter-wereld-antw13.png"
+        ]
+      },
+      {
+        "title": "De langste zeilwedstrijd ter wereld",
+        "question_number": 14,
+        "answer_text": "Uit het antwoord moet blijken dat de zeilers op de route langs de kust van Zuid-Amerika met de (naar het zuiden gerichte) winden en/of zeestromen mee zeilen / op de route langs de zuidwestkust van Afrika tegen de (naar het noorden gerichte) winden en/of zeestromen in zeilen.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de zeilers op de route langs de kust van Zuid-Amerika met de (naar het zuiden gerichte) winden en/of zeestromen mee zeilen / op de route langs de zuidwestkust van Afrika tegen de (naar het noorden gerichte) winden en/of zeestromen in zeilen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-langste-zeilwedstrijd-ter-wereld-antw14.png"
+        ]
+      },
+      {
+        "title": "De langste zeilwedstrijd ter wereld",
+        "question_number": 15,
+        "answer_text": "• Graniet behoort tot de stollingsgesteenten\n• Zandsteen behoort tot de sedimentgesteenten",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Graniet behoort tot de stollingsgesteenten"
+          },
+          {
+            "points": 1,
+            "description": "Zandsteen behoort tot de sedimentgesteenten"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-langste-zeilwedstrijd-ter-wereld-antw15.png"
+        ]
+      },
+      {
+        "title": "De langste zeilwedstrijd ter wereld",
+        "question_number": 16,
+        "answer_text": "Alicante c\nHongkong b\nAuckland a\nGöteborg d",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "vier antwoorden juist"
+          },
+          {
+            "points": 1,
+            "description": "drie of twee antwoorden juist"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-langste-zeilwedstrijd-ter-wereld-antw16.png"
+        ]
+      },
+      {
+        "title": "Soja en vlees uit Brazilië",
+        "question_number": 17,
+        "answer_text": "• mentaal beeld / stereotype\n• grootgrondbezitters / corrupte politici / grote houthandelaren",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "mentaal beeld / stereotype"
+          },
+          {
+            "points": 1,
+            "description": "grootgrondbezitters / corrupte politici / grote houthandelaren"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-soja-en-vlees-uit-brazilie-antw17.png"
+        ]
+      },
+      {
+        "title": "Soja en vlees uit Brazilië",
+        "question_number": 18,
+        "answer_text": "Juiste oorzaken zijn:\n− Sojabonen worden in Mato Grosso zelf verbouwd (zodat de transportkosten laag zijn).\n− Sojabonen worden in Mato Grosso (zeer) grootschalig geteeld.\n− Boeren in Mato Grosso zijn (veelal) gespecialiseerd / eenzijdig ingesteld op sojabonenteelt.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-soja-en-vlees-uit-brazilie-antw18.png"
+        ]
+      },
+      {
+        "title": "Soja en vlees uit Brazilië",
+        "question_number": 19,
+        "answer_text": "• De toename van de mondiale welvaart / wereldbevolking (leidt tot een toename van de vleesconsumptie)\nUit de redenering moet blijken dat\n• voor de productie van vlees en/of soja veel ruimte nodig is / tropisch regenwoud gekapt wordt\n• zodat het leefgebied van veel soorten planten en dieren kleiner wordt / waarvoor eentonige plantagelandbouw terugkomt (en de biodiversiteit afneemt)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "De toename van de mondiale welvaart / wereldbevolking (leidt tot een toename van de vleesconsumptie)"
+          },
+          {
+            "points": 1,
+            "description": "Uit de redenering moet blijken dat voor de productie van vlees en/of soja veel ruimte nodig is / tropisch regenwoud gekapt wordt"
+          },
+          {
+            "points": 1,
+            "description": "zodat het leefgebied van veel soorten planten en dieren kleiner wordt / waarvoor eentonige plantagelandbouw terugkomt (en de biodiversiteit afneemt)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-soja-en-vlees-uit-brazilie-antw19.png"
+        ]
+      },
+      {
+        "title": "Soja en vlees uit Brazilië",
+        "question_number": 20,
+        "answer_text": "Juiste redenen zijn:\n− De huidige bureaucratie / corruptie in Brazilië vormt een belemmering.\n− De Braziliaanse overheid heeft (relatief) weinig (financiële) middelen om controle uit te oefenen.\n− Brazilië is een groot / uitgestrekt / omvangrijk land (waardoor controle / handhaving moeilijk te realiseren is).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste reden"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste reden"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-soja-en-vlees-uit-brazilie-antw20.png"
+        ]
+      },
+      {
+        "title": "Het stroomgebied van de Amazone",
+        "question_number": 21,
+        "answer_text": "• In het stroomgebied van de Amazone valt (het hele jaar door) veel neerslag\n• Het stroomgebied van de Amazone is (zeer) groot",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "In het stroomgebied van de Amazone valt (het hele jaar door) veel neerslag"
+          },
+          {
+            "points": 1,
+            "description": "Het stroomgebied van de Amazone is (zeer) groot"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-het-stroomgebied-van-de-amazone-antw21.png"
+        ]
+      },
+      {
+        "title": "Het stroomgebied van de Amazone",
+        "question_number": 22,
+        "answer_text": "west",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "west"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-het-stroomgebied-van-de-amazone-antw22.png"
+        ]
+      },
+      {
+        "title": "Het stroomgebied van de Amazone",
+        "question_number": 23,
+        "answer_text": "Uit de uitleg moet blijken dat\n• (de bovenloop van) het stroomgebied van de Rio Negro in de periode juni-augustus onder invloed staat van de ITCZ / het tropische lagedrukgebied (oorzaak)\n• waardoor in deze periode veel neerslag valt / meer neerslag valt dan in de rest van het jaar (en de Rio Negro dus dan het meeste water afvoert) (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "(de bovenloop van) het stroomgebied van de Rio Negro staat in de periode juni-augustus onder invloed van de ITCZ / het tropische lagedrukgebied (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor in deze periode veel neerslag valt / meer neerslag valt dan in de rest van het jaar (en de Rio Negro dus dan het meeste water afvoert) (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-het-stroomgebied-van-de-amazone-antw23.png"
+        ]
+      },
+      {
+        "title": "Het stroomgebied van de Amazone",
+        "question_number": 24,
+        "answer_text": "d - a - b - c",
+        "scoring_steps": [
+          {
+            "points": 2,
+            "description": "d - a - b - c"
+          }
+        ],
+        "grading_note": "Als door het weglaten van één foutief geplaatste letter een verder complete en foutloze reeks ontstaat, 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-het-stroomgebied-van-de-amazone-antw24.png"
+        ]
+      },
+      {
+        "title": "Het stroomgebied van de Amazone",
+        "question_number": 25,
+        "answer_text": "Juiste fysisch-geografische oorzaken zijn:\n− De Amazone heeft een te groot debiet om stuwdammen in aan te leggen.\n− De Amazone is te breed om stuwdammen in te bouwen.\n− De (benedenloop van de) Amazone heeft te weinig hoogteverschil.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-het-stroomgebied-van-de-amazone-antw25.png"
+        ]
+      },
+      {
+        "title": "De Noord/Zuidlijn",
+        "question_number": 26,
+        "answer_text": "Juiste oorzaken zijn:\n− Reizigers hoeven tussen Amsterdam-Noord en de rest van Amsterdam niet meer met de pont over het IJ / niet meer te wisselen van vervoermiddel.\n− Het aantal reiskilometers tussen Amsterdam-Noord en de rest van Amsterdam is verlaagd (ten opzichte van de oorspronkelijke metrolijnen / spoorlijnen / buslijnen).\n− De Noord/Zuidlijn heeft minder tussenliggende stations (dan de andere metrolijnen / spoorlijnen / buslijnen).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "eerste juiste oorzaak"
+          },
+          {
+            "points": 1,
+            "description": "tweede juiste oorzaak"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-noord-zuidlijn-antw26.png"
+        ]
+      },
+      {
+        "title": "De Noord/Zuidlijn",
+        "question_number": 27,
+        "answer_text": "• Juiste argumenten voor de stelling zijn:\n− De Noord/Zuidlijn trekt (door de verbeterde bereikbaarheid) voorzieningen aan waar bewoners van kunnen profiteren.\n− De Noord/Zuidlijn kan zorgen voor een afname van het aantal voertuigen / auto's (waardoor vervuiling vermindert).\n− De aanleg van de Noord/Zuidlijn heeft een positief effect op de woningwaarde van huizen in de buurt van de metrolijn.\n• Juiste argumenten tegen de stelling zijn:\n− Door de Noord/Zuidlijn is het centrum van Amsterdam beter bereikbaar voor meer mensen (waardoor de drukte toeneemt).\n− Tijdens de aanleg van de Noord/Zuidlijn zijn verzakkingen van de bodem opgetreden (wat de woningwaarde / gevoel van veiligheid niet ten goede komt).",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "juist argument voor de stelling"
+          },
+          {
+            "points": 1,
+            "description": "juist argument tegen de stelling"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-noord-zuidlijn-antw27.png"
+        ]
+      },
+      {
+        "title": "De Noord/Zuidlijn",
+        "question_number": 28,
+        "answer_text": "• Uit het antwoord moet blijken dat door de toegenomen bereikbaarheid de wijk aantrekkelijker wordt voor mensen met hogere inkomens / ondernemers (voor wie de binnenstad te duur is)\n• Uit het antwoord moet blijken dat de huren kunnen stijgen / goedkopere woningen (op termijn) kunnen verdwijnen / goedkopere woningen worden opgekocht door investeerders",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat door de toegenomen bereikbaarheid de wijk aantrekkelijker wordt voor mensen met hogere inkomens / ondernemers (voor wie de binnenstad te duur is)"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat de huren kunnen stijgen / goedkopere woningen (op termijn) kunnen verdwijnen / goedkopere woningen worden opgekocht door investeerders"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-noord-zuidlijn-antw28.png"
+        ]
+      },
+      {
+        "title": "De Noord/Zuidlijn",
+        "question_number": 29,
+        "answer_text": "• station Amsterdam-Zuid\n• Juiste redenen zijn:\n− Station Amsterdam-Zuid is de hub / het overstappunt voor mensen die (vanuit Schiphol) het centrum van Amsterdam in- en uitgaan.\n− Het gebied rondom station Amsterdam-Zuid (de Amsterdamse Zuidas) biedt veel werkgelegenheid / heeft een sterk economisch klimaat.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "station Amsterdam-Zuid"
+          },
+          {
+            "points": 2,
+            "description": "juiste redenen: Station Amsterdam-Zuid is de hub / het overstappunt voor mensen die (vanuit Schiphol) het centrum van Amsterdam in- en uitgaan. / Het gebied rondom station Amsterdam-Zuid (de Amsterdamse Zuidas) biedt veel werkgelegenheid / heeft een sterk economisch klimaat. (aan een juiste reden 1 scorepunt)"
+          }
+        ],
+        "grading_note": "Aan een juiste reden 1 scorepunt toekennen.",
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-de-noord-zuidlijn-antw29.png"
+        ]
+      },
+      {
+        "title": "Ruimte voor de Rivier",
+        "question_number": 30,
+        "answer_text": "Uit de uitleg moet blijken dat\n• in het stroomgebied van de grote rivieren de afgelopen eeuw verstening / verstedelijking / ontginning van veen / ontbossing heeft plaatsgevonden (oorzaak)\n• waardoor minder water wordt opgeslagen in de bodem / water direct in de rivier komt / water sneller afstroomt naar de rivier / de vertragingstijd is afgenomen (gevolg)",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "in het stroomgebied van de grote rivieren heeft de afgelopen eeuw verstening / verstedelijking / ontginning van veen / ontbossing plaatsgevonden (oorzaak)"
+          },
+          {
+            "points": 1,
+            "description": "waardoor minder water wordt opgeslagen in de bodem / water direct in de rivier komt / water sneller afstroomt naar de rivier / de vertragingstijd is afgenomen (gevolg)"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-ruimte-voor-de-rivier-antw30.png"
+        ]
+      },
+      {
+        "title": "Ruimte voor de Rivier",
+        "question_number": 31,
+        "answer_text": "Uit het antwoord moet blijken dat het verzwaren van dijken in binnendijks gebied (in tegenstelling tot het verzwaren van de dijken in de uiterwaarden) niet ten koste gaat van de ruimte voor water / goede afvoer van water.",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat het verzwaren van dijken in binnendijks gebied (in tegenstelling tot het verzwaren van de dijken in de uiterwaarden) niet ten koste gaat van de ruimte voor water / goede afvoer van water"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-ruimte-voor-de-rivier-antw31.png"
+        ]
+      },
+      {
+        "title": "Ruimte voor de Rivier",
+        "question_number": 32,
+        "answer_text": "• Uit het antwoord moet blijken dat door de aanleg van kribben de stroomgeul op diepte blijft / de rivier zich niet verlegt / erosie van de buitenoever wordt tegengegaan / de rivier bevaarbaar blijft\n• Uit het antwoord moet blijken dat door het verlagen van kribben het water bij hoogwatergolven / piekafvoeren beter kan doorstromen",
+        "scoring_steps": [
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat door de aanleg van kribben de stroomgeul op diepte blijft / de rivier zich niet verlegt / erosie van de buitenoever wordt tegengegaan / de rivier bevaarbaar blijft"
+          },
+          {
+            "points": 1,
+            "description": "Uit het antwoord moet blijken dat door het verlagen van kribben het water bij hoogwatergolven / piekafvoeren beter kan doorstromen"
+          }
+        ],
+        "grading_note": null,
+        "answer_image_urls": [
+          "aardrijkskunde-havo-2021-i-ruimte-voor-de-rivier-antw32.png"
+        ]
+      }
+    ]
+  }
+}
