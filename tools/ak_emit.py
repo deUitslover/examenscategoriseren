@@ -1,4 +1,5 @@
-"""STAP 2B-6 for one VWO Aardrijkskunde exam. Derived from gs_emit.py; additions:
+"""STAP 2B-6 for one VWO or HAVO Aardrijkskunde exam (level and kaart file
+prefix follow the slug: havo-... -> "HAVO", "aardrijkskunde-havo-"). Derived from gs_emit.py; additions:
   - KAARTEN in the annotation file: maps from the kaartenkatern, rendered to
     WebP with ak_kaart.render_kaart() (once per map, even if two opgaven use it):
         KPDF = "pdfs/VWO-AK-21-I-K.pdf"
@@ -60,12 +61,20 @@ import uuid
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ak_kaart import render_kaart  # noqa: E402
 
-SUBDOMAINS = {
+SUBDOMAINS_VWO = {
     "Samenhang en verscheidenheid in de wereld": "Wereld",
     "De aarde als natuurlijk systeem; samenhangen en diversiteit": "Aarde",
     "Afbakening en gebiedskenmerken (Zuid-Amerika)": "Gebieden",
     "Nationale en regionale vraagstukken": "Leefomgeving",
 }
+# HAVO (syllabus HAVO 2027): other names, Brazilië instead of Zuid-Amerika
+SUBDOMAINS_HAVO = {
+    "Samenhangen en verschillen in de wereld": "Wereld",
+    "Samenhangen en verschillen op aarde": "Aarde",
+    "Gebiedskenmerken": "Ontwikkelingsland (Brazilië)",
+    "Nationale en regionale vraagstukken": "Leefomgeving",
+}
+SUBDOMAINS = SUBDOMAINS_VWO  # kept for importers; main() picks per level
 
 BRON_REF = re.compile(r"\bbronn?e?n?\s+(\d+(?:\s*(?:,|en|tot en met)\s*\d+)*)", re.I)
 
@@ -99,11 +108,17 @@ def main():
     ann = runpy.run_path(annpath)
     source = ann["SOURCE"]
     subject = "Aardrijkskunde"
-    level = "VWO"
+    # level follows the slug: havo-aardrijkskunde-... -> HAVO, otherwise VWO (as before)
+    m = re.search(r"(vwo|havo)-aardrijkskunde-(\d{4})-([ivx]+)$", outdir.rstrip("/"))
+    lv = m.group(1) if m else "vwo"
+    level = lv.upper()
+    SUBDOMAINS = SUBDOMAINS_HAVO if lv == "havo" else SUBDOMAINS_VWO
+    if not source.startswith(level + " "):
+        sys.exit(f"SOURCE {source!r} does not match level {level}")
     kmeta = ann.get("KAARTEN", {})
     kfiles = {}
     m = re.search(r"(\d{4})-([ivx]+)$", outdir.rstrip("/"))
-    kprefix = f"aardrijkskunde-vwo-{m.group(1)}-{m.group(2)}-kaart-"
+    kprefix = f"aardrijkskunde-{lv}-{m.group(1)}-{m.group(2)}-kaart-"
     for kk, km in kmeta.items():
         fname = kprefix + km["slug"] + ".webp"
         info = render_kaart(ann["KPDF"], km["page"], os.path.join(outdir, "images", fname),
