@@ -1,0 +1,96 @@
+{
+  "source": "HAVO Aardrijkskunde 2021-III",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "Overgewicht in Afrika",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Indiase migranten in Nederland",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland"
+      ]
+    },
+    {
+      "title": "Drie stroomgebieden in zuidelijk Afrika",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Afrika natuurkundig",
+        "Kaart 2: Aarde Platentektoniek",
+        "Kaart 3: Aarde Klimaatgebieden / Zeestromen",
+        "Kaart 4: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Mount Rushmore",
+      "question_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Klimaatgebieden / Zeestromen"
+      ]
+    },
+    {
+      "title": "Mebêngôkre",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië",
+        "Kaart 2: Amazonië Bodemgebruik en economie"
+      ]
+    },
+    {
+      "title": "Dreigend water in Nederland",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland Dreigend water"
+      ]
+    },
+    {
+      "title": "Leefbaarheid in 's-Hertogenbosch",
+      "question_numbers": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "kaarten": []
+    }
+  ]
+}

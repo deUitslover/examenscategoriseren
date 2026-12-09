@@ -1,0 +1,98 @@
+{
+  "source": "HAVO Aardrijkskunde 2022-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "China in de Hoorn van Afrika",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Oosten en Zuid-Azië"
+      ]
+    },
+    {
+      "title": "Globalisering van het internet",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Graslanden in de wereld",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Klimaatgebieden / Zeestromen",
+        "Kaart 2: Aarde Klimaat",
+        "Kaart 3: Aarde Fysische geografie"
+      ]
+    },
+    {
+      "title": "De Mount Everest",
+      "question_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Handelspartners van Brazilië",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Duinen in Brazilië: Lençóis Maranhenses",
+      "question_numbers": [
+        21,
+        22,
+        23
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië"
+      ]
+    },
+    {
+      "title": "Waterbeleid IJsselmeer",
+      "question_numbers": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "kaarten": [
+        "Kaart 1: Noord-Nederland"
+      ]
+    },
+    {
+      "title": "Sittard: Zitterd Revisited",
+      "question_numbers": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "kaarten": []
+    }
+  ]
+}
