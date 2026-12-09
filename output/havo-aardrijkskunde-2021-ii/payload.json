@@ -1,0 +1,1153 @@
+{
+ "exercises": [
+  {
+   "id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Globalisering van Nike",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Botswana in trek: migratie",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Hawaii, eilandenketen in het midden van de Grote Oceaan",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Sarek National Park in Zweden",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Brazilië als BRIC-land",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Het wereldkampioenschap voetbal in Brazilië",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "a8e20877-4995-46be-b870-982186713b9e",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De Zuidwestelijke Delta",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  },
+  {
+   "id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Transities in de gemeente Groningen",
+   "source": "HAVO Aardrijkskunde 2021-II"
+  }
+ ],
+ "context_blocks": [
+  {
+   "id": "26712d3e-84bb-4f6a-a931-26762a28add9",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "label": "bron 1: Nike Inc.",
+   "image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-bron1.png",
+   "text_content": "bron 1\nNike Inc.\nNike Inc. is een Amerikaans bedrijf dat opgericht is in 1964. Het bedrijf ontwerpt, produceert en verkoopt wereldwijd sportschoenen en sportkleding. Onder Nike Inc. vallen de merken Nike, Converse, Hurley en Jordan Brands. Het hoofdkantoor staat in de stad Beaverton, in de Amerikaanse staat Oregon. Wereldwijd sponsort Nike atleten, topsporters en sportevenementen. Nike besteedt de productie vaak uit aan onderaannemers. Deze onderaannemers huren op hun beurt kleine bedrijven in die de schoenen maken. De laatste jaren ontstond kritiek op deze manier van produceren. Daarom laat Nike zijn schoenen tegenwoordig steeds meer in grote fabrieken maken.\nGlobalisering van Nike\nKaart: Globalisering van Nike. Wereldkaart met de top 10 landen met de meeste arbeiders voor Nike. Legenda (arbeiders, fabrieken): 1 Vietnam 312.667, 65; 2 China 249.655, 195; 3 Indonesië 168.167, 40; 4 Sri Lanka 32.224, 23; 5 Thailand 31.163, 35; 6 India 28.195, 25; 7 Brazilië 22.592, 55; 8 Bangladesh 21.567, 4; 9 Mexico 18.515, 25; 10 Honduras 17.252, 10.",
+   "block_type": "inline"
+  },
+  {
+   "id": "8b0a06e8-bf33-455e-9d55-234d4fb9b468",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "label": "bron 2: groeidoelstellingen van Nike voor 2020 (opgesteld in 2015)",
+   "image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-bron2.png",
+   "text_content": "bron 2\nGroeidoelstellingen van Nike voor 2020 (opgesteld in 2015)\nStaafdiagram met de omzet in miljarden dollars ($) in 2015 en de doelstelling voor 2020 (geschatte waarde), met de relatieve groei 2015-2020: verkoop via winkeliers 30,6 → 50 (+63%); directe verkoop 6,6 → 16 (+142%); verkoop in Noord-Amerika 13,7 → 20 (+46%); verkoop via internet 1 → 7 (+600%); verkoop damesartikelen 5,7 → 11 (+93%); verkoop in China 3,1 → 6,5 (+110%); verkoop hardloopartikelen 4,9 → 7,5 (+52%).",
+   "block_type": "inline"
+  },
+  {
+   "id": "a8f30ef1-9318-4cff-b0ed-db9dc8aa14e2",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "label": "bron 3: winkel met ontwerpstudio in Berlijn",
+   "image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-bron3.png",
+   "text_content": "bron 3\nWinkel met ontwerpstudio in Berlijn\nFoto van een Nike-winkel met ontwerpstudio ('Customize with Nike') in Berlijn.",
+   "block_type": "inline"
+  },
+  {
+   "id": "94473faa-a952-45e1-b2e1-556ef9d0f3cd",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "label": "bron 4: Botswana: Afrikaanse oase van rust en welvaart",
+   "image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-bron4.png",
+   "text_content": "bron 4\nBotswana: Afrikaanse oase van rust en welvaart\nBotswana ligt in het zuiden van Afrika. Het land is 14 keer groter dan Nederland en heeft ruim 2 miljoen inwoners. Door de vondst van diamanten kon Botswana zich na de dekolonisatie in 1966 economisch ontwikkelen. Behalve de diamantindustrie is ook het toerisme een belangrijke inkomstenbron. De overheid investeert deze inkomsten in onder andere gezondheidszorg en onderwijs. Groeiende emancipatie van vrouwen, actieve gezinsplanning en voorlichting zorgden voor een daling van het vruchtbaarheidscijfer van 5 naar 2,4 kinderen per vrouw. Door de ziekte aids is de levensverwachting slechts 47 jaar. Het aantal aidsdoden daalt de laatste jaren door effectieve gezondheidsprogramma's.",
+   "block_type": "inline"
+  },
+  {
+   "id": "ff5ba48c-a61e-44bd-a05b-86b1ec03355a",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "label": "bron 5: ontwikkeling in het aantal emigranten en immigranten in Botswana",
+   "image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-bron5.png",
+   "text_content": "bron 5\nOntwikkeling in het aantal emigranten en immigranten in Botswana\nemigranten uit Botswana naar land van bestemming (1990 | 2000 | 2010 | 2017): totaal 26.037 | 26.393 | 47.041 | 80.103\nZuid-Afrika: 18.470 | 17.332 | 35.926 | 69.160\nZimbabwe: 2.945 | 4.012 | 3.705 | 3.286\nVerenigd Koninkrijk: 1.955 | 1.975 | 3.128 | 2.880\nAustralië: 153 | 650 | 1.140 | 1.360\nZambia: 469 | 111 | 918 | 962\nNamibië: 975 | 865 | 658 | 610\nimmigranten in Botswana naar land van herkomst (1990 | 2000 | 2010 | 2017): totaal 27.510 | 57.064 | 120.912 | 166.430\nZuid-Afrika: 5.780 | 13.860 | 28.048 | 38.607\nZimbabwe: 4.905 | 11.763 | 23.803 | 32.764\nZambia: 1.991 | 4.773 | 9.659 | 13.295\nIndia: 1.967 | 3.032 | 7.165 | 9.861\nVerenigd Koninkrijk: 3.289 | 993 | 6.220 | 8.561\nMalawi: 713 | 1.709 | 3.459 | 4.761",
+   "block_type": "inline"
+  },
+  {
+   "id": "0df75d74-25a9-4fd9-a854-c96d345e78df",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "label": "bron 6: ontwikkeling van het bbp per inwoner van enkele landen in het zuiden van Afrika",
+   "image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-bron6.png",
+   "text_content": "bron 6\nOntwikkeling van het bbp per inwoner van enkele landen in het zuiden van Afrika\nLijngrafiek van het bbp per inwoner ($) van 1980 tot 2017 voor Zuid-Afrika, Botswana, Namibië, Swaziland, Angola, Zambia, Lesotho, Zimbabwe, Mozambique en Malawi. Zuid-Afrika en Botswana hebben rond 2015 het hoogste bbp per inwoner (ruim 7.000 dollar).",
+   "block_type": "inline"
+  },
+  {
+   "id": "42893b54-d500-4806-961f-4cb726695b53",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "label": "Kaart 1: Afrika",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-afrika.webp",
+   "text_content": "Afrika (Alcarta 1e editie, kaartblad 130), schaal 1: 36.000.000, staatkundige overzichtskaart met landen, hoofdsteden, plaatsen, rivieren, verkeer en grenzen. De kaart toont o.a. de ligging van Botswana in zuidelijk Afrika, zonder kust, tussen Zuid-Afrika, Namibië, Zambia en Zimbabwe.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "549c339a-5783-41eb-8823-f93bff736647",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "label": "Kaart 2: Wereld Economie",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-wereld-economie.webp",
+   "text_content": "Wereld Economie (Grote Bosatlas 55e editie, kaartblad 259), vier wereldkaarten, schaal 1: 200.000.000: bruto nationaal product, politieke en economische risico's, eenzijdig afhankelijk: uitvoer naar product, en eenzijdig afhankelijk: uitvoer naar bestemming. De kaarten tonen o.a. welke landen voor hun export sterk afhankelijk zijn van één product of één afnemend land.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f8dba4a8-358c-43f2-8cf1-459c08cd481d",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "label": "Kaart 3: Wereld Koloniën in 1914",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-wereld-kolonien-in-1914.webp",
+   "text_content": "Wereld Koloniën in 1914 (Alcarta 1e editie, kaartblad 254A), schaal 1: 160.000.000. Legenda o.a.: Britse Rijk (moederland, koloniën, dominions), koloniën en invloedssferen van andere koloniale mogendheden (o.a. Frankrijk, Duitsland, Nederland, Portugal, België, Spanje, Italië, Verenigde Staten, Japan, Rusland) en onafhankelijke landen. De kaart toont welke gebieden in 1914 koloniën waren van welke Europese landen, zoals de Britse koloniën in zuidelijk Afrika en India.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "d43e6193-ceb2-43a9-a2c6-4bf9dff8ca8d",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "label": "bron 7: de eilandenketen Hawaii",
+   "image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-bron7.png",
+   "text_content": "bron 7\nDe eilandenketen Hawaii\nDe eilandenketen Hawaii is vernoemd naar het grootste eiland, Hawaii. Het eiland Hawaii heeft een aantal grote vulkanen. Mauna Kea is een slapende vulkaan, maar Mauna Loa en Kilauea zijn nog wel actief. Hawaii ligt midden in de Grote Oceaan net ten zuiden van de Kreeftskeerkring.\nHet eiland Hawaii\nSchaal 1 : 1.500.000\nKaart: Het eiland Hawaii (schaal 1 : 1.500.000) met de vulkanen Mauna Kea, Mauna Loa en Kilauea, plaatsen en wegen. Legenda: vulkanisme (schildvulkaan, krater met hoogte in meters, caldera, spleetvormig eruptiekanaal/rift, lavastroom: basalt, lavadeken), bodemgebruik (akkerbouw, suikerrietplantage, koffie, noten, weide) en vegetatie (kreupelhout, regenwoud, rotsen/woeste grond).",
+   "block_type": "inline"
+  },
+  {
+   "id": "e3f38c01-402a-4842-b8b7-e6225bd9196d",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "label": "bron 8: ontstaan van de eilandenketen Hawaii",
+   "image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-bron8.png",
+   "text_content": "bron 8\nOntstaan van de eilandenketen Hawaii\nDoorsnede (NW-ZO) van het ontstaan van de eilandenketen Hawaii met de eilanden Nihoa, Kauai, Oahu, Molokai, Maui en Hawaii, de lithosfeer, asthenosfeer en een mantelpluim onder Hawaii. Legenda: beweging van de Pacifische plaat (ca. 10 cm/jaar); moment van ontstaan van de eilanden op de hotspot (in mln. jaren geleden): 5,6 - 4,9; 3,4; 1,8; 1,3; 0,7 - 0.",
+   "block_type": "inline"
+  },
+  {
+   "id": "96fe86d2-8a25-444b-8c9b-346c2a6a4281",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "label": "bron 9: het sterrenobservatorium op de top van Mauna Kea",
+   "image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-bron9.png",
+   "text_content": "bron 9\nHet sterrenobservatorium op de top van Mauna Kea\nFoto van de sterrenobservatoria op de kale top van Mauna Kea.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bffdcd1f-1ce1-4efe-be12-3a9371acd22b",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "label": "bron 10: gemiddelde jaarlijkse neerslag op Hawaii",
+   "image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-bron10.png",
+   "text_content": "bron 10\nGemiddelde jaarlijkse neerslag op Hawaii\nKaart van de eilanden van Hawaii (Nihoa, Kauai, Oahu, Molokai, Lanai, Maui, Kahoolawe, Hawaii) met de gemiddelde jaarlijkse neerslag. Legenda: gemiddelde jaarlijkse neerslag (in mm): 0 - 500, 500 - 1.000, 1.000 - 1.500, 1.500 - 2.000, 2.000 - 3.000, 3.000 - 4.000, 4.000 - 5.000, 5.000 en meer.",
+   "block_type": "inline"
+  },
+  {
+   "id": "da00a62e-c6b2-4b6e-8b3f-19b0233668a6",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "label": "Kaart 1: Aarde Klimaat",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-aarde-klimaat.webp",
+   "text_content": "Aarde Klimaat (Grote Bosatlas 55e editie, kaartblad 240A-D), schaal 1: 200.000.000. Vier kaarten: temperatuur en neerslag in januari en in juli (neerslag in mm, isothermen) en luchtdruk en winden in januari en in juli. Legenda luchtdruk en winden: gebied met hoge luchtdruk, gebied met lage luchtdruk, isobaar (hPa), bestendige wind, veranderlijke wind, plaatselijke wind, gebied met veelvuldig optredende windstilte (stiltegordel). De kaarten tonen o.a. de ligging van de luchtdrukgebieden, de passaten en de verschuiving van de luchtdrukgebieden tussen januari en juli.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f77b23b3-3e52-48d6-9e73-5d6e8fd59a97",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "label": "bron 11a: Sarek National Park in Zweden",
+   "image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-bron11a.png",
+   "text_content": "bron 11a\nSarek National Park in Zweden\nSarek National Park ligt ten noordwesten van de plaats Jokkmokk en zo'n honderd kilometer ten noorden van de Noordpoolcirkel. Dit nationale park bestaat uit een vallei waarin de rivier Rapa stroomt met eromheen een groot en onaangetast berglandschap met gletsjers, hoge bergtoppen en brede dalen. De Sarek is met 2.089 meter een van de hoogste bergen in het gebied. De Rapa ontstaat uit vier kleinere rivieren en voert jaarlijks zo'n 180.000 ton sediment af.\nDe Rapavallei\nFoto van de Rapavallei: een breed dal met een vlechtende rivier tussen bergen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bf25deed-3dd8-41d5-8b01-6aed2864d635",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "label": "bron 11b: Sarek National Park met de Rapavallei",
+   "image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-bron11b.png",
+   "text_content": "bron 11b\nSarek National Park met de Rapavallei\nHoogtekaart van Sarek National Park met de Rapavallei, de berg Sarek (2.089 m), het meer Akkajaure en de grens tussen Noorwegen en Zweden, met een inzetkaart van de ligging in Scandinavië. Legenda: hoogte in meters (0 - 200, 200 - 500, 500 - 1.000, 1.000 - 1.500, hoger dan 1.500), water, gletsjers en sneeuw, grens National Park, landsgrens.",
+   "block_type": "inline"
+  },
+  {
+   "id": "6346d265-48df-4556-962d-92560e4049e2",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "label": "bron 12: klimaatgebieden in Europa (volgens Köppen)",
+   "image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-bron12.png",
+   "text_content": "bron 12\nKlimaatgebieden in Europa (volgens Köppen)\nSchaal 1 : 40.000.000\nKaart van de klimaatgebieden in Europa volgens Köppen (schaal 1 : 40.000.000) met o.a. maritieme, boreale (Df), polaire (ET) en droge klimaten.",
+   "block_type": "inline"
+  },
+  {
+   "id": "daf1fc00-ba71-4e75-aa6d-06b33ae4886f",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "label": "bron 13: klimaat Scandinavië",
+   "image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-bron13.png",
+   "text_content": "bron 13\nKlimaat Scandinavië\nSchaal 1 : 15.000.000\nKaart: Klimaat Scandinavië (schaal 1 : 15.000.000) met de gemiddelde jaarlijkse neerslag in mm (minder dan 500, 500 - 750, 750 - 1000, 1000 - 1500, 1500 - 2000, 2000 - 3000, 3000 mm of meer), januari-isothermen en juli-isothermen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "b949a850-db6f-49fc-8a81-9d1323af8094",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "label": "Kaart 1: Scandinavië",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-scandinavie.webp",
+   "text_content": "Scandinavië (Alcarta 1e editie, kaartblad 114C), schaal 1: 7.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, gletsjers, rivieren, meren, plaatsen, verkeer en grenzen. De kaart toont o.a. het Skandinavisch Hoogland langs de grens van Noorwegen en Zweden en de ligging van Jokkmokk ten noorden van de poolcirkel.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "e07c1b69-9921-4ac8-9d06-52137f13c58d",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "label": "Kaart 2: Aarde Klimaat",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-aarde-klimaat.webp",
+   "text_content": "Aarde Klimaat (Grote Bosatlas 55e editie, kaartblad 240A-D), schaal 1: 200.000.000. Vier kaarten: temperatuur en neerslag in januari en in juli (neerslag in mm, isothermen) en luchtdruk en winden in januari en in juli. Legenda luchtdruk en winden: gebied met hoge luchtdruk, gebied met lage luchtdruk, isobaar (hPa), bestendige wind, veranderlijke wind, plaatselijke wind, gebied met veelvuldig optredende windstilte (stiltegordel). De kaarten tonen o.a. de ligging van de luchtdrukgebieden, de passaten en de verschuiving van de luchtdrukgebieden tussen januari en juli.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f96438c2-9c5a-4c6c-bcd0-082aa8084068",
+   "exercise_id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "label": "bron 14: import, export en samenstelling van de beroepsbevolking van de BRIC-landen (2017)",
+   "image_url": "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-bron14.png",
+   "text_content": "bron 14\nImport, export en samenstelling van de beroepsbevolking van de BRIC-landen (2017)\nTabel met de kolommen Brazilië | Rusland | India | China.\ntop 4 exportproducten: Brazilië: sojabonen, ijzer, ruwe suiker, ruwe aardolie | Rusland: ruwe aardolie, bewerkte aardolie, gas, steenkool | India: diamanten, bewerkte aardolie, geneesmiddelen, sieraden | China: computers, videoapparatuur, telefoons, microchips\ntop 4 exportbestemmingen: Brazilië: land X, land Y, Argentinië, Nederland | Rusland: China, Nederland, Duitsland, Wit-Rusland | India: Verenigde Staten, VAE¹⁾, Hongkong, China | China: Verenigde Staten, Hongkong, Japan, Duitsland\ntop 4 importproducten: Brazilië: bewerkte aardolie, voertuigonderdelen, geneesmiddelen, auto's | Rusland: auto's, auto-onderdelen, geneesmiddelen, computers | India: ruwe aardolie, goud, diamanten, steenkool | China: ruwe aardolie, microchips, goud, auto's\ntop 4 importlanden: Brazilië: China, Verenigde Staten, Duitsland, Argentinië | Rusland: China, Duitsland, Wit-Rusland, Italië | India: China, Verenigde Staten, VAE¹⁾, Saudi-Arabië | China: Verenigde Staten, Zuid-Korea, Japan, Duitsland\nverdeling beroepsbevolking: Brazilië: primaire sector 15%, secundaire sector 22%, tertiaire sector 63% | Rusland: 10%, 28%, 62% | India: 47%, 25%, 28% | China: 35%, 29%, 36%\ndemografie: Brazilië: 209 miljoen inwoners, vruchtbaarheidscijfer 1,73 | Rusland: 144 miljoen, 1,75 | India: 1.339 miljoen, 2,33 | China: 1.386 miljoen, 1,62\nnoot 1 Verenigde Arabische Emiraten",
+   "block_type": "inline"
+  },
+  {
+   "id": "bb9f3b0b-4fb5-44d5-89d4-7c7db3dff28e",
+   "exercise_id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "label": "bron 15: top 10 landen met hoogste bnp in miljarden dollar ($), 2017",
+   "image_url": "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-bron15.png",
+   "text_content": "bron 15\nTop 10 landen met hoogste bnp in miljarden dollar ($), 2017\n1 China 23.120\n2 Verenigde Staten van Amerika 19.360\n3 India 9.447\n4 Japan 5.405\n5 Duitsland 4.150\n6 Rusland 4.000\n7 Indonesië 3.243\n8 Brazilië 3.219\n9 Verenigd Koninkrijk 2.880\n10 Frankrijk 2.826\nStaafdiagram met het bnp per land.",
+   "block_type": "inline"
+  },
+  {
+   "id": "83dbda30-f9dd-4391-be07-83e198c4c636",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "label": "bron 16: de speelsteden tijdens het wereldkampioenschap voetbal in 2014",
+   "image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-bron16.png",
+   "text_content": "bron 16\nDe speelsteden tijdens het wereldkampioenschap voetbal in 2014\nKaart van Brazilië met de speelsteden Manaus, Fortaleza, Natal, Recife, Salvador, Cuiabá, Brasília, Belo Horizonte, São Paulo, Rio de Janeiro, Curitiba en Porto Alegre.",
+   "block_type": "inline"
+  },
+  {
+   "id": "503e8fa0-86e0-4ef3-a19e-e3b5f63035c1",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "label": "bron 17a: temperatuur en neerslag Zuid-Amerika in januari",
+   "image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-bron17a.png",
+   "text_content": "bron 17a\nTemperatuur en neerslag Zuid-Amerika in januari\nSchaal 1 : 60.000.000\nKaart van Zuid-Amerika (schaal 1 : 60.000.000) met de neerslag in januari in mm (minder dan 25, 25 - 50, 50 - 100, 100 - 200, 200 - 300, 300 of meer) en isothermen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "f3b8ca54-c1c8-4fa0-874d-e1798fbedd08",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "label": "bron 17b: temperatuur en neerslag Zuid-Amerika in juli",
+   "image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-bron17b.png",
+   "text_content": "bron 17b\nTemperatuur en neerslag Zuid-Amerika in juli\nSchaal 1 : 60.000.000\nKaart van Zuid-Amerika (schaal 1 : 60.000.000) met de neerslag in juli in mm (minder dan 25, 25 - 50, 50 - 100, 100 - 200, 200 - 300, 300 of meer) en isothermen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "42e13e3c-7f68-4451-8c5c-94be3a27466f",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "label": "bron 18: mascotte van het wereldkampioenschap voetbal in 2014: het driebandgordeldier",
+   "image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-bron18.png",
+   "text_content": "bron 18\nMascotte van het wereldkampioenschap voetbal in 2014: het driebandgordeldier\nDe mascotte voor het wereldkampioenschap voetbal in Brazilië 2014 was het driebandgordeldier. Dit dier komt alleen in Brazilië voor en bij gevaar rolt het zich op tot een bal. Het driebandgordeldier wordt met uitsterven bedreigd.\nDriebandgordeldier Leefgebied driebandgordeldier\nAfbeeldingen van de mascotte, een foto van een driebandgordeldier en een kaartje van Brazilië met het leefgebied van het driebandgordeldier in het noordoosten van Brazilië.",
+   "block_type": "inline"
+  },
+  {
+   "id": "459f6900-2e12-420a-a068-19fabb925298",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "label": "Kaart 1: Aarde Klimaat",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-aarde-klimaat.webp",
+   "text_content": "Aarde Klimaat (Grote Bosatlas 55e editie, kaartblad 240A-D), schaal 1: 200.000.000. Vier kaarten: temperatuur en neerslag in januari en in juli (neerslag in mm, isothermen) en luchtdruk en winden in januari en in juli. Legenda luchtdruk en winden: gebied met hoge luchtdruk, gebied met lage luchtdruk, isobaar (hPa), bestendige wind, veranderlijke wind, plaatselijke wind, gebied met veelvuldig optredende windstilte (stiltegordel). De kaarten tonen o.a. de ligging van de luchtdrukgebieden, de passaten en de verschuiving van de luchtdrukgebieden tussen januari en juli.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "a5137b31-e78b-42c7-9d81-15fd1c9549c1",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "label": "Kaart 2: Brazilië",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-brazilie.webp",
+   "text_content": "Brazilië (Grote Bosatlas 55e editie, kaartblad 228), schaal 1: 20.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren, stuwdammen en stuwmeren, deelstaten, plaatsen, wegen, nationale parken en grenzen. De kaart toont o.a. het Amazonebekken, het Hoogland van Brazilië en het droge noordoosten (caatinga).",
+   "block_type": "kaart"
+  },
+  {
+   "id": "4eafb7cc-d145-4be5-9fe7-a0aca9a83c05",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "label": "bron 19: drie omschrijvingen van overheidsinstanties die zich bezighouden met integraal waterbeheer",
+   "image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-bron19.png",
+   "text_content": "bron 19\nDrie omschrijvingen van overheidsinstanties die zich bezighouden met integraal waterbeheer\na Deze instantie heeft in 2008 aanbevelingen gedaan over de waterveiligheid in Nederland tot 2100. b Deze instantie is verantwoordelijk voor het beheer van de hoofdwatersystemen in Nederland. c Deze instantie is verantwoordelijk voor de waterhuishouding in een regio.",
+   "block_type": "inline"
+  },
+  {
+   "id": "2b42c523-894d-4a01-aa25-732e725655be",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "label": "bron 20: Deltaprogramma in de Zuidwestelijke Delta",
+   "image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-bron20.png",
+   "text_content": "bron 20\nDeltaprogramma in de Zuidwestelijke Delta\nSchaal 1 : 650.000\nKaart van de Zuidwestelijke Delta (schaal 1 : 650.000) met de Nieuwe Waterweg, het Haringvliet, de Grevelingen, het Volkerak, de Oosterschelde, het Veerse Meer en de Westerschelde. Legenda: projecten (Hoogwaterbeschermingsprogramma, Tweede Hoogwaterbeschermingsprogramma, Programma Herstel steenbekledingen en Vooroeverbestortingen), gerealiseerd, dijk; o.a. Dijkversterking Spui-Oost. Stand van zaken op 1 januari 2017.",
+   "block_type": "inline"
+  },
+  {
+   "id": "f6f11f82-38db-48d2-812d-e1264d23f2aa",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "label": "bron 21a en 21b: veiligheid per dijkring en bevolking per dijkring",
+   "image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-bron21a-21b.png",
+   "text_content": "bron 21a bron 21b\nVeiligheid per dijkring Bevolking per dijkring\nSchaal 1 : 4.000.000 Schaal 1 : 4.000.000\nTwee kaarten van Nederland per dijkring (schaal 1 : 4.000.000). 21a Veiligheid per dijkring: kans op overstroming per jaar (1 op 10.000, 1 op 4.000, 1 op 2.000, 1 op 1.250), hoge grond. 21b Bevolking per dijkring: aantal inwoners per ha (0 - 5, 5 - 10, 10 - 20, 20 - 30, 30 of meer), hoge grond.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bc879e5e-3499-4418-9789-3f311e844947",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "label": "bron 21c: economische waarde per dijkring",
+   "image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-bron21c.png",
+   "text_content": "bron 21c\nEconomische waarde per dijkring\nSchaal 1 : 4.000.000\nKaart van Nederland per dijkring (schaal 1 : 4.000.000): waarde per dijkringgebied in 1000 euro per hectare (minder dan 150, 150 - 300, 300 - 450, 450 - 600, 600 of meer), hoge grond.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bae1e420-9a98-4719-adf7-fd49da14e3c2",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "label": "bron 22: het Zernike Science Park, energietransitie in de gemeente Groningen",
+   "image_url": "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-bron22.png",
+   "text_content": "bron 22\nHet Zernike Science Park, energietransitie in de gemeente Groningen\nDe energietransitie is de overgang van fossiele energiebronnen naar duurzame energiebronnen. Op het Zernike Science Park in het noorden van de stad Groningen zijn verschillende bedrijven, onderwijs- en onderzoeksinstellingen gevestigd die zich bezighouden met de energietransitie. Ook in woningen wordt geëxperimenteerd met aan elkaar verbonden 'slimme' energienetwerken, zodat lokaal opgewekte zonne-energie ook lokaal zo efficiënt mogelijk gebruikt kan worden. Het doel van de gemeente Groningen is om in 2035 CO2-neutraal te zijn.\nZernike Science Park\nFoto van gebouwen op het Zernike Science Park.",
+   "block_type": "inline"
+  },
+  {
+   "id": "73ac939e-7f3b-4a65-aa82-b6f3509f14ed",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "label": "bron 23: doorfietsroutenetwerk Groningen-Assen",
+   "image_url": "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-bron23.png",
+   "text_content": "bron 23\nDoorfietsroutenetwerk Groningen-Assen\nIn de regio Groningen-Assen worden zogenaamde doorfietsroutes aangelegd. Een doorfietsroute is een fietspad met weinig of geen verkeerslichten, waar je als fietser zo veel mogelijk voorrang hebt op kruispunten. De routes zijn te herkennen aan de speciale borden langs het fietspad en afbeeldingen op het wegdek. De fietspaden zijn breed en comfortabel en worden goed onderhouden. In de winter worden deze fietspaden als eerste sneeuw- en ijsvrij gemaakt.\nKaart van het doorfietsroutenetwerk tussen Groningen en Assen met o.a. Winsum, Bedum, Zuidhorn, Ten Boer, Tolbert, Leek, Harkstede, Roden, Eelde-Paterswolde, Groningen Airport Eelde, Hoogezand-Sappemeer, Zuidlaren, Vries, Norg, Veenhuizen, Rolde, Smilde en Beilen. Legenda: spoorlijn, doorfietsroute, geplande doorfietsroute, bebouwing, water, station, dorp/stad, luchthaven; fietssnelweg tussen Groningen en Assen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "16363686-875e-47a8-b218-e9c8a345be9b",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "label": "Kaart 1: Noord-Nederland",
+   "image_url": "aardrijkskunde-havo-2021-ii-kaart-noord-nederland.webp",
+   "text_content": "Noord-Nederland (Grote Bosatlas 55e editie, kaartblad 20/21), schaal 1: 600.000. Topografische kaart met bodemgebruik (o.a. akkerbouw, grasland, bos, woongebied, bedrijventerrein), wegen, spoorwegen, kanalen, provincie- en gemeentegrenzen en plaatsen. De kaart toont o.a. de steden Groningen en Assen, de grens tussen de provincies Groningen en Drenthe en de spoorlijn en snelweg tussen beide steden.",
+   "block_type": "kaart"
+  }
+ ],
+ "questions": [
+  {
+   "id": "8da357d0-eed7-41e4-baee-7718666867f5",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "question_number": 1,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "wereldsysteem",
+    "semi-periferie",
+    "lage lonen",
+    "productieketen",
+    "offshoring"
+   ],
+   "question_summary": "Aangeven welke positie in het wereldsysteem de landen met veel Nike-arbeiders hebben en waarom de productie daar plaatsvindt.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-vraag1.png",
+   "question_text": "Gebruik bron 1. In bron 1 staat aangegeven in welke tien landen de meeste arbeiders voor Nike werken. 2p 1 Geef aan\n− welke positie in het wereldsysteem het merendeel van deze tien landen inneemt;\n− waarom juist in deze landen veel arbeiders voor Nike werken.",
+   "context_block_ids": [
+    "26712d3e-84bb-4f6a-a931-26762a28add9"
+   ]
+  },
+  {
+   "id": "039c2ffe-ec9b-4f91-a09b-217526a28f62",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "question_number": 2,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "uitbesteden",
+    "onderaannemers",
+    "arbeidsomstandigheden",
+    "multinationale onderneming",
+    "productieketen"
+   ],
+   "question_summary": "Twee argumenten geven die de kritiek op het uitbesteden van productie aan onderaannemers onderbouwen.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-vraag2.png",
+   "question_text": "Gebruik bron 1. Nike laat zijn schoenen tegenwoordig in grote fabrieken maken, omdat er kritiek kwam op het uitbesteden van de productie aan onderaannemers. 2p 2 Onderbouw deze kritiek met twee argumenten.",
+   "context_block_ids": [
+    "26712d3e-84bb-4f6a-a931-26762a28add9"
+   ]
+  },
+  {
+   "id": "4f080671-d428-497c-94fe-a5211fff3c73",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "question_number": 3,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "globalisering",
+    "technologische innovatie",
+    "vrijhandel",
+    "internetverkoop",
+    "diagram lezen"
+   ],
+   "question_summary": "Met een diagram voorbeelden geven van hoe Nike inspeelt op technologische innovatie en toenemende vrijhandel.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-vraag3.png",
+   "question_text": "Gebruik bron 2. Technologische innovatie en vrijhandel zijn de motoren van het globaliseringsproces. Dit blijkt ook uit de groeidoelstellingen die Nike in 2015 voor 2020 formuleerde. 2p 3 Geef een voorbeeld uit bron 2 waaruit blijkt dat Nike in 2015\n− inspeelde op technologische innovatie;\n− uitging van een toenemende vrijhandel.",
+   "context_block_ids": [
+    "8b0a06e8-bf33-455e-9d55-234d4fb9b468"
+   ]
+  },
+  {
+   "id": "952f2835-720c-4660-8e03-4f3c00d815bd",
+   "exercise_id": "c1e93472-ae9c-4239-a33f-e6fbf96bbf35",
+   "question_number": 4,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "culturele globalisering",
+    "individualisering",
+    "amerikanisering",
+    "consumptie",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren dat zelf schoenen ontwerpen een vorm van culturele globalisering en van individualisering is.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-globalisering-van-nike-vraag4.png",
+   "question_text": "Gebruik bron 3. Op de website van Nike en in Nike-winkels met een ontwerpstudio is het mogelijk om vanuit een basisontwerp je eigen sportschoenen te ontwerpen. 2p 4 Beredeneer dat deze manier van schoenen ontwerpen een vorm van culturele globalisering is, maar ook een vorm van individualisering.",
+   "context_block_ids": [
+    "a8f30ef1-9318-4cff-b0ed-db9dc8aa14e2"
+   ]
+  },
+  {
+   "id": "6c697e57-990a-4bec-9f3e-183ddee431d9",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "question_number": 5,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "migratie",
+    "globalisering",
+    "communicatiemiddelen",
+    "welvaartsgroei",
+    "bevolkingsgroei"
+   ],
+   "question_summary": "Twee oorzaken geven waardoor het aantal migranten wereldwijd toeneemt.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-vraag5.png",
+   "question_text": "De migratie vanuit en naar Botswana groeit de laatste decennia (zie bron 5). Ook wereldwijd neemt het aantal migranten toe. 2p 5 Geef twee oorzaken waardoor het aantal migranten wereldwijd toeneemt.",
+   "context_block_ids": [
+    "ff5ba48c-a61e-44bd-a05b-86b1ec03355a"
+   ]
+  },
+  {
+   "id": "a12b0c31-9cba-4547-9cca-9a60773a948f",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "question_number": 6,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "landlocked",
+    "dimensies",
+    "uitgangspositie",
+    "economische ontwikkeling",
+    "kaart lezen"
+   ],
+   "question_summary": "Vanuit twee dimensies redenen geven waarom de uitgangspositie van Botswana voor economische ontwikkeling ongunstig is.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-vraag6.png",
+   "question_text": "Gebruik het kaartenkatern. Dankzij de politieke stabiliteit en de aanwezigheid van diamanten gaat het economisch gezien goed in Botswana (zie bron 4). Maar eigenlijk is de uitgangspositie van Botswana om zich economisch te ontwikkelen ongunstig. 2p 6 Geef vanuit twee verschillende dimensies een reden waarom de uitgangspositie van Botswana om zich economisch te ontwikkelen eigenlijk ongunstig is.",
+   "context_block_ids": [
+    "94473faa-a952-45e1-b2e1-556ef9d0f3cd",
+    "42893b54-d500-4806-961f-4cb726695b53",
+    "549c339a-5783-41eb-8823-f93bff736647"
+   ]
+  },
+  {
+   "id": "09712390-f204-47ca-9d5a-d43733321b6d",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "question_number": 7,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "migratie",
+    "vestigingsland",
+    "kolonialisme",
+    "afstand",
+    "taal",
+    "kaart lezen"
+   ],
+   "question_summary": "Twee niet-economische redenen voor de keuze van een vestigingsland noemen met een passend land uit de migratietabel.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-vraag7.png",
+   "question_text": "Gebruik bron 5 en het kaartenkatern. In het algemeen migreren mensen vanuit economisch zwakke landen naar economisch sterke landen. Bij de keuze voor een vestigingsland spelen niet alleen economische redenen een rol. 2p 7 Noteer op je antwoordblad twee andere redenen die een rol spelen bij de keuze voor een vestigingsland. Schrijf achter elke reden een land uit bron 5 waarvoor die reden een rol speelt in de migratie met Botswana.",
+   "context_block_ids": [
+    "ff5ba48c-a61e-44bd-a05b-86b1ec03355a",
+    "42893b54-d500-4806-961f-4cb726695b53",
+    "f8dba4a8-358c-43f2-8cf1-459c08cd481d"
+   ]
+  },
+  {
+   "id": "8e1c67f9-62f0-4c39-8894-d8418379408f",
+   "exercise_id": "aa540dba-27a5-4796-8f37-84458211fada",
+   "question_number": 8,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "migratiesaldo",
+    "pullfactoren",
+    "welvaartsverschillen",
+    "bbp per inwoner",
+    "regionale migratie"
+   ],
+   "question_summary": "Het land noemen waarmee Botswana een negatief migratiesaldo heeft en dit verklaren met welvaartsverschillen.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-botswana-in-trek-migratie-vraag8.png",
+   "question_text": "Gebruik de bronnen 5 en 6. Het totale migratiesaldo van Botswana is positief, maar met één land heeft Botswana een negatief migratiesaldo. 3p 8 Noem eerst het enige land waarmee Botswana een negatief migratiesaldo heeft. Beredeneer vervolgens waarom Botswana met dit land een negatief migratiesaldo heeft en met de andere landen een positief migratiesaldo heeft.",
+   "context_block_ids": [
+    "ff5ba48c-a61e-44bd-a05b-86b1ec03355a",
+    "0df75d74-25a9-4fd9-a854-c96d345e78df"
+   ]
+  },
+  {
+   "id": "8917a5bd-64dd-4cf4-a7cf-c490ffe0fce2",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "question_number": 9,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "vulkanisme",
+    "schildvulkaan",
+    "effusieve eruptie",
+    "basalt",
+    "hotspot"
+   ],
+   "question_summary": "De drie begrippen kiezen die van toepassing zijn op het vulkanisme op Hawaii.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-vraag9.png",
+   "question_text": "Gebruik de bronnen 7, 8 en 9. Hieronder staan zeven begrippen die te maken hebben met vulkanisme a basalt b effusieve eruptie c explosieve eruptie d graniet e schildvulkaan f stratovulkaan g subductie 2p 9 Noteer op je antwoordblad de letters van de drie begrippen die van toepassing zijn op het vulkanisme op Hawaii.",
+   "context_block_ids": [
+    "d43e6193-ceb2-43a9-a2c6-4bf9dff8ca8d",
+    "e3f38c01-402a-4842-b8b7-e6225bd9196d",
+    "96fe86d2-8a25-444b-8c9b-346c2a6a4281"
+   ]
+  },
+  {
+   "id": "481b1eff-2f77-4701-9813-3e0a997e93d0",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "question_number": 10,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "hotspot",
+    "plaatbeweging",
+    "Pacifische plaat",
+    "vulkanisme",
+    "slapende vulkaan"
+   ],
+   "question_summary": "Beschrijven hoe de actieve vulkanen Mauna Loa en Kilauea door plaatbeweging van de hotspot af slapende vulkanen worden.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-vraag10.png",
+   "question_text": "Gebruik de bronnen 7 en 8. Het is te verwachten dat de actieve vulkanen Mauna Loa en Kilauea uiteindelijk slapende vulkanen zullen worden. 2p 10 Beschrijf het proces waardoor Mauna Loa en Kilauea uiteindelijk slapende vulkanen zullen worden.",
+   "context_block_ids": [
+    "d43e6193-ceb2-43a9-a2c6-4bf9dff8ca8d",
+    "e3f38c01-402a-4842-b8b7-e6225bd9196d"
+   ]
+  },
+  {
+   "id": "541297b9-6f06-4c73-a320-bba1892a0030",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "question_number": 11,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "passaat",
+    "stuwingsregen",
+    "loefzijde",
+    "neerslagpatroon",
+    "kaart lezen"
+   ],
+   "question_summary": "In twee stappen het ontstaan van het neerslagpatroon op Hawaii beschrijven met de passaat en stuwingsregen.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-vraag11.png",
+   "question_text": "Gebruik de bronnen 7 en 10 en het kaartenkatern. 2p 11 Beschrijf in twee stappen het ontstaan van het spreidingspatroon van de neerslag op de eilanden van Hawaii.",
+   "context_block_ids": [
+    "d43e6193-ceb2-43a9-a2c6-4bf9dff8ca8d",
+    "bffdcd1f-1ce1-4efe-be12-3a9371acd22b",
+    "da00a62e-c6b2-4b6e-8b3f-19b0233668a6"
+   ]
+  },
+  {
+   "id": "6c76894a-92f2-4e38-9fd9-c7b4e2313a8f",
+   "exercise_id": "5363590a-fdee-480a-889a-4548ff84e033",
+   "question_number": 12,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "chemische verwering",
+    "mechanische verwering",
+    "temperatuur",
+    "neerslag",
+    "hoogteligging"
+   ],
+   "question_summary": "De vorm van verwering op de lagere hellingen van Hawaii noemen en verklaren waarom die verschilt van die op de toppen.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-hawaii-eilandenketen-in-het-midden-van-de-grote-oceaan-vraag12.png",
+   "question_text": "Gebruik de bronnen 7, 9 en 10. Onder invloed van verwering worden gesteenten op Hawaii afgebroken. Op de lager gelegen hellingen overheerst een andere vorm van verwering dan op de toppen van de vulkanen. 2p 12 Geef aan\n− welke vorm van verwering op de lager gelegen hellingen overheerst;\n− waardoor de vorm van verwering op de lager gelegen hellingen verschilt van die op de toppen van de vulkanen.",
+   "context_block_ids": [
+    "d43e6193-ceb2-43a9-a2c6-4bf9dff8ca8d",
+    "96fe86d2-8a25-444b-8c9b-346c2a6a4281",
+    "bffdcd1f-1ce1-4efe-be12-3a9371acd22b"
+   ]
+  },
+  {
+   "id": "67714d96-e6ce-43bd-a36c-d7986bdf5b9b",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "question_number": 13,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "klimaten van Köppen",
+    "toendraklimaat",
+    "boreaal klimaat",
+    "geofactor",
+    "hoogteligging",
+    "kaart lezen"
+   ],
+   "question_summary": "De twee klimaten in Noord-Zweden noemen, de geofactor die het verschil veroorzaakt en het klimaat van Sarek National Park.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-vraag13.png",
+   "question_text": "Gebruik de bronnen 11 en 12 en het kaartenkatern. Sarek National Park ligt in het noorden van Zweden, ten noorden van de poolcirkel. 2p 13 Geef aan\n− welke twee klimaten vóórkomen in het noorden van Zweden;\n− door welke geofactor het verschil tussen deze twee klimaten ontstaat;\n− welk van deze twee klimaten Sarek National Park heeft.",
+   "context_block_ids": [
+    "f77b23b3-3e52-48d6-9e73-5d6e8fd59a97",
+    "bf25deed-3dd8-41d5-8b01-6aed2864d635",
+    "6346d265-48df-4556-962d-92560e4049e2",
+    "b949a850-db6f-49fc-8a81-9d1323af8094"
+   ]
+  },
+  {
+   "id": "58c1f760-95fa-4693-81e9-7c573aa3e41f",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "question_number": 14,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "neerslag",
+    "regenschaduw",
+    "lijzijde",
+    "aflandige wind",
+    "hogedrukgebied"
+   ],
+   "question_summary": "Twee oorzaken geven waardoor in het noorden van Zweden weinig neerslag valt.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-vraag14.png",
+   "question_text": "Gebruik de bronnen 11 en 13 en het kaartenkatern. In Sarek National Park in het noorden van Zweden valt weinig neerslag. 2p 14 Geef twee oorzaken waardoor in het noorden van Zweden weinig neerslag valt.",
+   "context_block_ids": [
+    "f77b23b3-3e52-48d6-9e73-5d6e8fd59a97",
+    "bf25deed-3dd8-41d5-8b01-6aed2864d635",
+    "daf1fc00-ba71-4e75-aa6d-06b33ae4886f",
+    "b949a850-db6f-49fc-8a81-9d1323af8094",
+    "e07c1b69-9921-4ac8-9d06-52137f13c58d"
+   ]
+  },
+  {
+   "id": "d4978e28-5555-41bc-94a4-da299cc3f203",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "question_number": 15,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "glaciale erosie",
+    "gletsjers",
+    "U-dal",
+    "erosie"
+   ],
+   "question_summary": "Aangeven door welke vorm van erosie de Rapavallei zo breed is geworden.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-vraag15.png",
+   "question_text": "Gebruik bron 11. De Rapavallei is ontstaan door verschillende vormen van erosie. 1p 15 Geef aan welke vorm van erosie het dal zo breed heeft gemaakt.",
+   "context_block_ids": [
+    "f77b23b3-3e52-48d6-9e73-5d6e8fd59a97",
+    "bf25deed-3dd8-41d5-8b01-6aed2864d635"
+   ]
+  },
+  {
+   "id": "47e5a4a1-0e5a-45e1-9cd4-cdc60dd3fa73",
+   "exercise_id": "f4de6032-503d-4acd-9781-24d6d98863ab",
+   "question_number": 16,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "sedimenttransport",
+    "smeltwater",
+    "afvoer",
+    "seizoenen",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen in welk seizoen de Rapa het meeste sediment afvoert.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-sarek-national-park-in-zweden-vraag16.png",
+   "question_text": "Gebruik de bronnen 11, 12 en 13. De Rapa voert jaarlijks 180.000 ton sediment af, maar de hoeveelheid sediment varieert per seizoen. 2p 16 Leg uit in welk seizoen het meeste sediment wordt afgevoerd. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "f77b23b3-3e52-48d6-9e73-5d6e8fd59a97",
+    "bf25deed-3dd8-41d5-8b01-6aed2864d635",
+    "6346d265-48df-4556-962d-92560e4049e2",
+    "daf1fc00-ba71-4e75-aa6d-06b33ae4886f"
+   ]
+  },
+  {
+   "id": "4ad2f1f5-3f62-4f69-af34-515604aa5b9d",
+   "exercise_id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "question_number": 17,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "BRIC-landen",
+    "opkomende economie",
+    "bevolkingsomvang",
+    "economische groei",
+    "indicatoren"
+   ],
+   "question_summary": "Een economisch en een demografisch kenmerk noemen dat de BRIC-landen gemeenschappelijk hebben.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-vraag17.png",
+   "question_text": "De vier BRIC-landen hebben een aantal kenmerken gemeenschappelijk. Een van deze kenmerken is de aanwezigheid van grondstoffen zoals mineralen, aardolie en steenkool. 2p 17 Geef\n− een economisch kenmerk dat de BRIC-landen gemeenschappelijk hebben;\n− een demografisch kenmerk dat de BRIC-landen gemeenschappelijk hebben.",
+   "context_block_ids": []
+  },
+  {
+   "id": "ab2d14e6-810a-48fd-9127-db4ed8706b98",
+   "exercise_id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "question_number": 18,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "exportbestemmingen",
+    "handelspartners",
+    "China",
+    "tabel lezen",
+    "positie in de wereld"
+   ],
+   "question_summary": "Met een tabel de twee belangrijkste exportlanden van Brazilië benoemen.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-vraag18.png",
+   "question_text": "Gebruik bron 14. In bron 14 zijn de twee belangrijkste exportlanden van Brazilië weggelaten. Land X is net als Brazilië een BRIC-land en land Y is een centrumland. 2p 18 Noteer op je antwoordblad de letters X en Y. Schrijf achter elke letter de naam van het juiste land.",
+   "context_block_ids": [
+    "f96438c2-9c5a-4c6c-bcd0-082aa8084068"
+   ]
+  },
+  {
+   "id": "4adf6f9b-e464-4a0a-8874-1c7511913e31",
+   "exercise_id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "question_number": 19,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "centrum-periferie",
+    "exportproducten",
+    "grondstoffen",
+    "beroepsbevolking",
+    "tabel lezen"
+   ],
+   "question_summary": "Met een tabel een perifeer en een centrumkenmerk van Brazilië geven.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-vraag19.png",
+   "question_text": "Gebruik bron 14. Brazilië heeft kenmerken die typerend zijn voor perifere landen, maar ook kenmerken die typerend zijn voor centrumlanden. 2p 19 Geef met bron 14 een kenmerk van Brazilië dat\n− typerend is voor een perifeer land;\n− typerend is voor een centrumland.",
+   "context_block_ids": [
+    "f96438c2-9c5a-4c6c-bcd0-082aa8084068"
+   ]
+  },
+  {
+   "id": "9791e6a4-df7e-4829-b2e0-56deafefc489",
+   "exercise_id": "53653e77-85e8-4c8f-8789-447c81cddb3e",
+   "question_number": 20,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "bnp",
+    "economische groei",
+    "bevolkingsgroei",
+    "grondstoffen",
+    "argumenteren"
+   ],
+   "question_summary": "Beargumenteren dat Brazilië in 2040 bij de vijf landen met het hoogste bnp kan horen en een tegenargument geven.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-brazilie-als-bric-land-vraag20.png",
+   "question_text": "Gebruik bron 15. Stelling: Brazilië zal in 2040 gestegen zijn naar de top vijf van landen met het hoogste bnp ter wereld. 3p 20 Beargumenteer deze stelling in twee stappen. Geef ook een argument tegen deze stelling.",
+   "context_block_ids": [
+    "bb9f3b0b-4fb5-44d5-89d4-7c7db3dff28e"
+   ]
+  },
+  {
+   "id": "8d8915a7-462c-4ffa-8279-8261f8f62af3",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "question_number": 21,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "beeldvorming",
+    "stereotype",
+    "culturele dimensie",
+    "regenwoud",
+    "dimensie natuur"
+   ],
+   "question_summary": "Een ander cultureel stereotype en een stereotype vanuit de dimensie natuur van Brazilië geven.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-vraag21.png",
+   "question_text": "In 2014 werd in Brazilië het wereldkampioenschap voetbal gehouden. Hiermee werd vanuit de culturele dimensie een stereotype van Brazilië als voetbalminnend land bevestigd. 2p 21 Geef\n− vanuit de culturele dimensie nog een ander stereotype van Brazilië;\n− vanuit de dimensie natuur een stereotype van Brazilië.",
+   "context_block_ids": []
+  },
+  {
+   "id": "8e4101e5-842c-4cdc-b05e-6d79ff248fc0",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "question_number": 22,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "droge periode",
+    "hogedrukgebied",
+    "ITCZ",
+    "dalende lucht",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Het ontstaan van de droge periode in Brazilië in juni en juli uitleggen met een hogedrukgebied.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-vraag22.png",
+   "question_text": "Gebruik de bronnen 16 en 17 en het kaartenkatern. Het wereldkampioenschap voetbal in Brazilië werd gehouden in de maanden juni en juli. Deze maanden vallen in de droge periode. 2p 22 Leg het ontstaan van de droge periode in Brazilië uit. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "83dbda30-f9dd-4391-be07-83e198c4c636",
+    "503e8fa0-86e0-4ef3-a19e-e3b5f63035c1",
+    "f3b8ca54-c1c8-4fa0-874d-e1798fbedd08",
+    "459f6900-2e12-420a-a068-19fabb925298"
+   ]
+  },
+  {
+   "id": "aa34fc93-1689-40f4-a657-84e92c27a5a3",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "question_number": 23,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "klimaat",
+    "temperatuur",
+    "winter zuidelijk halfrond",
+    "klimaatkaart lezen",
+    "Amazonegebied"
+   ],
+   "question_summary": "Het gunstige klimaatkenmerk van de wk-periode noemen en de speelstad met de minst gunstige omstandigheden.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-vraag23.png",
+   "question_text": "Gebruik de bronnen 16 en 17 en het kaartenkatern. Voor de voetballers was het gunstig dat het wereldkampioenschap in Brazilië in de droge periode werd gehouden. 2p 23 Geef\n− het andere klimaatkenmerk van Brazilië waardoor het voor de voetballers gunstig was dat het wereldkampioenschap in deze periode werd gehouden;\n− de naam van de speelstad waar de klimaatomstandigheden voor de voetballers in deze periode het minst gunstig waren.",
+   "context_block_ids": [
+    "83dbda30-f9dd-4391-be07-83e198c4c636",
+    "503e8fa0-86e0-4ef3-a19e-e3b5f63035c1",
+    "f3b8ca54-c1c8-4fa0-874d-e1798fbedd08",
+    "459f6900-2e12-420a-a068-19fabb925298"
+   ]
+  },
+  {
+   "id": "e265d93c-4906-4b6c-9104-206b15d54270",
+   "exercise_id": "c7dcc6a8-2675-400e-a12d-2739fbddaff7",
+   "question_number": 24,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "caatinga",
+    "cerrado",
+    "biodiversiteit",
+    "landbouwontginning",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waardoor in het leefgebied van het driebandgordeldier diersoorten met uitsterven bedreigd worden.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-het-wereldkampioenschap-voetbal-in-brazilie-vraag24.png",
+   "question_text": "Gebruik bron 18 en het kaartenkatern. De mascotte van het wereldkampioenschap voetbal was het met uitsterven bedreigde driebandgordeldier. In het landschap waar dit dier leeft, worden meerdere zeldzame diersoorten met uitsterven bedreigd. 2p 24 Leg uit dat in dit landschap diersoorten met uitsterven worden bedreigd. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "42e13e3c-7f68-4451-8c5c-94be3a27466f",
+    "a5137b31-e78b-42c7-9d81-15fd1c9549c1"
+   ]
+  },
+  {
+   "id": "ad24557d-868d-462d-a5b4-195e31b28914",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "question_number": 25,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "Rijkswaterstaat",
+    "Tweede Deltacommissie",
+    "waterschappen",
+    "schaalniveau",
+    "waterbeheer"
+   ],
+   "question_summary": "Omschrijvingen koppelen aan Rijkswaterstaat, de Tweede Deltacommissie en het waterschap en hun hoogste schaalniveau.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-vraag25.png",
+   "question_text": "Gebruik bron 19. De omschrijvingen a, b en c in bron 19 horen bij de overheidsinstanties:\n− Rijkswaterstaat\n− Tweede Deltacommissie\n− waterschap 2p 25 Neem onderstaande tabel over op je antwoordblad. Schrijf achter elke letter de juiste overheidsinstantie en het hoogste schaalniveau waarop deze overheidsinstantie functioneert.\nomschrijving overheids- hoogste schaalniveau waarop deze (zie bron 19) instantie overheidsinstantie functioneert a b c",
+   "context_block_ids": [
+    "4eafb7cc-d145-4be5-9fe7-a0aca9a83c05"
+   ]
+  },
+  {
+   "id": "fb990dd9-78b7-4309-97f3-1ef1a9d12355",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "question_number": 26,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "noordwesterstorm",
+    "stormvloed",
+    "opstuwing",
+    "waterstand",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waarom bij langdurige noordwesterstormen de waterstand in Haringvliet, Grevelingen en Volkerak stijgt.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-vraag26.png",
+   "question_text": "Gebruik bron 20. Bij langdurige, zware noordwesterstormen stijgt de waterstand in het Haringvliet, de Grevelingen en het Volkerak. 2p 26 Leg dit uit. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "2b42c523-894d-4a01-aa25-732e725655be"
+   ]
+  },
+  {
+   "id": "c18d8ec3-8e1a-4d6f-9213-a2461110b72d",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "question_number": 27,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "Westerschelde",
+    "open zeearm",
+    "waterkering",
+    "Deltaprogramma",
+    "integraal waterbeheer"
+   ],
+   "question_summary": "Aangeven waarom juist langs de Westerschelde veel waterveiligheidsprojecten nodig zijn.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-vraag27.png",
+   "question_text": "Gebruik bron 20. In de Zuidwestelijke Delta zijn in het kader van integraal watermanagement verschillende projecten noodzakelijk, vooral langs de Westerschelde. 1p 27 Geef aan waarom juist langs de Westerschelde veel projecten noodzakelijk zijn.",
+   "context_block_ids": [
+    "2b42c523-894d-4a01-aa25-732e725655be"
+   ]
+  },
+  {
+   "id": "012f289a-8fb5-4d32-b67d-7ca1cfd3b636",
+   "exercise_id": "a8e20877-4995-46be-b870-982186713b9e",
+   "question_number": 28,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "overstromingskans",
+    "dijkringen",
+    "risicobenadering",
+    "economische waarde",
+    "argumenten voor en tegen"
+   ],
+   "question_summary": "De overstromingskansen van de Zuidwestelijke Delta en de Randstad geven en het verschil beargumenteren.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-de-zuidwestelijke-delta-vraag28.png",
+   "question_text": "Gebruik de bronnen 20 en 21. De Zuidwestelijke Delta heeft een hogere overstromingskans dan het dijkringgebied waarin de Randstad ligt. Stelling: het verschil in overstromingskans tussen de Zuidwestelijke Delta en het dijkringgebied waarin de Randstad ligt, is terecht. 3p 28 Geef\n− de overstromingskans voor zowel de Zuidwestelijke Delta, als de overstromingskans van het dijkringgebied waarin de Randstad ligt;\n− een argument vóór de stelling;\n− een argument tegen de stelling.",
+   "context_block_ids": [
+    "2b42c523-894d-4a01-aa25-732e725655be",
+    "f6f11f82-38db-48d2-812d-e1264d23f2aa",
+    "bc879e5e-3499-4418-9789-3f311e844947"
+   ]
+  },
+  {
+   "id": "8497b513-83b2-4e9e-8095-bdedc24d5bf3",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "question_number": 29,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "smart city",
+    "duurzame stad",
+    "energietransitie",
+    "slimme energienetwerken",
+    "fietsbeleid"
+   ],
+   "question_summary": "Met bronnen een voorbeeld geven waaruit blijkt dat Groningen een smart city en een sustainable city wil worden.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-vraag29.png",
+   "question_text": "Gebruik de bronnen 22 en 23. De gemeente Groningen heeft de eerste stappen gezet om een smart city en een sustainable city te worden. 2p 29 Geef met de bronnen 22 en 23 een voorbeeld waaruit blijkt dat\n− Groningen een smart city wil worden;\n− Groningen een sustainable city wil worden.",
+   "context_block_ids": [
+    "bae1e420-9a98-4719-adf7-fd49da14e3c2",
+    "73ac939e-7f3b-4a65-aa82-b6f3509f14ed"
+   ]
+  },
+  {
+   "id": "88989cc6-b622-48a7-8c86-27e1d027d343",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "question_number": 30,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "clustering",
+    "science park",
+    "kenniseconomie",
+    "energietransitie",
+    "agglomeratievoordelen"
+   ],
+   "question_summary": "Aangeven waarom de clustering van bedrijven en onderzoeksinstellingen op het Zernike Science Park gunstig is.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-vraag30.png",
+   "question_text": "Op het Zernike Science Park zijn verschillende bedrijven, onderwijsinstanties en onderzoeksinstellingen geclusterd om samen vorm te geven aan de energietransitie. 1p 30 Geef aan waarom deze clustering gunstig is.",
+   "context_block_ids": []
+  },
+  {
+   "id": "c4112849-ec92-4bc4-ae4b-6e4a90d4df9d",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "question_number": 31,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "verzorgingsgebied",
+    "reikwijdte",
+    "bereikbaarheid",
+    "fietsroutes",
+    "voorzieningen"
+   ],
+   "question_summary": "Beredeneren dat de verzorgingsgebieden van voorzieningen in Groningen groter worden door doorfietsroutes.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-vraag31.png",
+   "question_text": "Gebruik bron 23. De gemeente Groningen profileert zich als fietsgemeente. 2p 31 Beredeneer dat de verzorgingsgebieden van voorzieningen in Groningen door de doorfietsroutes groter kunnen worden.",
+   "context_block_ids": [
+    "73ac939e-7f3b-4a65-aa82-b6f3509f14ed"
+   ]
+  },
+  {
+   "id": "ccd07716-552a-4079-9723-46e18f0bfbab",
+   "exercise_id": "ebbf58da-9942-47b9-bac4-73cedf418eda",
+   "question_number": 32,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "politieke dimensie",
+    "bestuurlijke samenwerking",
+    "fietssnelweg",
+    "forensen",
+    "ruimtelijke ordening"
+   ],
+   "question_summary": "Een politieke reden geven waarom de aanleg van de fietssnelweg Groningen-Assen lang duurt en waarom die minder prioriteit heeft.",
+   "question_image_url": "aardrijkskunde-havo-2021-ii-transities-in-de-gemeente-groningen-vraag32.png",
+   "question_text": "Gebruik bron 23 en het kaartenkatern. Een van de onderdelen van het doorfietsroutenetwerk is een fietssnelweg tussen de gemeente Groningen en Assen (zie bron 23). De eerste plannen voor deze fietssnelweg zijn in 2015 gemaakt. Op dit moment zijn er slechts enkele delen van de fietssnelweg klaar. De verwachting is dat deze fietssnelweg pas in 2023 helemaal klaar is. 2p 32 Geef\n− vanuit de politieke dimensie een reden waarom de aanleg van deze fietssnelweg veel tijd kost;\n− een reden waarom de aanleg van de hele fietssnelweg minder prioriteit lijkt te hebben dan de overige fietspaden in het doorfietsroutenetwerk.",
+   "context_block_ids": [
+    "73ac939e-7f3b-4a65-aa82-b6f3509f14ed",
+    "16363686-875e-47a8-b218-e9c8a345be9b"
+   ]
+  }
+ ]
+}

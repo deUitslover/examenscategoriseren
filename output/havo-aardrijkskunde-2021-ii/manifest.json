@@ -1,0 +1,101 @@
+{
+  "source": "HAVO Aardrijkskunde 2021-II",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "Globalisering van Nike",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Botswana in trek: migratie",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": [
+        "Kaart 1: Afrika",
+        "Kaart 2: Wereld Economie",
+        "Kaart 3: Wereld Koloniën in 1914"
+      ]
+    },
+    {
+      "title": "Hawaii, eilandenketen in het midden van de Grote Oceaan",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Sarek National Park in Zweden",
+      "question_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Scandinavië",
+        "Kaart 2: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Brazilië als BRIC-land",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Het wereldkampioenschap voetbal in Brazilië",
+      "question_numbers": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Klimaat",
+        "Kaart 2: Brazilië"
+      ]
+    },
+    {
+      "title": "De Zuidwestelijke Delta",
+      "question_numbers": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Transities in de gemeente Groningen",
+      "question_numbers": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "kaarten": [
+        "Kaart 1: Noord-Nederland"
+      ]
+    }
+  ]
+}
