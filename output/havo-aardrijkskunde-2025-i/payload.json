@@ -1,0 +1,1157 @@
+{
+ "exercises": [
+  {
+   "id": "711720d5-f2a8-4d0f-9828-e578c49b212b",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Migratie binnen en tussen macroregio's",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  },
+  {
+   "id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De geografie van de druiventeelt",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  },
+  {
+   "id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De Taupo Vulkanische Zone in Nieuw-Zeeland",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  },
+  {
+   "id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Porto Central, een nieuwe haven in Brazilië",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  },
+  {
+   "id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Ilha de Marajó",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  },
+  {
+   "id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Droogtebestrijding in Nederland",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  },
+  {
+   "id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Den Helder",
+   "source": "HAVO Aardrijkskunde 2025-I"
+  }
+ ],
+ "context_blocks": [
+  {
+   "id": "6b65c578-e42d-420f-93db-95fc825fbdd7",
+   "exercise_id": "711720d5-f2a8-4d0f-9828-e578c49b212b",
+   "label": "bron 1: migratiestromen binnen en tussen macroregio’s",
+   "image_url": "aardrijkskunde-havo-2025-i-migratie-binnen-en-tussen-macroregio-s-bron1.png",
+   "text_content": "bron 1\nMigratiestromen binnen en tussen macroregio’s\nMacroregio’s zijn groepen landen die bij elkaar liggen en gemeenschappelijke kenmerken hebben. Sommige macroregio’s hebben een positief migratiesaldo, andere hebben een negatief migratiesaldo.\nDe wereld in acht macroregio’s\nMigratiestromen binnen en tussen de acht macroregio's (2020)\nWereldkaart 'De wereld in acht macroregio’s' met legenda: 1: Noord-Amerika, 2: Europa & Rusland, 3: Latijns-Amerika, 4: Noord-Afrika & West-Azië, 5: Afrika ten zuiden van de Sahara, 6: Centraal-Azië & Zuid-Azië, 7: Oost-Azië & Zuidoost-Azië, 8: Oceanië. Daaronder een stroomdiagram 'Migratiestromen binnen en tussen de acht macroregio's (2020)' van vertrekgebied (boven) naar bestemmingsgebied (onder), waarin drie macroregio's met de letters A, B en C zijn aangegeven. Legenda: geen gegevens.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a74385f0-fb94-4e20-bbc6-8f382bab2fa4",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "Inleiding bij vraag 9 en 10: druppelirrigatie in de Ningxia-vallei",
+   "image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-context1.png",
+   "text_content": "In de Ningxia-vallei in China valt onvoldoende neerslag voor de teelt van druiven, maar met irrigatie is teelt wel mogelijk. Zowel op lokale schaal als op een hoger schaalniveau is het van belang dat in de Ningxia-vallei druppelirrigatie toegepast wordt.",
+   "block_type": "inline"
+  },
+  {
+   "id": "3006f642-384c-4cd0-98d5-c6b928c9fff5",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "bron 2: mondiale druiventeelt",
+   "image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-bron2.png",
+   "text_content": "bron 2\nMondiale druiventeelt\nDruiven worden geteeld voor drie consumptiedoeleinden. Consumptiedruiven zijn de standaard (vaak pitloze) druiven zoals die in supermarkten verkocht worden. Daarnaast zijn er druivensoorten die worden gedroogd tot rozijnen of krenten. De laatste groep zijn de wijndruiven. Van deze druiven worden wijnen of sappen gemaakt.\nLanden met een grote druiventeelt\nWereldkaart 'Landen met een grote druiventeelt' met per land een cirkeldiagram van de druiventeelt naar doel: consumptiedruiven, wijndruiven (incl. sappen) en druiven om te drogen (incl. rozijnen/krenten). Grote druiventeelt o.a. in Italië, Frankrijk, Spanje, Verenigde Staten, China, Turkije, Iran, Egypte, India, Chili, Argentinië, Zuid-Afrika en Australië.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d285033e-e147-4605-9c46-fc7ff89a3af1",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "bron 3: gebieden waar wijndruiven worden geteeld (wijngebieden)",
+   "image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-bron3.png",
+   "text_content": "bron 3\nGebieden waar wijndruiven worden geteeld (wijngebieden)\nWereldkaart met de wijngebieden en de 10 °C- en 20 °C-jaarisothermen, met de breedtegraden 50° N, 30° N, evenaar, 30° Z en 50° Z. Legenda: wijngebied, 10 °C jaarisotherm, 20 °C jaarisotherm.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a4f9049e-fbb0-4f75-9601-817e9320ed7e",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "bron 4: de regio Ningxia in China",
+   "image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-bron4.png",
+   "text_content": "bron 4\nDe regio Ningxia in China\nIn de Ningxia-vallei in China worden steeds meer wijndruiven geteeld. De wijnen die er gemaakt worden, zijn voor de nationale en internationale handel.\nWijngaard in de Ningxia-vallei\nKaart van de Ningxia-vallei met hoogte in meters (1.000 - 1.500, 1.500 - 2.000, 2.000 - 3.000), het Helangebergte, de rivier de Huang He, de plaatsen Shizuishan en Yinchuan en de provinciegrens, met een kaartje van de ligging in China. Daaronder een foto 'Wijngaard in de Ningxia-vallei' met wijnranken voor kale bergen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "c5887090-5f1b-434e-9287-9f3178c2d483",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "bron 5: Chinese consumptie en productie",
+   "image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-bron5.png",
+   "text_content": "bron 5\nChinese consumptie en productie\nDe wijnconsumptie in China neemt al lange tijd toe. Na de Verenigde Staten, Frankrijk, Italië en Duitsland is China de grootste wijnconsument ter wereld. Veel van deze wijnen worden nu nog geïmporteerd, maar het aandeel wijnen uit eigen land neemt toe. Door de aankoop van buitenlandse kennis produceert China betere en betaalbare wijnen die steeds vaker ook geëxporteerd worden. In China is wijn nu nog vooral een chique cadeau. Tot een paar decennia geleden was dat in de Verenigde Staten en Noord-Europa eigenlijk net zo. De Chinees-Vietnamese zakenman Peter Kwok is ervan overtuigd dat China uiteindelijk een echt wijnland zal worden, net zoals Australië en Zuid-Afrika dat geworden zijn. Daarom investeert Kwok nu in Franse wijngebieden.",
+   "block_type": "inline"
+  },
+  {
+   "id": "cd4dc89e-6a88-4cbf-bede-22c8487f11d8",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "Kaart 1: Aarde Luchtdruk en wind",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-aarde-luchtdruk-en-wind.webp",
+   "text_content": "Aarde Luchtdruk en wind (Alcarta 2e editie, kaartblad 228/229), schaal 1: 180.000.000. Vier wereldkaarten (januari, maart, juli, september) met de luchtdruk aan zeeniveau, hoge- en lagedrukgebieden, overheersende windrichtingen en de ligging van de ITCZ, plus een schema van de algemene luchtcirculatie. De kaarten tonen o.a. het subtropische hogedrukgebied boven Zuid-Europa in juli, de westenwinden boven West-Europa en Nieuw-Zeeland en de passaatwinden boven de monding van de Amazone.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f88b7947-bdee-4b26-8553-8543a4a4ec21",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "Kaart 2: Aarde Klimaatgebieden / Zeestromen",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-aarde-klimaatgebieden-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden / Zeestromen (Grote Bosatlas 56e editie, kaartblad 230), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen (A-, B-, C-, D- en E-klimaten met subtypen) en de warme en koude zeestromen. De kaart toont o.a. de gematigde C-klimaten in West- en Zuid-Europa, de warme Noord-Atlantische stroom voor de kust van West-Europa en het altijd natte gematigde klimaat van Nieuw-Zeeland.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "74629e21-a37a-4dc0-9336-b473e168a501",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "label": "Kaart 3: Oost-Azië",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-oost-azie.webp",
+   "text_content": "Oost-Azië (Grote Bosatlas 56e editie, kaartblad 144/145), schaal 1: 17.500.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, gebergten, rivieren, plaatsen en grenzen. De kaart toont o.a. de droge binnenlanden van China en de loop van de Huang He vanuit Ningxia stroomafwaarts naar de dichtbevolkte Noord-Chinese Laagvlakte.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "632268a6-494a-41cd-89ee-371fc618d071",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "label": "bron 6: Taupo Vulkanische Zone",
+   "image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-bron6.png",
+   "text_content": "bron 6\nTaupo Vulkanische Zone\nDe Taupo Vulkanische Zone (TVZ) is een vulkanisch gebied op het Noordereiland van Nieuw-Zeeland. Het is vernoemd naar de grootste vulkaan in de zone, de Taupo. Het magma in de TVZ zit dicht onder het aardoppervlak en staat in contact met het grondwater. De vulkaan op White Island, zo’n 50 kilometer uit de kust van het Noordereiland, is de actiefste vulkaan van de TVZ (zie bron 7).\nKaart van het Noordereiland van Nieuw-Zeeland met de Taupo Vulkanische Zone, de vulkanen Taupo en Ruapehu, White Island en een rij vulkanen in zee ten noordoosten van het eiland, met een kaartje van de ligging (Australië, Nieuw-Zeeland). Legenda: vulkaan, Taupo vulkaan, vulkanische zone.",
+   "block_type": "inline"
+  },
+  {
+   "id": "09d23e92-db1d-4343-a712-5095304bf0cb",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "label": "bron 7: het vulkaaneiland White Island",
+   "image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-bron7.png",
+   "text_content": "bron 7\nHet vulkaaneiland White Island\nIn de negentiende eeuw en aan het begin van de twintigste eeuw werd op White Island zwavel gewonnen. Bij een zware uitbarsting in 1914 veranderde het uiterlijk van de vulkaan sterk en sinds die uitbarsting komt er zwavel in zee terecht. In 1930 werd de zwavelwinning gestopt. Later werd het eiland een toeristische trekpleister, maar toen bij een uitbarsting in 2019 tweeëntwintig toeristen om het leven kwamen, werd het eiland voor toeristen gesloten.\nLuchtfoto White Island\nVerlaten zwavelmijn op White Island\nLuchtfoto van White Island: een vulkaaneiland met een krater die aan één kant open is naar de zee, met gele verkleuring in het zeewater. Foto van een verlaten zwavelmijn met gele zwavelafzettingen en rook.",
+   "block_type": "inline"
+  },
+  {
+   "id": "61e2dda8-66c3-473d-97a3-59768fa6011a",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "label": "Kaart 1: Aarde Platentektoniek",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-aarde-platentektoniek.webp",
+   "text_content": "Aarde Platentektoniek (Alcarta 2e editie, kaartblad 220A), schaal 1: 90.000.000. Wereldkaart met de lithosfeerplaten, plaatgrenzen (oceanische rug, subductiezone, transformbreuk), bewegingsrichting van de platen, hotspots, aardbevingen en vulkanen. De kaart toont o.a. de subductiezone ten oosten van Nieuw-Zeeland tussen de Pacifische plaat en de Indisch-Australische plaat.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "2abfa9ac-cb25-4214-83b2-2989629c1346",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "label": "Kaart 2: Aarde Luchtdruk en wind",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-aarde-luchtdruk-en-wind.webp",
+   "text_content": "Aarde Luchtdruk en wind (Alcarta 2e editie, kaartblad 228/229), schaal 1: 180.000.000. Vier wereldkaarten (januari, maart, juli, september) met de luchtdruk aan zeeniveau, hoge- en lagedrukgebieden, overheersende windrichtingen en de ligging van de ITCZ, plus een schema van de algemene luchtcirculatie. De kaarten tonen o.a. het subtropische hogedrukgebied boven Zuid-Europa in juli, de westenwinden boven West-Europa en Nieuw-Zeeland en de passaatwinden boven de monding van de Amazone.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "470d2181-4efa-41ab-a3a5-ad66078548e7",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "label": "Kaart 3: Aarde Klimaatgebieden / Zeestromen",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-aarde-klimaatgebieden-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden / Zeestromen (Grote Bosatlas 56e editie, kaartblad 230), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen (A-, B-, C-, D- en E-klimaten met subtypen) en de warme en koude zeestromen. De kaart toont o.a. de gematigde C-klimaten in West- en Zuid-Europa, de warme Noord-Atlantische stroom voor de kust van West-Europa en het altijd natte gematigde klimaat van Nieuw-Zeeland.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "7b519a64-f627-46cf-9410-6801de5e776a",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "label": "bron 8: Porto Central, een haven met Rotterdamse invloed in Brazilië",
+   "image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-bron8.png",
+   "text_content": "bron 8\nPorto Central, een haven met Rotterdamse invloed in Brazilië\nIn Vitória, zo’n 500 km ten noorden van Rio de Janeiro, wordt een nieuwe zeehaven gebouwd: Porto Central. Havenbedrijf Rotterdam is betrokken bij de bouw van deze haven.\nWorld Port Network Havenbedrijf Rotterdam\nWereldkaart 'World Port Network Havenbedrijf Rotterdam' met de havens Port of Rotterdam / Moerdijk, Sohar, Kuala Tanjung, Pecém en Porto Central. Legenda: huidige netwerkhavens, toekomstige netwerkhavens.",
+   "block_type": "inline"
+  },
+  {
+   "id": "695ec53c-32c7-4a9b-aec5-fb7d296a55ef",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "label": "bron 9: impressie van het toekomstige Porto Central",
+   "image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-bron9.png",
+   "text_content": "bron 9\nImpressie van het toekomstige Porto Central\nLuchtfoto-impressie van de toekomstige haven Porto Central aan de kust, met o.a. opslag ijzererts, overslag ijzererts, agribulk (soja, mais, kunstmest), overslag ruwe olie, overslag olieproducten, overslag vloeibaar aardgas, opslagtanks voor olie en gas, containerterminal, bevoorrading olie-/gaswinning, scheepswerf en reparatie, toekomstige terminals en industrie, gasgestookte elektriciteitscentrale, Export Processing Zone, magazijnen/verwerkingsindustrie en helikopterlandplaats. Schaal 0 - 500 - 1.000 m.",
+   "block_type": "inline"
+  },
+  {
+   "id": "512cadd9-1ea5-4063-9cf2-daa0d8e25673",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "label": "bron 10: export van Brazilië in 2021",
+   "image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-bron10.png",
+   "text_content": "bron 10 Export van Brazilië in 2021\nRechthoekdiagram 'Totale exportwaarde 290 miljard dollar': delfstoffen zoals ijzererts en aardolie 30,8%; landbouwproducten 18,2%; grondstoffen voor levensmiddelen 9,2%; voertuigen zoals auto's, vrachtwagens en vliegtuigen 9,7%; diversen 8,9%; vlees en vis 6,9%; metaal 6,8%; chemische producten 4,1%; hout- en papierpulp 3,3%; edelmetalen 2,9%.",
+   "block_type": "inline"
+  },
+  {
+   "id": "aacd7387-0f76-43ed-8449-a3a0c2d103aa",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "label": "bron 11: toekomstscenario’s voor de handel van Brazilië met andere landen",
+   "image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-bron11.png",
+   "text_content": "bron 11 Toekomstscenario’s voor de handel van Brazilië met andere landen\nAssenkruis met vier scenario's. Verticale as: omvang van de export stijgt (boven) / omvang van de export daalt (onder). Horizontale as: samenstelling van het exportpakket blijft gelijk (links) / samenstelling van het exportpakket verandert (rechts). Scenario 1 linksboven, scenario 2 rechtsboven, scenario 3 linksonder, scenario 4 rechtsonder.",
+   "block_type": "inline"
+  },
+  {
+   "id": "2e3d24a1-5b90-4dcd-9519-8614d29e1971",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "label": "bron 12: satellietbeeld van Ilha de Marajó",
+   "image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-bron12.png",
+   "text_content": "bron 12\nSatellietbeeld van Ilha de Marajó\nIlha de Marajó is een eiland in het mondingsgebied van de Amazone en de Tocantins. Het eiland is ongeveer even groot als Nederland.\nSatellietbeeld van Ilha de Marajó en de monding van de Amazone en de Tocantins, met Macapá, Belém en de locaties 1, 2 en 3, en een kaartje met de ligging van het kaartfragment in Brazilië. Het water van de rivieren is bruin gekleurd. Schaal 0 - 50 - 100 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a55dd4d1-c124-4c1e-b00f-028a8c4379a5",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "label": "bron 13: drie foto’s gemaakt op de locaties aangegeven in bron 12",
+   "image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-bron13.png",
+   "text_content": "bron 13\nDrie foto’s gemaakt op de locaties aangegeven in bron 12\nDrie foto's: foto a: een rivier tussen mangrovebossen met luchtwortels; foto b: dicht tropisch bos langs een rivier; foto c: een open grasvlakte met enkele bomen en een waterbuffel, met een grote stapelwolk.",
+   "block_type": "inline"
+  },
+  {
+   "id": "3947da18-5b01-44a7-be2d-5ea941fafb21",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "label": "bron 14: de Pororoca",
+   "image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-bron14.png",
+   "text_content": "bron 14\nDe Pororoca\nDe vloedstroom vanuit de Atlantische Oceaan reikt tot ver in de Amazone en de Tocantins. Rondom volle maan verandert deze vloedstroom in de Amazone en de Tocantins in een vloedgolf: de Pororoca. Deze vloedgolf is zo krachtig dat tot vier meter hoge golven ontstaan waarop gesurft kan worden. Pororoca betekent letterlijk ‘Grote Brul’, omdat de golven al ver van tevoren hoorbaar zijn. De Pororoca kan honderden kilometers ver landinwaarts reiken.\nSurfers op de Pororoca\nFoto 'Surfers op de Pororoca': surfers op een brede rivier met een reeks golven.",
+   "block_type": "inline"
+  },
+  {
+   "id": "9be55bc0-6062-42a2-8517-77c16b5409d0",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "label": "Kaart 1: Brazilië",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-brazilie.webp",
+   "text_content": "Brazilië (Grote Bosatlas 56e editie, kaartblad 210), schaal 1: 20.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren, plaatsen, wegen en grenzen. De kaart toont o.a. het lage, vlakke Amazonebekken en de brede, trechtervormige monding van de Amazone en de Tocantins rond Ilha de Marajó en Belém.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "5185b83b-d30f-48ff-9991-615f6bcdcaaa",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "label": "Kaart 2: Aarde Luchtdruk en wind",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-aarde-luchtdruk-en-wind.webp",
+   "text_content": "Aarde Luchtdruk en wind (Alcarta 2e editie, kaartblad 228/229), schaal 1: 180.000.000. Vier wereldkaarten (januari, maart, juli, september) met de luchtdruk aan zeeniveau, hoge- en lagedrukgebieden, overheersende windrichtingen en de ligging van de ITCZ, plus een schema van de algemene luchtcirculatie. De kaarten tonen o.a. het subtropische hogedrukgebied boven Zuid-Europa in juli, de westenwinden boven West-Europa en Nieuw-Zeeland en de passaatwinden boven de monding van de Amazone.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "b8f237a8-552f-4c5e-91f3-c5cb174212ad",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "label": "bron 15: ‘draaiknoppen’ droogtebestrijding",
+   "image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-bron15.png",
+   "text_content": "bron 15\n‘Draaiknoppen’ droogtebestrijding\nDroogte is een toenemend probleem in Nederland. Voor de waterschappen en Rijkswaterstaat zijn er vier zogenaamde draaiknoppen waarmee de gevolgen van droogte bestreden kunnen worden.\nBehalve het bestrijden van de droogte hebben de waterschappen en Rijkswaterstaat ook nog andere (wettelijke) taken. Vijf voorbeelden van deze taken zijn:\na Afvalwater zuiveren.\nb De veiligheidsnorm van de Afsluitdijk vaststellen.\nc De kwaliteit van het zwemwater controleren.\nd De stormvloedkeringen onderhouden.\ne De waterstand in sloten regelen met gemalen en sluizen.\nBlokdiagram van een landschap met zon, wolken, akkers, een rivier en bebouwing, met vier draaiknoppen: minder verdampen, meer infiltreren, minder onttrekken en minder afvoeren.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a82cc97f-e5ae-4a69-b193-ba43f2eee5af",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "label": "bron 16: klimaatadaptieve maatregelen bij de inrichting van een gebied",
+   "image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-bron16.png",
+   "text_content": "bron 16 Klimaatadaptieve maatregelen bij de inrichting van een gebied\nBlokdiagram van een landelijk gebied met een beek en een dorp, met de maatregelen: regenpijpen loskoppelen van het riool, stuwen, landbouw aangepast aan hogere grondwaterstanden, buffergebieden, meandering, beschaduwing, ruimte voor de beek en bodemverbetering.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a9544ca3-f5d7-4a3a-abcd-c1f4ac60d59c",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "label": "bron 17: waterschappen in Nederland (2024)",
+   "image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-bron17.png",
+   "text_content": "bron 17\nWaterschappen in Nederland (2024)\nKaart van Nederland met de 21 waterschappen. Legenda: 1 Noorderzijlvest, 2 Fryslân, 3 Hunze en Aa's, 4 Drents Overijsselse Delta, 5 Vechtstromen, 6 Vallei en Veluwe, 7 Rijn en IJssel, 8 De Stichtse Rijnlanden, 9 Amstel, Gooi en Vecht, 10 Hollands Noorderkwartier, 11 Rijnland, 12 Delfland, 13 Schieland en Krimpenerwaard, 14 Rivierenland, 15 Hollandse Delta, 16 Scheldestromen, 17 Brabantse Delta, 18 De Dommel, 19 Aa en Maas, 20 Limburg, 21 Zuiderzeeland.",
+   "block_type": "inline"
+  },
+  {
+   "id": "da1146a2-a6c9-4b80-ac60-491aab925aab",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "label": "Kaart 1: Nederland Reliëf",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-nederland-relief.webp",
+   "text_content": "Nederland Reliëf (Grote Bosatlas 56e editie, kaartblad 14), schaal 1: 1.200.000. Hoogtekaart van Nederland met hoogtekleuren (van onder zeeniveau tot hoger dan 200 meter), rivieren en een hoogteprofiel. De kaart toont o.a. de laaggelegen polders in het westen en noorden en de hoger gelegen zandgronden met beken in het oosten en zuiden, zoals in Noord-Brabant.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "2b3f291e-600b-41d7-a563-bf08142fff0f",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "label": "Inleiding bij vraag 34 en 35: de economie van Den Helder",
+   "image_url": "aardrijkskunde-havo-2025-i-den-helder-context1.png",
+   "text_content": "De economie van Den Helder is kwetsbaar. Toerisme biedt kansen om de economie van Den Helder te versterken.",
+   "block_type": "inline"
+  },
+  {
+   "id": "90c3ad66-658a-46e7-a662-434a6d0ee2fa",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "label": "bron 18: Den Helder",
+   "image_url": "aardrijkskunde-havo-2025-i-den-helder-bron18.png",
+   "text_content": "bron 18\nDen Helder\nDen Helder is een stad met 41.000 inwoners in het noorden van Noord-Holland. Door de strategische ligging kreeg Den Helder al vroeg een militaire bestemming. Zo werd aan het einde van de achttiende eeuw een verdedigingslinie met forten gebouwd, waarvan de restanten in 2007 tot beschermd stadsgezicht werden verklaard. Na de Tweede Wereldoorlog moest Den Helder grotendeels herbouwd worden. Tussen 1945 en 1970 werd ‘Nieuw Den Helder’ gebouwd, een typische wederopbouwwijk met daarin de buurten Jeruzalem en Golfstroombuurt. In 1947 werd de stad het hoofdkwartier van de Koninklijke Marine en werd aan de oostkant van de stad een haven aangelegd. Nog altijd is de Koninklijke Marine de grootste werkgever in de stad. In de jaren 80 en 90 verslechterde de leefbaarheid in Nieuw Den Helder. Veel woningen in de Golfstroombuurt werden gesloopt om plaats te maken voor koopwoningen in een parkachtige omgeving.\nLuchtfoto/kaart van Den Helder met het Marsdiep, de Noordzee, het IJsselmeer, het Centrum, de Marinehaven, Fort Erfprins, Fort Dirksz Admiraal, Huisduinen, Jeruzalem, Golfstroombuurt en Nieuw Den Helder. Schaal 0 - 500 - 1.000 m.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d0ae6d0b-d3d0-4ca4-b9e0-e4f068560822",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "label": "bron 19: Golfstroombuurt, Huisduinen en Jeruzalem",
+   "image_url": "aardrijkskunde-havo-2025-i-den-helder-bron19.png",
+   "text_content": "bron 19\nGolfstroombuurt, Huisduinen en Jeruzalem\nTabel (twee meest voorkomende bouwperioden | % hoge inkomens (2017) | % sociale huur (2018) | leeftijd (2019)):\nGolfstroombuurt: 1945-1959: 56,1%, na 2001: 40,0% | 9% | 57% | 65+: 30,6%, 20-64: 51,9%, 0-19: 17,5%\nHuisduinen: 1931-1944: 27,6%, na 2001: 11,9% | 33% | 7% | 65+: 29,9%, 20-64: 50,6%, 0-19: 19,5%\nJeruzalem: 1945-1959: 88,2%, 1991-2000: 8,9% | 6% | 67% | 65+: 19,5%, 20-64: 56,3%, 0-19: 24,2%\nLuchtfoto van een deel van de gemeente Den Helder\nLuchtfoto van Huisduinen, Jeruzalem en de Golfstroombuurt met op de achtergrond Texel.",
+   "block_type": "inline"
+  },
+  {
+   "id": "12e93360-eb5e-4939-aa79-18d8d66e49ac",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "label": "Kaart 1: Noord-Nederland",
+   "image_url": "aardrijkskunde-havo-2025-i-kaart-noord-nederland.webp",
+   "text_content": "Noord-Nederland (Grote Bosatlas 56e editie, kaartblad 18/19), schaal 1: 600.000. Topografische kaart met bodemgebruik (o.a. bebouwing, grasland, akkerbouw, bos, duinen, natuurgebied), wegen, spoorwegen, vaarwegen en plaatsen. De kaart toont o.a. de ligging van Den Helder aan het Marsdiep tegenover Texel, met de duinen en stranden langs de Noordzeekust.",
+   "block_type": "kaart"
+  }
+ ],
+ "questions": [
+  {
+   "id": "b0113eaa-9b7c-41f8-95b7-30760c473766",
+   "exercise_id": "711720d5-f2a8-4d0f-9828-e578c49b212b",
+   "question_number": 1,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "vluchtelingen",
+    "migratiemotieven",
+    "pushfactoren",
+    "arbeidsmigratie",
+    "macroregio"
+   ],
+   "question_summary": "Het politieke motief voor migratie naar een buurland en een ander migratiemotief uit Afrika ten zuiden van de Sahara geven.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-migratie-binnen-en-tussen-macroregio-s-vraag1.png",
+   "question_text": "Gebruik bron 1. De meeste migranten uit de macroregio 'Afrika ten zuiden van de Sahara' migreren naar een buurland in die macroregio. Slechts een klein deel migreert naar een land in een andere macroregio. 2p 1 Geef aan\n− welk politiek motief migranten meestal hebben als zij naar een buurland binnen de macroregio 'Afrika ten zuiden van de Sahara' migreren;\n− welk ander motief migranten uit deze macroregio vaak hebben als zij migreren.",
+   "context_block_ids": [
+    "6b65c578-e42d-420f-93db-95fc825fbdd7"
+   ]
+  },
+  {
+   "id": "be78fbcb-14f0-45fd-b09e-ce451636c60a",
+   "exercise_id": "711720d5-f2a8-4d0f-9828-e578c49b212b",
+   "question_number": 2,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "migratiestromen",
+    "macroregio",
+    "migratiesaldo",
+    "diagram lezen"
+   ],
+   "question_summary": "Drie macroregio's in een stroomdiagram van migratiestromen herkennen.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-migratie-binnen-en-tussen-macroregio-s-vraag2.png",
+   "question_text": "Gebruik bron 1. De letters A tot en met C in bron 1 zijn van de macroregio's 'Latijns-Amerika', 'Noord-Amerika' en 'Noord-Afrika & West-Azië'. 1p 2 Noteer de letters A tot en met C uit bron 1 op je antwoordblad. Schrijf achter elke letter de naam van de juiste macroregio.",
+   "context_block_ids": [
+    "6b65c578-e42d-420f-93db-95fc825fbdd7"
+   ]
+  },
+  {
+   "id": "4effa2c5-91e0-43d3-8e77-facd0d856cab",
+   "exercise_id": "711720d5-f2a8-4d0f-9828-e578c49b212b",
+   "question_number": 3,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "culturele diffusie",
+    "kolonialisme",
+    "handel",
+    "internet",
+    "globalisering"
+   ],
+   "question_summary": "Twee historische oorzaken en een recente oorzaak van culturele diffusie geven.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-migratie-binnen-en-tussen-macroregio-s-vraag3.png",
+   "question_text": "Grenzen tussen macroregio's zijn door culturele diffusie steeds moeilijker te trekken. Culturele diffusie vindt onder andere plaats door migratie. 3p 3 Geef\n− twee andere oorzaken van culturele diffusie in de periode 1600 - 1950;\n− de oorzaak die de laatste twintig jaar een belangrijke rol speelt bij culturele diffusie.",
+   "context_block_ids": []
+  },
+  {
+   "id": "0d9ec805-022c-4592-92d2-cc0d4dba8eff",
+   "exercise_id": "711720d5-f2a8-4d0f-9828-e578c49b212b",
+   "question_number": 4,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "arbeidsmigratie",
+    "dimensies",
+    "belangenconflict",
+    "nationale identiteit",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren dat in de discussie over arbeidsmigratie belangen uit twee dimensies botsen.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-migratie-binnen-en-tussen-macroregio-s-vraag4.png",
+   "question_text": "Een groot deel van de migranten in Nederland bestaat uit arbeidsmigranten. Over de gevolgen van arbeidsmigratie voor de Nederlandse samenleving is veel discussie. 2p 4 Beredeneer dat belangen vanuit twee verschillende dimensies met elkaar botsen in deze discussie.",
+   "context_block_ids": []
+  },
+  {
+   "id": "c1c64817-7b08-40c6-8761-8dcead11655e",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 5,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "cultuurgebieden",
+    "religie",
+    "islam",
+    "kaart lezen"
+   ],
+   "question_summary": "Met een voorbeeld uit een kaart aantonen dat religie een rol speelt in de mondiale druiventeelt.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag5.png",
+   "question_text": "Gebruik bron 2. In de mondiale druiventeelt speelt religie een rol. 1p 5 Toon dit aan met een voorbeeld uit bron 2.",
+   "context_block_ids": [
+    "3006f642-384c-4cd0-98d5-c6b928c9fff5"
+   ]
+  },
+  {
+   "id": "5314a3fd-8012-4b6b-a6a8-177dc5a3b231",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 6,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "hogedrukgebied",
+    "dalende lucht",
+    "neerslag",
+    "mediterraan klimaat",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Met de overheersende luchtdruk uitleggen waarom in Zuid-Europa in de zomer weinig neerslag valt.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag6.png",
+   "question_text": "Gebruik bron 3 en het kaartenkatern. Wijngebieden liggen in het algemeen in gebieden met een warme zomer waarin weinig neerslag valt, zoals Zuid-Europa. 2p 6 Leg met de overheersende luchtdruk in Zuid-Europa uit waardoor daar in de zomer weinig neerslag valt. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "d285033e-e147-4605-9c46-fc7ff89a3af1",
+    "cd4dc89e-6a88-4cbf-bede-22c8487f11d8"
+   ]
+  },
+  {
+   "id": "709aa1be-fd8f-4981-afcd-951dc5259617",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 7,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "klimaten volgens Köppen",
+    "C-klimaat",
+    "westenwinden",
+    "warme zeestroom",
+    "maritiem klimaat"
+   ],
+   "question_summary": "Het hoofdklimaat van wijngebieden noemen en aangeven waardoor West-Europa een mild klimaat heeft.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag7.png",
+   "question_text": "Gebruik bron 3 en het kaartenkatern. In het westen van Europa liggen ook op hogere breedte wijngebieden. Dit is mogelijk doordat het westen van Europa een mild klimaat heeft. 2p 7 Geef aan\n− welk hoofdklimaat van Köppen wijngebieden in het algemeen hebben;\n− waardoor het westen van Europa een mild klimaat heeft.",
+   "context_block_ids": [
+    "d285033e-e147-4605-9c46-fc7ff89a3af1",
+    "cd4dc89e-6a88-4cbf-bede-22c8487f11d8",
+    "f88b7947-bdee-4b26-8553-8543a4a4ec21"
+   ]
+  },
+  {
+   "id": "46f5f991-df6d-4545-a87d-38e62961e5b2",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 8,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "sedimentgesteente",
+    "kalksteen",
+    "graniet",
+    "stollingsgesteente",
+    "gesteentekringloop"
+   ],
+   "question_summary": "De gesteentegroep van kalksteen noemen en aangeven hoe graniet ontstaat.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag8.png",
+   "question_text": "Wijnkenners kunnen aan wijn proeven of wijndruiven zijn geteeld op een kalkhoudende bodem of op een bodem die bestaat uit verweringsmateriaal van graniet. 2p 8 Geef aan\n− tot welke hoofdgroep van gesteenten kalksteen behoort;\n− waardoor graniet ontstaat.",
+   "context_block_ids": []
+  },
+  {
+   "id": "779efac1-55eb-4f27-acef-480ccd8e131c",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 9,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "landdegradatie",
+    "verzilting",
+    "bodemerosie",
+    "irrigatie",
+    "druppelirrigatie"
+   ],
+   "question_summary": "Aangeven welke vorm van landdegradatie op lokale schaal vermindert door druppelirrigatie.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag9.png",
+   "question_text": "Gebruik bron 4 en het kaartenkatern.\n1p 9 Geef aan welke vorm van landdegradatie op lokale schaal kan verminderen door druppelirrigatie toe te passen.",
+   "context_block_ids": [
+    "a74385f0-fb94-4e20-bbc6-8f382bab2fa4",
+    "a4f9049e-fbb0-4f75-9601-817e9320ed7e",
+    "74629e21-a37a-4dc0-9336-b473e168a501"
+   ]
+  },
+  {
+   "id": "dda7ecbd-112f-4905-bcf1-7f599270833f",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 10,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "irrigatie",
+    "waterschaarste",
+    "stroomafwaarts",
+    "afwenteling",
+    "schaalniveau"
+   ],
+   "question_summary": "Beredeneren waarom druppelirrigatie in de Ningxia-vallei ook op hoger schaalniveau van belang is.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag10.png",
+   "question_text": "2p 10 Beredeneer waarom het ook op een hoger schaalniveau van belang is om in de Ningxia-vallei druppelirrigatie toe te passen.",
+   "context_block_ids": [
+    "a74385f0-fb94-4e20-bbc6-8f382bab2fa4",
+    "a4f9049e-fbb0-4f75-9601-817e9320ed7e"
+   ]
+  },
+  {
+   "id": "17d6a7ae-b03d-428e-b73d-0c9c66d19b38",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 11,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "dimensies",
+    "amerikanisering",
+    "verwestersing",
+    "bevolkingsgroei",
+    "consumptie"
+   ],
+   "question_summary": "Een sociaal-culturele en een demografische reden geven voor de gestegen wijnconsumptie in China.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag11.png",
+   "question_text": "In China is de wijnconsumptie sinds 1980 gestegen. Een van de redenen hiervoor is de toegenomen welvaart in China. 2p 11 Geef voor deze gestegen wijnconsumptie in China een reden vanuit\n− de sociaal-culturele dimensie;\n− de demografische dimensie.",
+   "context_block_ids": []
+  },
+  {
+   "id": "d226aa0a-d896-4d58-a716-ea8f9af1b0b7",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 12,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "centrum-periferie",
+    "buitenlandse investeringen",
+    "opkomst van China",
+    "semi-periferie",
+    "redenering"
+   ],
+   "question_summary": "Met een voorbeeld beredeneren dat de oorspronkelijke centrum-periferieverhoudingen veranderen.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag12.png",
+   "question_text": "Gebruik bron 5. 2p 12 Beredeneer met een voorbeeld uit bron 5 dat de oorspronkelijke centrum-periferieverhoudingen in de wereld aan het veranderen zijn.",
+   "context_block_ids": [
+    "c5887090-5f1b-434e-9287-9f3178c2d483"
+   ]
+  },
+  {
+   "id": "3874e378-c9a3-4a21-a995-5e68a6528464",
+   "exercise_id": "15c46cba-9642-44a1-8ee9-ad113f7938ad",
+   "question_number": 13,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "WTO",
+    "wereldhandel",
+    "handelsverdragen",
+    "internationale veiligheid",
+    "wederzijdse afhankelijkheid"
+   ],
+   "question_summary": "De organisatie voor internationale handelsverdragen noemen en uitleggen hoe handel bijdraagt aan veiligheid.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-geografie-van-de-druiventeelt-vraag13.png",
+   "question_text": "China en veel andere druiven producerende landen zijn lid van een organisatie die toeziet op het nakomen van internationale handelsverdragen. 2p 13 Geef\n− de naam van deze organisatie;\n− een reden waarom handel tussen landen kan bijdragen aan de internationale veiligheid.",
+   "context_block_ids": []
+  },
+  {
+   "id": "f0edbd00-6d94-4d02-aed5-f32e89d7a39b",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "question_number": 14,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "tektonische platen",
+    "Pacifische plaat",
+    "Indisch-Australische plaat",
+    "convergente plaatgrens",
+    "kaart lezen"
+   ],
+   "question_summary": "De twee platen noemen die betrokken zijn bij het ontstaan van de Taupo Vulkanische Zone.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-vraag14.png",
+   "question_text": "Gebruik bron 6 en het kaartenkatern. White Island maakt onderdeel uit van de Taupo Vulkanische Zone. 1p 14 Geef de namen van de twee platen die betrokken zijn bij het ontstaan van de Taupo Vulkanische Zone.",
+   "context_block_ids": [
+    "632268a6-494a-41cd-89ee-371fc618d071",
+    "61e2dda8-66c3-473d-97a3-59768fa6011a"
+   ]
+  },
+  {
+   "id": "6ff9f4db-e78b-4667-a5e4-b763c56b8144",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "question_number": 15,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "subductie",
+    "magma",
+    "vulkanisme",
+    "convergente plaatgrens"
+   ],
+   "question_summary": "In twee stappen het ontstaan van het vulkanisme in de Taupo Vulkanische Zone beschrijven.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-vraag15.png",
+   "question_text": "2p 15 Beschrijf in twee stappen het ontstaan van de vulkanische activiteit in de Taupo Vulkanische Zone. Begin je beschrijving met de plaattektonische situatie ter plekke.",
+   "context_block_ids": [
+    "632268a6-494a-41cd-89ee-371fc618d071"
+   ]
+  },
+  {
+   "id": "cd52505c-d46f-47e8-8cd3-56b27b8e9010",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "question_number": 16,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "westenwinden",
+    "vulkanische as",
+    "explosieve eruptie",
+    "windrichting"
+   ],
+   "question_summary": "Met de overheersende wind uitleggen waarom as op het Zuidereiland wijst op een zeer grote, explosieve uitbarsting.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-vraag16.png",
+   "question_text": "Gebruik bron 6 en het kaartenkatern. Normaal gesproken komen bij uitbarstingen van de Taupo vulkanische assen niet op het Zuidereiland terecht. Bij de zeer grote en explosieve uitbarsting van de Taupo 1.800 jaar geleden gebeurde dat wel. 2p 16 Geef aan\n− waardoor vulkanische assen bij uitbarstingen van de Taupo normaal\n− gesproken niet op het Zuidereiland terecht komen; dat je uit de aanwezigheid van vulkanische assen op het Zuidereiland kunt afleiden dat de uitbarsting van de Taupo 1.800 jaar geleden zeer groot en explosief geweest moet zijn.",
+   "context_block_ids": [
+    "632268a6-494a-41cd-89ee-371fc618d071",
+    "2abfa9ac-cb25-4214-83b2-2989629c1346"
+   ]
+  },
+  {
+   "id": "74c3d48f-d012-42b8-80e0-595fc1224cc8",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "question_number": 17,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "explosieve eruptie",
+    "grondwater",
+    "viscositeit",
+    "gasgehalte",
+    "stratovulkaan"
+   ],
+   "question_summary": "Twee oorzaken geven van het explosieve karakter van het vulkanisme op White Island.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-vraag17.png",
+   "question_text": "Gebruik bron 6. Het vulkanisme op White Island heeft een explosief karakter. 2p 17 Geef\n− met bron 6 een oorzaak van het explosieve karakter van het vulkanisme op White Island;\n− nog een andere oorzaak van het explosieve karakter van het vulkanisme op White Island.",
+   "context_block_ids": [
+    "632268a6-494a-41cd-89ee-371fc618d071"
+   ]
+  },
+  {
+   "id": "cf078ed6-dfb9-4877-a542-bd9ed5b1d914",
+   "exercise_id": "5dcd0375-fdfa-4907-be2c-dcf0eecc9871",
+   "question_number": 18,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "krater",
+    "neerslag",
+    "afstroming",
+    "gematigd zeeklimaat",
+    "foto interpreteren"
+   ],
+   "question_summary": "Aangeven waardoor sinds 1914 zwavel in zee komt en hoe het klimaat daaraan bijdraagt.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-de-taupo-vulkanische-zone-in-nieuw-zeeland-vraag18.png",
+   "question_text": "Gebruik de bronnen 6 en 7 en het kaartenkatern. Sinds de uitbarsting van White Island in 1914 komt er zwavel in zee terecht. Ook het klimaat in Nieuw-Zeeland draagt eraan bij dat dat gebeurt. 2p 18 Geef aan\n− waardoor sinds de uitbarsting in 1914 zwavel in zee terecht kan\n− komen; op welke manier het klimaat in Nieuw-Zeeland eraan bijdraagt dat er zwavel in zee terecht komt.",
+   "context_block_ids": [
+    "632268a6-494a-41cd-89ee-371fc618d071",
+    "09d23e92-db1d-4343-a712-5095304bf0cb",
+    "470d2181-4efa-41ab-a3a5-ad66078548e7"
+   ]
+  },
+  {
+   "id": "bdf27725-b223-45ab-abc5-62437711edca",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "question_number": 19,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "vestigingsfactoren",
+    "bereikbaarheid",
+    "kerngebied",
+    "zuidoost",
+    "kaart lezen"
+   ],
+   "question_summary": "Een argument geven voor investeren in Brazilië in plaats van Chili en een argument voor de locatie Porto Central.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-vraag19.png",
+   "question_text": "Gebruik de bronnen 8 tot en met 10. Havenbedrijf Rotterdam heeft besloten om te investeren in havens in Brazilië en niet in een haven in Chili. 2p 19 Geef voor Havenbedrijf Rotterdam\n− met bron 8 een argument om in havens in Brazilië te investeren en niet in een haven in Chili;\n− een argument waarom binnen Brazilië juist voor Porto Central gekozen is.",
+   "context_block_ids": [
+    "7b519a64-f627-46cf-9410-6801de5e776a",
+    "695ec53c-32c7-4a9b-aec5-fb7d296a55ef",
+    "512cadd9-1ea5-4063-9cf2-daa0d8e25673"
+   ]
+  },
+  {
+   "id": "c04861b2-c752-41aa-b9d5-0765cb18a0a4",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "question_number": 20,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "grondstoffenexport",
+    "biodiversiteit",
+    "ontbossing",
+    "mijnbouw",
+    "redenering in stappen"
+   ],
+   "question_summary": "In drie stappen beschrijven hoe Porto Central de biodiversiteit landinwaarts in Brazilië bedreigt.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-vraag20.png",
+   "question_text": "Gebruik de bronnen 9 en 10. De haven Porto Central vormt niet alleen een bedreiging voor de biodiversiteit op lokale schaal, maar ook voor de biodiversiteit van verder landinwaarts gelegen gebieden in Brazilië. 3p 20 Beschrijf in drie stappen dat de haven Porto Central ook een bedreiging vormt voor de biodiversiteit van verder landinwaarts gelegen gebieden. Begin je beschrijving met het soort goederen waarvoor deze haven vooral aangelegd is.",
+   "context_block_ids": [
+    "695ec53c-32c7-4a9b-aec5-fb7d296a55ef",
+    "512cadd9-1ea5-4063-9cf2-daa0d8e25673"
+   ]
+  },
+  {
+   "id": "47f72929-b4be-496b-af95-6d831f62dd02",
+   "exercise_id": "993e3514-b2ce-4ccf-934b-1be2f49d22d8",
+   "question_number": 21,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "toekomstscenario's",
+    "exportpakket",
+    "toegevoegde waarde",
+    "grondstoffen",
+    "recycling"
+   ],
+   "question_summary": "Bij toekomstscenario's voor de handel van Brazilië redenen en ontwikkelingen geven.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-porto-central-een-nieuwe-haven-in-brazilie-vraag21.png",
+   "question_text": "Gebruik de bronnen 8 tot en met 11. In bron 11 staan vier toekomstscenario's voor de handel van Brazilië met andere landen. Bij de aanleg van de haven van Porto Central is rekening gehouden met scenario 1. Dat is een gunstig scenario voor de haven van Rotterdam. Voor Brazilië zou scenario 2 juist gunstiger zijn. Er zijn ook ontwikkelingen die kunnen leiden tot de scenario’s 3 en 4. 3p 21 Geef\n− een reden waarom scenario 1 gunstig is voor de haven van\n− Rotterdam; een reden waarom scenario 2 juist gunstiger is voor Brazilië;\n− een ontwikkeling die kan leiden tot de scenario’s 3 en 4.",
+   "context_block_ids": [
+    "7b519a64-f627-46cf-9410-6801de5e776a",
+    "695ec53c-32c7-4a9b-aec5-fb7d296a55ef",
+    "512cadd9-1ea5-4063-9cf2-daa0d8e25673",
+    "aacd7387-0f76-43ed-8449-a3a0c2d103aa"
+   ]
+  },
+  {
+   "id": "94ae752e-2ef7-430d-9990-ed0915b32da4",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "question_number": 22,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "vegetatietypen",
+    "selva",
+    "cerrado",
+    "mangrove",
+    "foto interpreteren"
+   ],
+   "question_summary": "Drie foto's koppelen aan locaties op een satellietbeeld en het vegetatietype noemen.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-vraag22.png",
+   "question_text": "Gebruik de bronnen 12 en 13. Ilha de Marajó is een eiland met verschillende vegetatietypen. De drie foto's in bron 13 zijn gemaakt op de in bron 12 aangegeven locaties. 3p 22 Neem onderstaande tabel over op je antwoordblad en vul deze verder in.\nlocatie in bron 12 foto in bron 13 bijbehorend vegetatietype\n1\n2\n3 mangrove",
+   "context_block_ids": [
+    "2e3d24a1-5b90-4dcd-9519-8614d29e1971",
+    "a55dd4d1-c124-4c1e-b00f-028a8c4379a5"
+   ]
+  },
+  {
+   "id": "f523cd3a-5f25-4dc8-bdb5-cb705d275fb0",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "question_number": 23,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "mangrove",
+    "kusterosie",
+    "stormvloed",
+    "koolstofopslag"
+   ],
+   "question_summary": "Twee andere negatieve gevolgen van het kappen van mangrovebossen geven.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-vraag23.png",
+   "question_text": "Mangrovebossen worden vaak gekapt om kuststroken toegankelijker te maken. Het kappen van mangrovebossen heeft echter negatieve gevolgen voor de biodiversiteit. 2p 23 Geef twee andere negatieve gevolgen van het kappen van mangrovebossen.",
+   "context_block_ids": []
+  },
+  {
+   "id": "753359f4-3ad3-4c8d-970f-b1fda8695592",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "question_number": 24,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "sedimentatie",
+    "sedimentafvoer",
+    "satellietbeeld",
+    "bodemerosie"
+   ],
+   "question_summary": "Aangeven waaraan op een satellietbeeld te zien is dat de Amazone en de Tocantins veel sediment afvoeren.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-vraag24.png",
+   "question_text": "Gebruik bron 12. De aanleg van cacao- en sojaplantages in het stroomgebied van de Amazone en de Tocantins leidt tot een toename van sedimentafvoer in deze rivieren. 1p 24 Waaraan kan je in bron 12 zien dat de Amazone en de Tocantins veel sediment afvoeren?",
+   "context_block_ids": [
+    "2e3d24a1-5b90-4dcd-9519-8614d29e1971"
+   ]
+  },
+  {
+   "id": "0c82bdfa-dfaa-4a57-b911-3e2a9f10c680",
+   "exercise_id": "de3e8933-f0ef-4761-bcf4-80cde0c162e2",
+   "question_number": 25,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "getijden",
+    "verhang",
+    "trechtermonding",
+    "passaat",
+    "Amazone"
+   ],
+   "question_summary": "Drie oorzaken geven waardoor de vloedstroom ver landinwaarts in de Amazone en de Tocantins reikt.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-ilha-de-marajo-vraag25.png",
+   "question_text": "Gebruik bron 14 en het kaartenkatern. De Pororoca is een bijzonder natuurverschijnsel in de Amazone en de Tocantins dat wordt veroorzaakt door de vloedstroom die vanuit de Atlantische Oceaan ver landinwaarts reikt. 3p 25 Geef drie oorzaken waardoor deze vloedstroom in de Amazone en de Tocantins ver landinwaarts kan reiken.",
+   "context_block_ids": [
+    "3947da18-5b01-44a7-be2d-5ea941fafb21",
+    "9be55bc0-6062-42a2-8517-77c16b5409d0",
+    "5185b83b-d30f-48ff-9991-615f6bcdcaaa"
+   ]
+  },
+  {
+   "id": "e9846f83-a46a-43ba-b075-b2f635485434",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "question_number": 26,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "waterschappen",
+    "Rijkswaterstaat",
+    "waterbeheer",
+    "taakverdeling"
+   ],
+   "question_summary": "Bij vijf wettelijke taken aangeven of ze bij de waterschappen of bij Rijkswaterstaat horen.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-vraag26.png",
+   "question_text": "Gebruik bron 15. In bron 15 staan naast droogtebestrijding nog vijf voorbeelden van wettelijke taken aangegeven. 2p 26 Noteer de letters a tot en met e van deze wettelijke taken onder elkaar op je antwoordblad. Schrijf achter elke letter of dit een taak van de waterschappen of een taak van Rijkswaterstaat is.",
+   "context_block_ids": [
+    "b8f237a8-552f-4c5e-91f3-c5cb174212ad"
+   ]
+  },
+  {
+   "id": "45c73eb1-2cc5-4c72-beda-3065f54c2f7a",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "question_number": 27,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "infiltratie",
+    "afvoer",
+    "droogte",
+    "klimaatadaptatie"
+   ],
+   "question_summary": "Aangeven bij welke twee draaiknoppen voor droogtebestrijding het loskoppelen van regenpijpen past.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-vraag27.png",
+   "question_text": "Gebruik de bronnen 15 en 16. In bron 16 staan klimaatadaptieve maatregelen die genomen kunnen worden bij de inrichting van een gebied. Een van die maatregelen is het loskoppelen van regenpijpen van het riool. 1p 27 Bij welke twee draaiknoppen in bron 15 past het loskoppelen van regenpijpen van het riool?",
+   "context_block_ids": [
+    "b8f237a8-552f-4c5e-91f3-c5cb174212ad",
+    "a82cc97f-e5ae-4a69-b193-ba43f2eee5af"
+   ]
+  },
+  {
+   "id": "e1911dc8-4502-4621-8263-d4faf9939131",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "question_number": 28,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "neerslagregiem",
+    "KNMI-scenario's",
+    "vasthouden",
+    "waterberging",
+    "klimaatadaptatie"
+   ],
+   "question_summary": "In twee stappen met een voorbeeld beschrijven hoe de inrichting van het landschap rekening houdt met het veranderende neerslagregiem.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-vraag28.png",
+   "question_text": "Gebruik bron 16. Volgens de toekomstscenario's van het IPCC en het KNMI zal in Nederland het neerslagregiem veranderen. Bij de inrichting van het landschap worden daarom klimaatadaptieve maatregelen genomen. 2p 28 Beschrijf met een voorbeeld uit bron 16 in twee stappen dat bij de inrichting van het landschap rekening wordt gehouden met dit veranderende neerslagregiem.",
+   "context_block_ids": [
+    "a82cc97f-e5ae-4a69-b193-ba43f2eee5af"
+   ]
+  },
+  {
+   "id": "155fc078-0e14-484d-8e4c-fbbae0334196",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "question_number": 29,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "integraal waterbeheer",
+    "buffergebieden",
+    "meandering",
+    "biodiversiteit",
+    "klimaatadaptatie"
+   ],
+   "question_summary": "Voor twee klimaatadaptieve maatregelen aangeven waarom ze passen bij integraal waterbeheer.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-vraag29.png",
+   "question_text": "Gebruik bron 16. De klimaatadaptieve maatregelen in bron 16 zijn genomen in het kader van integraal waterbeheer. 2p 29 Geef voor twee klimaatadaptieve maatregelen uit bron 16 aan waarom dit maatregelen zijn die passen bij integraal waterbeheer.",
+   "context_block_ids": [
+    "a82cc97f-e5ae-4a69-b193-ba43f2eee5af"
+   ]
+  },
+  {
+   "id": "4b20d5c9-a613-4d85-b724-8534ad595a20",
+   "exercise_id": "821315fa-c3db-4ed1-a27c-f862574c1216",
+   "question_number": 30,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "waterschappen",
+    "reliëf",
+    "beekdal",
+    "hogere zandgronden",
+    "kaart lezen"
+   ],
+   "question_summary": "Met een blokdiagram en kaarten bepalen welk waterschap de klimaatadaptieve maatregelen heeft gemaakt.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-droogtebestrijding-in-nederland-vraag30.png",
+   "question_text": "Gebruik de bronnen 16 en 17 en het kaartenkatern. Bron 16 is gemaakt door een van de waterschappen voor hun eigen beheergebied. 1p 30 Welk waterschap heeft bron 16 gemaakt? Kies uit:\nA waterschap Aa en Maas (19)\nB waterschap Fryslân (2)\nC waterschap Schieland en Krimpenerwaard (13)\nD waterschap Zuiderzeeland (21)",
+   "context_block_ids": [
+    "a82cc97f-e5ae-4a69-b193-ba43f2eee5af",
+    "a9544ca3-f5d7-4a3a-abcd-c1f4ac60d59c",
+    "da1146a2-a6c9-4b80-ac60-491aab925aab"
+   ]
+  },
+  {
+   "id": "c5ecfe57-a5c5-4657-8987-f0d242e2eb49",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "question_number": 31,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "wederopbouwwijk",
+    "herstructurering",
+    "bewonerskenmerken",
+    "buurtprofiel",
+    "tabel lezen"
+   ],
+   "question_summary": "Bij drie uitspraken over buurten in Den Helder aangeven of ze juist of onjuist zijn.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-den-helder-vraag31.png",
+   "question_text": "Gebruik de bronnen 18 en 19. Hieronder staan drie uitspraken over de bronnen 18 en 19. Uitspraak 1: tijdens de aanleg van Nieuw Den Helder werden vooral eengezinswoningen gebouwd met voor- en achtertuinen. Uitspraak 2: de transformatie van de Golfstroombuurt is een voorbeeld van herstructurering. Uitspraak 3: in Den Helder bestaat een duidelijk verband tussen economische en demografische bewonerskenmerken. 2p 31 Geef voor elk van de uitspraken aan of deze juist of onjuist is.",
+   "context_block_ids": [
+    "90c3ad66-658a-46e7-a662-434a6d0ee2fa",
+    "d0ae6d0b-d3d0-4ca4-b9e0-e4f068560822"
+   ]
+  },
+  {
+   "id": "2047bed0-95c6-4a59-9e6f-54e94a44a92e",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "question_number": 32,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "demografische krimp",
+    "herstructurering",
+    "segregatie",
+    "koopwoningen"
+   ],
+   "question_summary": "Aangeven waaruit blijkt dat rekening is gehouden met krimp en waarom de transformatie tot segregatie kan leiden.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-den-helder-vraag32.png",
+   "question_text": "Gebruik de bronnen 18 en 19. Bij de transformatie van de Golfstroombuurt is rekening gehouden met demografische krimp. 2p 32 Geef aan\n− waaruit blijkt dat bij de transformatie van de Golfstroombuurt rekening\n− waarom de transformatie van de Golfstroombuurt kan leiden tot gehouden is met demografische krimp; ruimtelijke en sociale segregatie.",
+   "context_block_ids": [
+    "90c3ad66-658a-46e7-a662-434a6d0ee2fa",
+    "d0ae6d0b-d3d0-4ca4-b9e0-e4f068560822"
+   ]
+  },
+  {
+   "id": "58016333-b026-420d-9f38-c661b50bce91",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "question_number": 33,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "drempelwaarde",
+    "demografische krimp",
+    "voorzieningenniveau",
+    "leefbaarheid",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Met het begrip drempelwaarde uitleggen waarom krimp een risico is voor de leefbaarheid.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-den-helder-vraag33.png",
+   "question_text": "Demografische krimp in Den Helder is een risico voor de leefbaarheid in de stad. 2p 33 Leg dit risico uit aan de hand van het begrip drempelwaarde. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": []
+  },
+  {
+   "id": "8c4857b5-a3ed-4541-b005-243194cd0b82",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "question_number": 34,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "eenzijdige economie",
+    "werkgelegenheid",
+    "kwetsbaarheid",
+    "Koninklijke Marine"
+   ],
+   "question_summary": "Aangeven waardoor de economie van Den Helder kwetsbaar is.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-den-helder-vraag34.png",
+   "question_text": "Gebruik de bronnen 18 en 19 en het kaartenkatern.\n1p 34 Geef met bron 18 aan waardoor de economie van Den Helder kwetsbaar is.",
+   "context_block_ids": [
+    "2b3f291e-600b-41d7-a563-bf08142fff0f",
+    "90c3ad66-658a-46e7-a662-434a6d0ee2fa",
+    "d0ae6d0b-d3d0-4ca4-b9e0-e4f068560822",
+    "12e93360-eb5e-4939-aa79-18d8d66e49ac"
+   ]
+  },
+  {
+   "id": "36ec592a-c635-4275-b2f0-43869f29cfd9",
+   "exercise_id": "5e125a40-a3dc-4a0c-832a-6bfbae351325",
+   "question_number": 35,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "toerisme",
+    "cultureel erfgoed",
+    "belevingseconomie",
+    "kaart lezen"
+   ],
+   "question_summary": "Twee kenmerken van Den Helder geven die kunnen bijdragen aan het versterken van toerisme.",
+   "question_image_url": "aardrijkskunde-havo-2025-i-den-helder-vraag35.png",
+   "question_text": "2p 35 Geef twee kenmerken van Den Helder die kunnen bijdragen aan het versterken van toerisme in de stad.",
+   "context_block_ids": [
+    "2b3f291e-600b-41d7-a563-bf08142fff0f",
+    "90c3ad66-658a-46e7-a662-434a6d0ee2fa",
+    "d0ae6d0b-d3d0-4ca4-b9e0-e4f068560822"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "source": "HAVO Aardrijkskunde 2025-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "Migratie binnen en tussen macroregio's",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "De geografie van de druiventeelt",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Luchtdruk en wind",
+        "Kaart 2: Aarde Klimaatgebieden / Zeestromen",
+        "Kaart 3: Oost-Azië"
+      ]
+    },
+    {
+      "title": "De Taupo Vulkanische Zone in Nieuw-Zeeland",
+      "question_numbers": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek",
+        "Kaart 2: Aarde Luchtdruk en wind",
+        "Kaart 3: Aarde Klimaatgebieden / Zeestromen"
+      ]
+    },
+    {
+      "title": "Porto Central, een nieuwe haven in Brazilië",
+      "question_numbers": [
+        19,
+        20,
+        21
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Ilha de Marajó",
+      "question_numbers": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië",
+        "Kaart 2: Aarde Luchtdruk en wind"
+      ]
+    },
+    {
+      "title": "Droogtebestrijding in Nederland",
+      "question_numbers": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland Reliëf"
+      ]
+    },
+    {
+      "title": "Den Helder",
+      "question_numbers": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "kaarten": [
+        "Kaart 1: Noord-Nederland"
+      ]
+    }
+  ]
+}

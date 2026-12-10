@@ -1,0 +1,1127 @@
+{
+ "exercises": [
+  {
+   "id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De demografie van China",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Pedego Electric Bikes",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De Nyiragongo",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Monument Valley",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Inheemse talen in Brazilië",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De cerrado, de Braziliaanse savanne",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Het Reevediep bij Kampen",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  },
+  {
+   "id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De Afrikaanderwijk in Rotterdam",
+   "source": "HAVO Aardrijkskunde 2025-II"
+  }
+ ],
+ "context_blocks": [
+  {
+   "id": "c1a98fb2-25d6-4e46-8952-f7503f4ce501",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "label": "bron 1: de demografische krimp van China",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-bron1.png",
+   "text_content": "bron 1\nDe demografische krimp van China\nIn januari 2023 maakte de Chinese overheid bekend dat de bevolking voor het eerst sinds de hongersnood van 1961 gekrompen is. Verwacht wordt dat dit de start is van een lange periode van demografische krimp. Een kleinere bevolking was jarenlang het doel van de Chinese overheid. Daarom werd lange tijd eenkindpolitiek gevoerd. Met nieuw beleid probeert de Chinese overheid de demografische krimp nu juist tegen te gaan. Sinds 2015 wordt een tweede kind toegestaan en sinds 2021 mag een derde kind ook. Het vruchtbaarheidscijfer blijft echter laag, onder andere doordat de kosten voor levensonderhoud hoog zijn.\nGeboorte- en sterftecijfers in China\nGrafiek 'Geboorte- en sterftecijfers in China' (per 1.000 inwoners, 1950-2100) met het geboortecijfer en het sterftecijfer, de hongersnood rond 1960, het jaar 2022 en een voorspelling tot 2100: het geboortecijfer daalt sterk en komt rond 2022 onder het sterftecijfer.",
+   "block_type": "inline"
+  },
+  {
+   "id": "99521421-e2eb-4309-a5b7-22dbe067e8f7",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "label": "bron 2: vier bevolkingsdiagrammen van China in willekeurige volgorde",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-bron2.png",
+   "text_content": "bron 2\nVier bevolkingsdiagrammen van China in willekeurige volgorde\na b\nc d\nVier bevolkingspiramides (a, b, c, d) van China met mannen en vrouwen in procenten per leeftijdsgroep van 5 jaar (0-4 tot 100+). Piramide c heeft een brede basis; a is smal aan de basis en breed bij de oudere leeftijden; b en d zitten daartussen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a1e71f74-1e65-4664-a587-f3c00edb50b1",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "label": "bron 3: stroomdiagram van de Chinese binnenlandse migratie, 2010 - 2015",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-bron3.png",
+   "text_content": "bron 3\nStroomdiagram van de Chinese binnenlandse migratie, 2010 - 2015\nDe pijlen geven de richting van de migratiestromen weer. De dikte geeft aan hoe groot de migratiestromen zijn (in miljoenen).\nCirkelvormig stroomdiagram van de migratiestromen tussen de Chinese provincies, met de provincies ingedeeld in vier regio's (oost, midden, west, noordoost), en een kaartje van China met de vier regio's. Legenda: regio oost, regio midden, regio west, regio noordoost.",
+   "block_type": "inline"
+  },
+  {
+   "id": "f021b888-7fc6-4da2-a2a1-6fbcb50cf57c",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "label": "Kaart 1: China Bodemgebruik / Administratieve indeling / Etnische groepen en regionale autonomie",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-china-bodemgebruik-administratieve-indeling-etnische-groepen.webp",
+   "text_content": "Kaartpagina met drie kaarten van China: China Bodemgebruik (Alcarta 2e editie, kaartblad 163G) met o.a. tropisch regenwoud, loofbos, naaldbos, steppe, woestijn, hooggebergte, akkerbouw en irrigatie; China Administratieve indeling (Alcarta 2e editie, kaartblad 162F) met de provincies, autonome regio's en hoofdsteden; China Etnische groepen en regionale autonomie (Grote Bosatlas 56e editie, kaartblad 147E) met de verspreiding van de Han-Chinezen en de etnische minderheden (o.a. Hui, Tibetanen, Oeigoeren, Mongolen) en de autonome gebieden. De kaarten tonen o.a. de ligging van Ningxia (autonome regio van de Hui), Qinghai en Tibet in het westen van China, de Gobiwoestijn en het hooggebergte van Tibet.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "b3bf2700-5789-4102-8669-84213eefb7df",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "label": "Kaart 2: China Mijnbouw, industrie en dienstverlening",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-china-mijnbouw-industrie-en-dienstverlening.webp",
+   "text_content": "China Mijnbouw, industrie en dienstverlening (Alcarta 2e editie, kaartblad 164A). Kaart van China met delfstoffen en mijnbouw, industriecentra naar soort industrie, dienstverlening, speciale economische zones en ontwikkelingsgebieden. De kaart toont o.a. de concentratie van industrie en dienstverlening in het oosten en de groei van industriecentra in het midden van China.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "35608dec-2719-4692-bcde-cd984815aac6",
+   "exercise_id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "label": "bron 4: Pedego Electric Bikes",
+   "image_url": "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-bron4.png",
+   "text_content": "bron 4\nPedego Electric Bikes\nPedego is een Amerikaans bedrijf dat elektrische fietsen ontwerpt en wereldwijd verkoopt. Het bedrijf werd opgericht in 2008. De elektrische fietsen van Pedego worden vooral verkocht in de Verenigde Staten, Europa, Zuid-Afrika, Australië, Nieuw-Zeeland en Canada. Tussen 2008 en 2018 werden de Pedego-fietsen in China gemaakt. In 2018 verplaatste het bedrijf de productie naar Vietnam en Taiwan. Het bedrijf doet dus aan …a… De onderdelen van een Pedego-fiets komen uit verschillende landen. Zo worden de banden van een Pedego-fiets door een Duits bedrijf in Indonesië gemaakt. Elk onderdeel wordt gemaakt in het land waar de productieomstandigheden het gunstigst zijn. Als een land zich specialiseert in een bepaalde productiesector, verandert de …b... Zo’n mondiaal georiënteerde productieketen is het efficiëntst als er veel …c… is.\nOnderdelen van een Pedego-fiets met land van herkomst\nAfbeelding 'Onderdelen van een Pedego-fiets met land van herkomst': motor (Duitsland), zadel (Italië), sensoren (Tsjechië), batterijen (Taiwan), lcd-scherm (Duitsland), remmen (China), versnellingen (Japan), riemaandrijving (Verenigd Koninkrijk), standaard (Italië), trappers (Taiwan), spaken en wielen (China), banden (Indonesië).",
+   "block_type": "inline"
+  },
+  {
+   "id": "aae0741e-1ba9-4eef-bc74-96fde32d2d73",
+   "exercise_id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "label": "bron 5: marktaandeel elektrische fietsen in de totale fietsmarkt in vier landen",
+   "image_url": "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-bron5.png",
+   "text_content": "bron 5 Marktaandeel elektrische fietsen in de totale fietsmarkt in vier landen\nLijngrafiek van het marktaandeel elektrische fietsen (%) van 2016 tot 2025 voor Nederland, Duitsland, Japan en de Verenigde Staten. Nederland stijgt van ongeveer 24% naar ruim 50%, Duitsland van ongeveer 15% naar ruim 30%, Japan van ongeveer 5% naar ruim 10%; de Verenigde Staten blijven rond enkele procenten.",
+   "block_type": "inline"
+  },
+  {
+   "id": "2d7350cb-3ab8-4584-b87c-bf8326ab50e9",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "label": "Inleiding bij vraag 10 en 11: aardbevingen voor vulkaanuitbarstingen",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-context1.png",
+   "text_content": "Vulkaanuitbarstingen worden vaak voorafgegaan door aardbevingen. Bij de effusieve uitbarstingen van de Nyiragongo gebeurt dat meestal niet.",
+   "block_type": "inline"
+  },
+  {
+   "id": "87fe805a-002d-4952-80a8-694a7096e5a6",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "label": "bron 6: de Nyiragongo",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-bron6.png",
+   "text_content": "bron 6\nDe Nyiragongo\nDe Nyiragongo is een vulkaan in het oosten van de Democratische Republiek Congo. De vulkaan ligt ongeveer 16 kilometer ten noorden van Goma, een stad met twee miljoen inwoners. In de krater van de vulkaan bevindt zich een borrelend lavameer.\nTwee foto's: de Nyiragongo bij nacht met een gloeiende krater boven de verlichte stad, en een close-up van het borrelende lavameer in de krater.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a710ddec-6e54-4b65-8d37-4170942977ce",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "label": "bron 7: platentektoniek in het oosten van Afrika",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-bron7.png",
+   "text_content": "bron 7\nPlatentektoniek in het oosten van Afrika\nKaart van Oost-Afrika met hoogte in meters (onder zeeniveau, 0 - 200, 200 - 500, 500 - 1000, 1000 - 2000, 2000 - 5000), de Oostelijke en Westelijke riftvallei, de evenaar, het Victoriameer, de Indische Oceaan, de Nyiragongo, Nyamulagira, Kilimanjaro, Kenya en Meru, met een kaartje van de ligging in Afrika. Legenda: breuklijn, plaatgrens, grote actieve vulkanen, grote slapende / inactieve vulkanen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "99938d70-af78-4b23-bdb4-1e80aa81b7b3",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "label": "Kaart 1: Aarde Platentektoniek",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-aarde-platentektoniek.webp",
+   "text_content": "Aarde Platentektoniek (Alcarta 2e editie, kaartblad 220/221), schaal 1: 90.000.000. Wereldkaart met de lithosfeerplaten, plaatgrenzen (oceanische rug, subductiezone, transformbreuk, riftzone), bewegingsrichting van de platen, hotspots, aardbevingen en vulkanen. De kaart toont o.a. de Oost-Afrikaanse riftzone, waar de Afrikaanse plaat uit elkaar beweegt.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "69349df7-9553-4144-9009-e5b8291bf274",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "label": "Kaart 2: Aarde Luchtdruk en wind",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-aarde-luchtdruk-en-wind.webp",
+   "text_content": "Aarde Luchtdruk en wind (Alcarta 2e editie, kaartblad 228/229), schaal 1: 180.000.000. Vier wereldkaarten (januari, maart, juli, september) met de luchtdruk aan zeeniveau, hoge- en lagedrukgebieden, overheersende windrichtingen en de ligging van de ITCZ, plus een schema van de algemene luchtcirculatie. De kaarten tonen o.a. de zuidoostpassaat in Oost-Afrika en de ligging van de ITCZ ten noorden van de evenaar in juli, met hogedruk boven het midden van Brazilië.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f91001c3-7390-40d4-95d6-f6bda80fb423",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "label": "bron 8: Monument Valley",
+   "image_url": "aardrijkskunde-havo-2025-ii-monument-valley-bron8.png",
+   "text_content": "bron 8\nMonument Valley\nMonument Valley ligt in het zuidwesten van de Verenigde Staten op het Colorado Plateau. Op het Colorado Plateau komen de staten Utah, Arizona, Colorado en New Mexico bij elkaar. De vallei ligt op een hoogte van zo'n 1.700 meter boven zeeniveau en bestaat vooral uit zandsteen. 250 miljoen jaar geleden bedekte een ondiepe zee hier het land. Op de zeebodem werden dikke lagen zand, grind en slib afgezet die vervolgens werden samengedrukt. De zee droogde 70 miljoen jaar geleden op en daarna werd de aardkorst omhooggeduwd. Wat eens de zeebodem was, veranderde in een plateau. Tijdens de laatste 50 miljoen jaar zijn veel van deze gesteenten verweerd tot opvallende rotsformaties.\nFoto van Monument Valley: een droge vlakte met roodbruine zandstenen tafelbergen en rotspilaren.",
+   "block_type": "inline"
+  },
+  {
+   "id": "7c1d0193-e09b-42f3-b23f-dbd74ef32d6f",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "label": "bron 9: meanders in de San Juan",
+   "image_url": "aardrijkskunde-havo-2025-ii-monument-valley-bron9.png",
+   "text_content": "bron 9\nMeanders in de San Juan\nFoto van een diep in rood gesteente ingesneden meander van de San Juan (Goosenecks).",
+   "block_type": "inline"
+  },
+  {
+   "id": "7919007c-3783-4504-ab08-b494feaa49ba",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "label": "bron 10: meanders in de Amazone",
+   "image_url": "aardrijkskunde-havo-2025-ii-monument-valley-bron10.png",
+   "text_content": "bron 10\nMeanders in de Amazone\nLuchtfoto van een kronkelende rivier met meanders door een vlak, bebost regenwoudgebied.",
+   "block_type": "inline"
+  },
+  {
+   "id": "e3b26c7a-2f25-4056-b6ff-62c949d2b0cf",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "label": "Kaart 1: Aarde Landschapszones",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-aarde-landschapszones.webp",
+   "text_content": "Aarde Landschapszones (Alcarta 2e editie, kaartblad 232/233), schaal 1: 90.000.000. Wereldkaart met de landschapszones (polaire, boreale, gematigde, subtropische, aride en tropische zone) met hun subtypen. De kaart toont o.a. de aride zone (woestijn en halfwoestijn, steppe) in het zuidwesten van de Verenigde Staten.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "8d15e9e4-3b43-415a-ad6a-cc62099de9c1",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "label": "Kaart 2: Noord-Amerika zuidelijk deel en Midden-Amerika",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-noord-amerika-zuidelijk-deel-en-midden-amerika.webp",
+   "text_content": "Noord-Amerika zuidelijk deel en Midden-Amerika (Alcarta 2e editie, kaartblad 184/185), schaal 1: 20.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, gebergten, rivieren, plaatsen en grenzen. De kaart toont o.a. de ligging van het Colorado Plateau in het zuidwesten van de Verenigde Staten, waar Utah, Arizona, Colorado en New Mexico samenkomen.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "06927d01-c38d-4c27-bf05-27135f844c64",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "label": "bron 11: inheemse talen in Brazilië",
+   "image_url": "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-bron11.png",
+   "text_content": "bron 11\nInheemse talen in Brazilië\nDe etnische samenstelling van de Braziliaanse bevolking is divers. Ook de culturele diversiteit is hoog. Volgens het Braziliaanse Instituut voor Geografie en Statistiek telt het land 305 inheemse volksgroepen en 274 verschillende talen. Op onderstaande kaart is elke inheemse taal aangegeven met een stip. Inheemse talen die dezelfde moedertaal hebben, maken deel uit van één taalfamilie. In Brazilië zijn Tupi en Macro-Jê de grootste taalfamilies.\nSpreiding van inheemse talen in Brazilië\nStippenkaart 'Spreiding van inheemse talen in Brazilië' met per inheemse taal een stip naar taalfamilie, en de erkende leefgebieden van de inheemse bevolking. Legenda inheemse taalfamilies: Tupi, Macro-Jê, andere taalfamilies; erkend leefgebied inheemse bevolking. De meeste stippen liggen in het noordwesten van Brazilië.",
+   "block_type": "inline"
+  },
+  {
+   "id": "3135638f-7fd8-4364-b42c-ee4a7e070bd9",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "label": "bron 12: de Pataxó, een inheems volk in Brazilië",
+   "image_url": "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-bron12.png",
+   "text_content": "bron 12\nDe Pataxó, een inheems volk in Brazilië\nDe Pataxó zijn een inheems volk dat eeuwenlang in het oosten van Brazilië leefde. Door de opkomst van plantagelandbouw tijdens de koloniale periode veranderde het oosten van Brazilië sterk. De Portugese kolonisator verdreef de Pataxó en dwong hen traditionele gebruiken en de eigen taal te verbergen. Een deel van de mensen trok naar de steden. Anderen stichtten nieuwe gemeenschappen, vooral in het zuiden van de staat Bahia. Nabij Rio de Janeiro hebben de Pataxó een kleine gemeenschap in het kustdorpje Paraty.\nDeze gemeenschap leeft deels traditioneel en kan door toeristen en schoolkinderen worden bezocht. De Pataxó geven in Paraty voorlichting en workshops over traditionele gebruiken en gewoonten van hun volk.\nKaart van het oosten van Brazilië (Bahia, Minas Gerais) met Salvador, Porto Seguro, São Paulo, Rio de Janeiro, Paraty en de Pataxó-gemeenschappen. Drie foto's van Pataxó in traditionele kleding en hoofdtooien, onder andere tijdens een workshop.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d6fc3264-07e8-4ad6-88e9-8903296e4ab9",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "label": "Kaart 1: Brazilië",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-brazilie.webp",
+   "text_content": "Brazilië (Grote Bosatlas 56e editie, kaartblad 210), schaal 1: 20.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren, plaatsen, wegen en grenzen. De kaart toont o.a. het uitgestrekte, nauwelijks door wegen ontsloten Amazonegebied in het noordwesten van Brazilië.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "169f1192-d70f-48fd-b018-a192a792cbc7",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "label": "bron 13: de cerrado",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-bron13.png",
+   "text_content": "bron 13\nDe cerrado\nDe cerrado wordt op basis van de bosbedekking onderverdeeld in verschillende vegetatietypen. De overgang van dicht bos (cerradão) naar open graslandschap (campo limpo) is op verschillende schaalniveaus zichtbaar. Op nationaal schaalniveau loopt deze overgang van zuidwest naar noordoost. Maar ook op een lager schaalniveau zijn deze overgangen in het landschap zichtbaar.\nTekening van de overgang van dicht bos naar open grasland, met de vegetatietypen cerradão, cerrado stricto, campo cerrado, campo sujo en campo limpo.",
+   "block_type": "inline"
+  },
+  {
+   "id": "86c0b276-3ee6-47bd-a507-06925c5e537a",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "label": "bron 14: de cerradão, 60 kilometer ten noordoosten van Cuiabá",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-bron14.png",
+   "text_content": "bron 14\nDe cerradão, 60 kilometer ten noordoosten van Cuiabá\nFoto van een dicht, laag bos dat zich tot de horizon uitstrekt, gezien vanaf een rots.",
+   "block_type": "inline"
+  },
+  {
+   "id": "14a8c55d-8705-425d-96df-611741128124",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "label": "bron 15: de campo limpo, 200 kilometer ten noorden van Brasília",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-bron15.png",
+   "text_content": "bron 15\nDe campo limpo, 200 kilometer ten noorden van Brasília\nFoto van een open, golvend graslandschap met enkele bosjes en heuvels op de achtergrond.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bdd7310b-a4ff-4b65-9043-ac5f67898c9f",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "label": "bron 16: klimaatdiagram van Brasília",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-bron16.png",
+   "text_content": "bron 16\nKlimaatdiagram van Brasília\nKlimaatdiagram van Brasília met de maandelijkse neerslag (mm, staafjes) en temperatuur (°C, lijn). Veel neerslag van oktober tot en met april (ongeveer 150-250 mm per maand), een droge periode van ongeveer juni tot en met augustus met vrijwel geen neerslag; de temperatuur ligt het hele jaar rond 20 °C.",
+   "block_type": "inline"
+  },
+  {
+   "id": "04c9038e-1814-45db-8c4b-f739b195158b",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "label": "Kaart 1: Aarde Klimaatgebieden en zeestromen",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-aarde-klimaatgebieden-en-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden en zeestromen (Alcarta 2e editie, kaartblad 224/225), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen (A-, B-, C-, D- en E-klimaten met subtypen) en de warme en koude zeestromen. De kaart toont o.a. het savanneklimaat (Aw) in het midden van Brazilië.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "5c40e7ab-934e-44c2-8e18-8d7fb8048a93",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "label": "Kaart 2: Aarde Luchtdruk en wind",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-aarde-luchtdruk-en-wind.webp",
+   "text_content": "Aarde Luchtdruk en wind (Alcarta 2e editie, kaartblad 228/229), schaal 1: 180.000.000. Vier wereldkaarten (januari, maart, juli, september) met de luchtdruk aan zeeniveau, hoge- en lagedrukgebieden, overheersende windrichtingen en de ligging van de ITCZ, plus een schema van de algemene luchtcirculatie. De kaarten tonen o.a. de zuidoostpassaat in Oost-Afrika en de ligging van de ITCZ ten noorden van de evenaar in juli, met hogedruk boven het midden van Brazilië.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "b0bfdc64-f89f-486c-873e-0dbf3ce9b9da",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "label": "bron 17: hoogwatergeul het Reevediep bij Kampen",
+   "image_url": "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-bron17.png",
+   "text_content": "bron 17\nHoogwatergeul het Reevediep bij Kampen\nHet Reevediep is een hoogwatergeul ten zuiden van Kampen die aangelegd is voor het programma Ruimte voor de Rivier. In september 2023 werd de dijk tussen de IJssel en het Reevediep weggehaald. Hierdoor werd het mogelijk om bij hoge waterstanden water van de IJssel via het Reevediep af te voeren richting het IJsselmeer. Behalve deze hoogwatergeul is ook het zomerbed van de IJssel over een lengte van acht kilometer verlaagd.\nKaart van de omgeving van Kampen, IJsselmuiden en Zwolle met de IJssel, het Reevediep, het Drontermeer en het Vossemeer, met een kaartje van de ligging in Nederland. Legenda: verlaging zomerbed, uiterwaardmaatregel, Reevediep, dijk, belangrijke weg, spoorlijn, bebouwing.",
+   "block_type": "inline"
+  },
+  {
+   "id": "f349b9f2-4f40-4ea6-beea-7a3620e5683f",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "label": "bron 18: het Reevediep met Kampen op de achtergrond",
+   "image_url": "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-bron18.png",
+   "text_content": "bron 18\nHet Reevediep met Kampen op de achtergrond\nLuchtfoto van het Reevediep: een brede, nieuw aangelegde geul met eilandjes en zijgeulen tussen dijken in een agrarisch landschap, met bruggen en Kampen op de achtergrond.",
+   "block_type": "inline"
+  },
+  {
+   "id": "b2e9e3bd-f543-44dc-b031-13280af835dd",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "label": "Kaart 1: Midden-Nederland",
+   "image_url": "aardrijkskunde-havo-2025-ii-kaart-midden-nederland.webp",
+   "text_content": "Midden-Nederland (Grote Bosatlas 56e editie, kaartblad 20/21), schaal 1: 700.000. Topografische kaart met bodemgebruik, rivieren, dijken, wegen, spoorwegen en plaatsen. De kaart toont o.a. de IJssel bij Kampen en Zwolle, de monding in het Ketelmeer en het IJsselmeer, en het Vossemeer ten zuiden van Kampen.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "01939b69-6107-4f37-b62f-cbd89cbe8b49",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "label": "bron 19: de Afrikaanderwijk",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-bron19.png",
+   "text_content": "bron 19\nDe Afrikaanderwijk\nDe Afrikaanderwijk in Rotterdam ligt aan de zuidoever van de Nieuwe Maas. Deze woonwijk ontstond rond 1900 toen de havens 'op Zuid' werden gegraven. In de jaren zestig en zeventig werd de Afrikaanderwijk een multiculturele wijk. In 1991 stelde de gemeente Rotterdam het bestemmingsplan voor de zuidoever van de Maas vast. In dat bestemmingsplan staat te lezen: ‘Hier wordt het centrum van de stad voortgezet. Er komen kantoren, bedrijfsruimten en appartementen die een stedelijke uitstraling hebben.’ In 1996 werd de zuidoever door de Erasmusbrug verbonden met het centrum. Op de Kop van Zuid maakten de oude haventerreinen plaats voor exclusieve appartementencomplexen en hoge kantoortorens. Terwijl de Kop van Zuid de afgelopen 30 jaar transformeerde, veranderden de woningen in de Afrikaanderwijk niet. Veel panden waren opgesplitst in huurappartementen. De komende jaren zal ook de Afrikaanderwijk worden getransformeerd, in overeenstemming met het bestemmingsplan van de jaren negentig. De sloop en nieuwbouw is al begonnen.\nDe Afrikaanderwijk in 1950\nZwart-witte luchtfoto 'De Afrikaanderwijk in 1950' met dicht opeengebouwde woonblokken van drie tot vier verdiepingen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "bef8c271-989b-490a-89c9-0fd643b04cd1",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "label": "bron 20: zuidover van de Nieuwe Maas, Rotterdam",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-bron20.png",
+   "text_content": "bron 20 Zuidover van de Nieuwe Maas, Rotterdam\nSchuine luchtfoto van de zuidoever van de Nieuwe Maas in Rotterdam met de Erasmusbrug, de Kop van Zuid en de Afrikaanderwijk (omlijnd).",
+   "block_type": "inline"
+  },
+  {
+   "id": "59b49915-30ea-4ba0-88a7-6358385595c9",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "label": "bron 21: Kop van Zuid met de Erasmusbrug",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-bron21.png",
+   "text_content": "bron 21\nKop van Zuid met de Erasmusbrug\nFoto van de Erasmusbrug met hoge kantoor- en woontorens op de Kop van Zuid.",
+   "block_type": "inline"
+  },
+  {
+   "id": "2f3ef830-784a-401a-99c9-54b37120be89",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "label": "bron 22: sloop in de Afrikaanderwijk",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-bron22.png",
+   "text_content": "bron 22 Sloop in de Afrikaanderwijk\nFoto van een braakliggend terrein met puin en een half gesloopt woonblok.",
+   "block_type": "inline"
+  },
+  {
+   "id": "ac067b68-ca28-4e4a-a107-d365200ef47d",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "label": "bron 23: artist’s impression nieuwbouw in de Afrikaanderwijk",
+   "image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-bron23.png",
+   "text_content": "bron 23\nArtist’s impression nieuwbouw in de Afrikaanderwijk\nArtist's impression van nieuwe appartementencomplexen van vier tot zes verdiepingen rond groene binnentuinen.",
+   "block_type": "inline"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ef42ddd0-e5e8-4772-83d3-c625f4389824",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "question_number": 1,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "bevolkingspiramide",
+    "demografisch transitiemodel",
+    "eenkindpolitiek",
+    "geboortecijfer",
+    "grafiek lezen"
+   ],
+   "question_summary": "Vier bevolkingsdiagrammen van China in chronologische volgorde zetten.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-vraag1.png",
+   "question_text": "Gebruik de bronnen 1 en 2. De grafiek in bron 1 geeft demografische ontwikkelingen in China weer. In bron 2 staan in willekeurige volgorde de bevolkingsdiagrammen van China van 1965, 1980, 2005 en 2025. 2p 1 Noteer de letters van deze bevolkingsdiagrammen in de juiste chronologische volgorde van vroeger naar later.",
+   "context_block_ids": [
+    "c1a98fb2-25d6-4e46-8952-f7503f4ce501",
+    "99521421-e2eb-4309-a5b7-22dbe067e8f7"
+   ]
+  },
+  {
+   "id": "b92f1be9-6925-4ddc-8583-84abcf07007a",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "question_number": 2,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "leeftijdsopbouw",
+    "bevolkingsgroei",
+    "vruchtbare leeftijd",
+    "sterftecijfer",
+    "levensverwachting"
+   ],
+   "question_summary": "Twee oorzaken geven waardoor de leeftijdsopbouw van China ondanks de eenkindpolitiek tot bevolkingsgroei leidde.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-vraag2.png",
+   "question_text": "Gebruik bron 1. Ondanks de invoering van de eenkindpolitiek nam de bevolking in China tussen 1980 en 2023 toe. Dat had te maken met de leeftijdsopbouw van China in die periode. 2p 2 Geef twee oorzaken waardoor de leeftijdsopbouw van China in die periode ervoor zorgde dat de bevolking toch toenam.",
+   "context_block_ids": [
+    "c1a98fb2-25d6-4e46-8952-f7503f4ce501"
+   ]
+  },
+  {
+   "id": "68f77d9d-c4b9-49ba-b0ed-7d60cdb8583e",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "question_number": 3,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "etnische minderheden",
+    "regionale autonomie",
+    "bevolkingsdichtheid",
+    "provincies",
+    "kaart lezen"
+   ],
+   "question_summary": "Drie kenmerken koppelen aan de provincies Ningxia, Tibet en Qinghai.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-vraag3.png",
+   "question_text": "Gebruik bron 3 en het kaartenkatern. De provincies Ningxia, Tibet en Qinghai liggen in regio west. Vanuit en naar deze provincies vindt weinig migratie plaats. Hieronder staat over elk van deze provincies een kenmerk. Kenmerk 1: in deze autonome provincie wonen vooral Chinese moslims oftewel Hui-Chinezen. Kenmerk 2: deze zeer dunbevolkte provincie ligt in de Gobiwoestijn. Kenmerk 3: deze provincie heeft lange tijd regionale autonomie gehad en ligt in een onherbergzaam hooggebergte. 1p 3 Geef bij elk kenmerk aan over welke provincie het gaat.",
+   "context_block_ids": [
+    "a1e71f74-1e65-4664-a587-f3c00edb50b1",
+    "f021b888-7fc6-4da2-a2a1-6fbcb50cf57c"
+   ]
+  },
+  {
+   "id": "4dbbcb59-7f76-4c29-b21c-59a7fa8018de",
+   "exercise_id": "16f05c65-40d5-439a-9874-887b255aaf34",
+   "question_number": 4,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "binnenlandse migratie",
+    "migratiepatroon",
+    "werkgelegenheid",
+    "regionale ongelijkheid"
+   ],
+   "question_summary": "De verandering in het migratiepatroon van regio midden in China na 2015 en de oorzaak geven.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-demografie-van-china-vraag4.png",
+   "question_text": "Gebruik bron 3 en het kaartenkatern. Het stroomdiagram van bron 3 laat het binnenlands migratiepatroon zien van de periode 2010 - 2015. In regio midden veranderde dit migratiepatroon na deze periode. 2p 4 Geef aan\n− welke verandering optrad in het migratiepatroon in regio midden na de periode 2010 - 2015;\n− waardoor het migratiepatroon veranderde.",
+   "context_block_ids": [
+    "a1e71f74-1e65-4664-a587-f3c00edb50b1",
+    "b3bf2700-5789-4102-8669-84213eefb7df"
+   ]
+  },
+  {
+   "id": "2efef673-f009-4566-b8e2-b60229d809d7",
+   "exercise_id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "question_number": 5,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "offshoring",
+    "internationale arbeidsverdeling",
+    "vrijhandel",
+    "productieketen",
+    "begrippen toepassen"
+   ],
+   "question_summary": "Drie open plekken in een tekst over Pedego invullen met het juiste economisch geografische begrip.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-vraag5.png",
+   "question_text": "Gebruik bron 4. Hieronder staan acht economisch geografische begrippen:\n- de-industrialisatie - offshoring\n- handelsbelemmering - reshoring\n- industrialisatie - ruilvoet\n- internationale arbeidsverdeling - vrijhandel 3p 5 Noteer de letters a tot en met c uit bron 4 op je antwoordblad. Schrijf achter elke letter het juiste begrip.",
+   "context_block_ids": [
+    "35608dec-2719-4692-bcde-cd984815aac6"
+   ]
+  },
+  {
+   "id": "82466116-d452-47f3-8e15-1fbec610fec8",
+   "exercise_id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "question_number": 6,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "tijdruimtecompressie",
+    "transporttechnologie",
+    "ict",
+    "productieketen",
+    "mondialisering"
+   ],
+   "question_summary": "Met twee technologische ontwikkelingen aangeven hoe tijdruimtecompressie de productieketen mondialiseerde.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-vraag6.png",
+   "question_text": "De mondiale productieketen van Pedego-fietsen heeft kunnen ontstaan door tijd-ruimtecompressie. 2p 6 Geef met twee verschillende technologische ontwikkelingen aan dat tijd-ruimtecompressie heeft geleid tot mondialisering van de productieketen van Pedego-fietsen.",
+   "context_block_ids": []
+  },
+  {
+   "id": "59b16722-dcd0-4e4d-b973-9bcbfb12e082",
+   "exercise_id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "question_number": 7,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "vergrijzing",
+    "welvaart",
+    "consumptie",
+    "grafiek lezen",
+    "dimensies"
+   ],
+   "question_summary": "Een demografische en een economische oorzaak geven voor de stijging van e-bikes in Nederland en Duitsland.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-vraag7.png",
+   "question_text": "Gebruik bron 5. In bron 5 staat voor vier landen het marktaandeel elektrische fietsen in de totale fietsmarkt weergegeven. 2p 7 Geef voor de stijging van het aandeel elektrische fietsen in Nederland en Duitsland\n− een demografische oorzaak;\n− een economische oorzaak.",
+   "context_block_ids": [
+    "aae0741e-1ba9-4eef-bc74-96fde32d2d73"
+   ]
+  },
+  {
+   "id": "953497af-4137-4722-8a08-da6aa32ec84c",
+   "exercise_id": "505dda57-8f5a-4d02-80e7-02a27d33fd70",
+   "question_number": 8,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "handelsbelemmering",
+    "importheffing",
+    "reshoring",
+    "werkgelegenheid",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren waarom een hogere importbelasting op Chinese e-bikes tot meer werkgelegenheid in de VS kan leiden.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-vraag8.png",
+   "question_text": "Gebruik bron 4. In 2018 verhoogde de Amerikaanse regering de importbelasting tot 25% op elektrische fietsen die in China gemaakt zijn. Hiermee hoopte de Amerikaanse regering werkgelegenheid in eigen land te creëren. 2p 8 Beredeneer waarom het verhogen van deze importbelasting kan leiden tot meer werkgelegenheid in de Verenigde Staten.",
+   "context_block_ids": [
+    "35608dec-2719-4692-bcde-cd984815aac6"
+   ]
+  },
+  {
+   "id": "944cfa90-d464-47d9-b9e8-32f9129b42dd",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "question_number": 9,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "slenk",
+    "divergente plaatgrens",
+    "rek",
+    "breuken",
+    "redenering in stappen"
+   ],
+   "question_summary": "In drie stappen het ontstaan van de slenk waarin de Nyiragongo ligt beschrijven.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-vraag9.png",
+   "question_text": "Gebruik de bronnen 6 en 7 en de kaart Aarde Platentektoniek in het kaartenkatern. De Nyiragongo ligt in een slenk in het oosten van Afrika. 3p 9 Beschrijf in drie stappen het ontstaan van deze slenk. Begin je beschrijving met de plaatbeweging in dit gebied.",
+   "context_block_ids": [
+    "87fe805a-002d-4952-80a8-694a7096e5a6",
+    "a710ddec-6e54-4b65-8d37-4170942977ce",
+    "99938d70-af78-4b23-bdb4-1e80aa81b7b3"
+   ]
+  },
+  {
+   "id": "e24e5e49-9324-4bcc-9911-e99e9c43bfad",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "question_number": 10,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "effusieve eruptie",
+    "viscositeit",
+    "lava",
+    "ontgassing"
+   ],
+   "question_summary": "Een kenmerk van de lava geven waardoor uitbarstingen van de Nyiragongo effusief zijn.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-vraag10.png",
+   "question_text": "Gebruik bron 6.\n1p 10 Geef een kenmerk van de lava waardoor uitbarstingen van de Nyiragongo effusief zijn.",
+   "context_block_ids": [
+    "2d7350cb-3ab8-4584-b87c-bf8326ab50e9",
+    "87fe805a-002d-4952-80a8-694a7096e5a6"
+   ]
+  },
+  {
+   "id": "781f80df-b2b6-4818-a6be-e7a3f6eea75c",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "question_number": 11,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "lavameer",
+    "magmakamer",
+    "druk",
+    "aardbevingen",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waarom uitbarstingen van de Nyiragongo nauwelijks door aardbevingen worden voorafgegaan.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-vraag11.png",
+   "question_text": "2p 11 Leg uit waardoor uitbarstingen van de Nyiragongo nauwelijks vooraf worden gegaan door aardbevingen. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "2d7350cb-3ab8-4584-b87c-bf8326ab50e9",
+    "87fe805a-002d-4952-80a8-694a7096e5a6"
+   ]
+  },
+  {
+   "id": "b85c6944-f3d4-4e95-9738-55cb6af1637c",
+   "exercise_id": "1c4a1ac3-ff03-4e97-a79b-adbb710468fd",
+   "question_number": 12,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "passaat",
+    "windrichting",
+    "vulkanische gassen",
+    "kaart lezen",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Met de overheersende wind uitleggen waarom de inwoners van Goma weinig last hebben van de giftige gassen.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-nyiragongo-vraag12.png",
+   "question_text": "Gebruik de bronnen 6 en 7 en het kaartenkatern. De Nyiragongo stoot bijna constant giftige gassen en dampen uit. 2p 12 Leg uit dat de inwoners van Goma daar normaal gesproken weinig last van hebben. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "87fe805a-002d-4952-80a8-694a7096e5a6",
+    "a710ddec-6e54-4b65-8d37-4170942977ce",
+    "69349df7-9553-4144-9009-e5b8291bf274"
+   ]
+  },
+  {
+   "id": "6a69b0f5-c83b-48a2-812d-f2faf81b7feb",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "question_number": 13,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "sedimentgesteente",
+    "zandsteen",
+    "sedimentatie",
+    "gesteentekringloop"
+   ],
+   "question_summary": "De gesteentegroep van zandsteen noemen en aangeven door welk proces zandsteen ontstaat.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-monument-valley-vraag13.png",
+   "question_text": "Gebruik bron 8. Monument Valley bestaat voor het grootste deel uit dikke lagen zandsteen. 2p 13 Geef aan\n− tot welke hoofdgroep van gesteenten zandsteen behoort;\n− door welk proces in de gesteentekringloop zandsteen ontstaat.",
+   "context_block_ids": [
+    "f91001c3-7390-40d4-95d6-f6bda80fb423"
+   ]
+  },
+  {
+   "id": "e4dde555-49af-46d8-a98a-f08667e77b90",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "question_number": 14,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "verwering",
+    "gesteentelagen",
+    "hardheid",
+    "erosie",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen hoe verwering tot de opvallende vorm van de rotsformaties heeft geleid.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-monument-valley-vraag14.png",
+   "question_text": "Gebruik bron 8. De rotsformaties in Monument Valley hebben door verwering een opvallende vorm gekregen. 2p 14 Leg uit waardoor verwering tot deze opvallende vorm geleid heeft. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "f91001c3-7390-40d4-95d6-f6bda80fb423"
+   ]
+  },
+  {
+   "id": "96b3bf3a-dcc4-4366-b196-dec879d50c96",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "question_number": 15,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "landschapszones",
+    "aride zone",
+    "vegetatie",
+    "erosie",
+    "kaart lezen"
+   ],
+   "question_summary": "De landschapszone van Monument Valley noemen en uitleggen waarom verweringsmateriaal er slecht wordt vastgehouden.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-monument-valley-vraag15.png",
+   "question_text": "Gebruik bron 8 en het kaartenkatern. In de landschapszone waarin Monument Valley ligt, wordt verweringsmateriaal minder goed vastgehouden dan in de gematigde zone. 2p 15 Geef aan\n− in welke landschapszone Monument Valley ligt;\n− waardoor verweringsmateriaal in deze landschapszone minder goed wordt vastgehouden dan in de gematigde zone.",
+   "context_block_ids": [
+    "f91001c3-7390-40d4-95d6-f6bda80fb423",
+    "e3b26c7a-2f25-4056-b6ff-62c949d2b0cf",
+    "8d15e9e4-3b43-415a-ad6a-cc62099de9c1"
+   ]
+  },
+  {
+   "id": "4565663b-93a6-4b2b-8b27-3367680003ac",
+   "exercise_id": "61a61788-db7c-4db1-abcc-9b5e3bac1af3",
+   "question_number": 16,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "meanders",
+    "erosie",
+    "debiet",
+    "gesteente",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waarom meanders in de San Juan zich minder makkelijk verleggen dan in de Amazone.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-monument-valley-vraag16.png",
+   "question_text": "Gebruik de bronnen 9 en 10. Ten noorden van Monument Valley ligt de rivier de San Juan. In de San Juan verleggen meanders – de bochten in een rivier – zich minder makkelijk en minder vaak dan in de Amazone. 2p 16 Leg uit waardoor meanders in de San Juan zich minder makkelijk verleggen dan meanders in de Amazone. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "7c1d0193-e09b-42f3-b23f-dbd74ef32d6f",
+    "7919007c-3783-4504-ab08-b494feaa49ba"
+   ]
+  },
+  {
+   "id": "cf97656b-f6e8-41db-a51f-0806aa401434",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "question_number": 17,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "culturele diversiteit",
+    "inheemse bevolking",
+    "regenwoud",
+    "isolement",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waarom juist in het noordwesten van Brazilië veel verschillende talen konden ontstaan.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-vraag17.png",
+   "question_text": "Gebruik bron 11 en het kaartenkatern. In het noordwesten van Brazilië konden veel verschillende talen ontstaan. 2p 17 Leg uit dat juist daar veel verschillende talen konden ontstaan. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": [
+    "06927d01-c38d-4c27-bf05-27135f844c64",
+    "d6fc3264-07e8-4ad6-88e9-8903296e4ab9"
+   ]
+  },
+  {
+   "id": "5661dc46-3170-4100-b474-a901e0a17e39",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "question_number": 18,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "kolonialisme",
+    "taal",
+    "lingua franca",
+    "inheemse bevolking",
+    "culturele diffusie"
+   ],
+   "question_summary": "Een oorzaak geven waardoor het aantal talen in Brazilië in de koloniale periode eerst toenam en later afnam.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-vraag18.png",
+   "question_text": "In het begin van de koloniale periode nam het aantal talen in Brazilië toe. Later tijdens de koloniale periode nam het aantal talen juist af. 2p 18 Geef een oorzaak waardoor het aantal talen in Brazilië\n− in het begin van de koloniale periode toenam;\n− later tijdens de koloniale periode juist afnam.",
+   "context_block_ids": []
+  },
+  {
+   "id": "0069a4c1-a8f8-4fbd-b833-a2e2c105208b",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "question_number": 19,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "culturele diversiteit",
+    "identiteit",
+    "stippenkaart",
+    "kaartvorm"
+   ],
+   "question_summary": "Een sociaal-culturele reden geven waarom de kaart geen volledig beeld geeft en waarom een stippenkaart ongeschikt is.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-vraag19.png",
+   "question_text": "Gebruik bron 11. De kaart in bron 11 geeft geen volledig beeld over de culturele diversiteit in Brazilië. 2p 19 Geef\n− hiervoor een reden vanuit de sociaal-culturele dimensie;\n− een reden waarom deze stippenkaart geen geschikte kaartvorm is om de spreiding van talen weer te geven.",
+   "context_block_ids": [
+    "06927d01-c38d-4c27-bf05-27135f844c64"
+   ]
+  },
+  {
+   "id": "b6b493ab-d1f9-4593-843d-aa1f35caa0e9",
+   "exercise_id": "f80c9c9c-8a9e-4bb9-b20b-f4388d6b0849",
+   "question_number": 20,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "beeldvorming",
+    "stereotiep beeld",
+    "inheemse bevolking",
+    "toerisme",
+    "stelling beargumenteren"
+   ],
+   "question_summary": "Een argument voor en tegen de stelling geven dat de Pataxó in Paraty bijdragen aan betere beeldvorming.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-vraag20.png",
+   "question_text": "Gebruik bron 12. Stelling: de voorlichting en workshops die de Pataxó in Paraty geven, dragen bij aan een betere beeldvorming van inheemse bevolkingsgroepen in Brazilië. 2p 20 Geef een argument\n− voor deze stelling;\n− tegen deze stelling.",
+   "context_block_ids": [
+    "3135638f-7fd8-4364-b42c-ee4a7e070bd9"
+   ]
+  },
+  {
+   "id": "aa0d1bc0-48ff-4ce8-abdf-f82c5899043b",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "question_number": 21,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "cerrado",
+    "klimaten volgens Köppen",
+    "savanneklimaat",
+    "selva",
+    "caatinga"
+   ],
+   "question_summary": "De Köppen-klimaatletters van de cerrado en de namen van twee andere Braziliaanse landschappen geven.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-vraag21.png",
+   "question_text": "Gebruik bron 13 en het kaartenkatern. De cerrado heeft een savanne-achtige vegetatie, maar heeft ook kenmerken van andere landschappen. 2p 21 Geef\n− van de cerrado de letters van het klimaat volgens het klimaatsysteem van Köppen;\n− de Braziliaanse namen van de twee andere landschappen waarvan de cerrado ook kenmerken heeft.",
+   "context_block_ids": [
+    "169f1192-d70f-48fd-b018-a192a792cbc7",
+    "04c9038e-1814-45db-8c4b-f739b195158b"
+   ]
+  },
+  {
+   "id": "54ab1a2e-18f9-4003-9853-7268f8141e44",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "question_number": 22,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "cerrado",
+    "vegetatietypen",
+    "neerslag",
+    "reliëf",
+    "schaalniveau"
+   ],
+   "question_summary": "Aangeven waardoor de overgang van cerradão naar campo limpo op nationaal en op lager schaalniveau ontstaat.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-vraag22.png",
+   "question_text": "Gebruik de bronnen 13 tot en met 15. Op nationaal schaalniveau is de overgang van cerradão naar campo limpo in Brazilië zichtbaar van zuidwest naar noordoost. Ook op een lager schaalniveau is deze overgang te zien. 2p 22 Geef aan waardoor de overgang van cerradão naar campo limpo veroorzaakt wordt\n− op nationaal schaalniveau;\n− op een lager schaalniveau.",
+   "context_block_ids": [
+    "169f1192-d70f-48fd-b018-a192a792cbc7",
+    "86c0b276-3ee6-47bd-a507-06925c5e537a",
+    "14a8c55d-8705-425d-96df-611741128124"
+   ]
+  },
+  {
+   "id": "a54cdb1c-c177-4bcc-9bf5-c1235e04db94",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "question_number": 23,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "ITCZ",
+    "hogedrukgebied",
+    "droge tijd",
+    "klimaatdiagram lezen",
+    "redenering in stappen"
+   ],
+   "question_summary": "In drie stappen het ontstaan van de droge periode in Brasília beschrijven vanuit de ligging van de ITCZ.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-vraag23.png",
+   "question_text": "Gebruik bron 16 en het kaartenkatern. De Braziliaanse hoofdstad Brasília ligt in de cerrado en heeft een periode waarin weinig neerslag valt. 3p 23 Beschrijf in drie stappen het ontstaan van deze periode met weinig neerslag. Begin je beschrijving met de ligging van de ITCZ in deze periode.",
+   "context_block_ids": [
+    "bdd7310b-a4ff-4b65-9043-ac5f67898c9f",
+    "5c40e7ab-934e-44c2-8e18-8d7fb8048a93"
+   ]
+  },
+  {
+   "id": "f140dffa-ca1d-44c5-bff8-8ee8fa784ef7",
+   "exercise_id": "46a393cc-77e5-4deb-867f-ae20c44ca94e",
+   "question_number": 24,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "sojateelt",
+    "monocultuur",
+    "biodiversiteit",
+    "cerrado",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen welk effect de teelt van soja heeft op de biodiversiteit in de cerrado.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-vraag24.png",
+   "question_text": "De cerrado wordt steeds meer gebruikt voor de teelt van soja. 2p 24 Leg uit welk effect de teelt van soja op de biodiversiteit in de cerrado heeft. Je uitleg moet een oorzaak-gevolgrelatie bevatten.",
+   "context_block_ids": []
+  },
+  {
+   "id": "859ec956-8ab0-45c3-a6d2-3dc27e34122e",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "question_number": 25,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "vertragingstijd",
+    "piekafvoer",
+    "verstening",
+    "kanalisatie",
+    "ontbossing"
+   ],
+   "question_summary": "Twee voorbeelden geven van menselijk handelen dat de vertragingstijd verkort en de piekafvoer verhoogt.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-vraag25.png",
+   "question_text": "Menselijk handelen in stroomgebieden van rivieren heeft invloed op de vertragingstijd, het regiem en de afvoer van water. 2p 25 Geef twee voorbeelden van menselijk handelen in stroomgebieden die geleid hebben tot een kortere vertragingstijd, een onregelmatiger regiem en een verhoogde piekafvoer.",
+   "context_block_ids": []
+  },
+  {
+   "id": "56a7ae79-aa79-4d17-9a0b-7217628fda54",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "question_number": 26,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "hoogwatergeul",
+    "Ruimte voor de Rivier",
+    "wateroverlast",
+    "kaart lezen"
+   ],
+   "question_summary": "Twee redenen geven waarom het Reevediep juist ten zuiden van Kampen is aangelegd.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-vraag26.png",
+   "question_text": "Gebruik bron 17 en het kaartenkatern. De hoogwatergeul het Reevediep is aangelegd ten zuiden van Kampen. 2p 26 Geef twee redenen waarom het Reevediep juist ten zuiden van Kampen aangelegd is.",
+   "context_block_ids": [
+    "b0bfdc64-f89f-486c-873e-0dbf3ce9b9da",
+    "b2e9e3bd-f543-44dc-b031-13280af835dd"
+   ]
+  },
+  {
+   "id": "93010253-939b-4c5f-b7b8-91fd7994f7de",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "question_number": 27,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "integraal waterbeheer",
+    "hoogwatergeul",
+    "natuurontwikkeling",
+    "recreatie"
+   ],
+   "question_summary": "Met de bronnen aantonen dat de aanleg van het Reevediep een voorbeeld is van integraal waterbeheer.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-vraag27.png",
+   "question_text": "Gebruik de bronnen 17 en 18. De aanleg van het Reevediep is een voorbeeld van integraal waterbeheer. 1p 27 Toon met de bronnen aan waardoor het een voorbeeld is van integraal waterbeheer.",
+   "context_block_ids": [
+    "b0bfdc64-f89f-486c-873e-0dbf3ce9b9da",
+    "f349b9f2-4f40-4ea6-beea-7a3620e5683f"
+   ]
+  },
+  {
+   "id": "d76d2fd1-c56a-4307-a9da-7f790c7671a4",
+   "exercise_id": "640e66e3-f29f-45cc-9c5a-0a1ed5bf99df",
+   "question_number": 28,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "noordwesterstorm",
+    "opstuwing",
+    "hoge rivierafvoer",
+    "IJsselmeer",
+    "redenering in stappen"
+   ],
+   "question_summary": "In drie stappen beschrijven waardoor het Reevediep tijdens een noordwesterstorm in de winter volstroomde.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-vraag28.png",
+   "question_text": "Gebruik bron 17 en het kaartenkatern. In de winter van 2023 stroomde het Reevediep tijdens een noordwesterstorm voor het eerst vol met water. 3p 28 Beschrijf in drie stappen waardoor het Reevediep juist toen volstroomde met water.",
+   "context_block_ids": [
+    "b0bfdc64-f89f-486c-873e-0dbf3ce9b9da",
+    "b2e9e3bd-f543-44dc-b031-13280af835dd"
+   ]
+  },
+  {
+   "id": "6f158724-f672-41ce-8c98-c02cb6df4d44",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "question_number": 29,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "multiculturele wijk",
+    "arbeidsmigratie",
+    "havens",
+    "werkgelegenheid"
+   ],
+   "question_summary": "Aangeven waarom juist in Rotterdam een van de eerste multiculturele wijken ontstond.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-vraag29.png",
+   "question_text": "Gebruik bron 19. De Afrikaanderwijk was een van de eerste multiculturele wijken in Nederland. 1p 29 Geef aan waarom juist in Rotterdam een van de eerste multiculturele wijken ontstond.",
+   "context_block_ids": [
+    "01939b69-6107-4f37-b62f-cbd89cbe8b49"
+   ]
+  },
+  {
+   "id": "a79d4d82-24f0-4f55-9b8d-35150019365d",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "question_number": 30,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "stedelijke transformatie",
+    "ligging",
+    "woningkenmerken",
+    "oude haventerreinen"
+   ],
+   "question_summary": "Met de ligging en twee woningkenmerken aangeven waarom de Afrikaanderwijk geschikt is voor transformatie.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-vraag30.png",
+   "question_text": "Gebruik de bronnen 19 tot en met 23. In de Afrikaanderwijk vindt transformatie plaats. Gezien de ligging en de woningkenmerken is deze wijk geschikt voor transformatie. 3p 30 Geef aan waarom de Afrikaanderwijk geschikt is voor transformatie door in te gaan op\n− de ligging van de Afrikaanderwijk;\n− twee verschillende woningkenmerken.",
+   "context_block_ids": [
+    "01939b69-6107-4f37-b62f-cbd89cbe8b49",
+    "bef8c271-989b-490a-89c9-0fd643b04cd1",
+    "59b49915-30ea-4ba0-88a7-6358385595c9",
+    "2f3ef830-784a-401a-99c9-54b37120be89",
+    "ac067b68-ca28-4e4a-a107-d365200ef47d"
+   ]
+  },
+  {
+   "id": "35f0abe4-d4bc-46d5-9e9d-f8324778cacb",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "question_number": 31,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "grootstedelijke functies",
+    "gentrificatie",
+    "bestemmingsplan",
+    "belangen",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren waarom de beleidsvisie voor de zuidoever kan botsen met de belangen van de bewoners.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-vraag31.png",
+   "question_text": "Gebruik de bronnen 20 tot en met 23. De beleidsvisie van de gemeente Rotterdam om de zuidoever van de Maas een grootstedelijke functie te geven, kan botsen met de belangen van de bewoners van de Afrikaanderwijk. 2p 31 Beredeneer waarom deze beleidsvisie van de gemeente Rotterdam kan botsen met de belangen van de bewoners van de Afrikaanderwijk.",
+   "context_block_ids": [
+    "bef8c271-989b-490a-89c9-0fd643b04cd1",
+    "59b49915-30ea-4ba0-88a7-6358385595c9",
+    "2f3ef830-784a-401a-99c9-54b37120be89",
+    "ac067b68-ca28-4e4a-a107-d365200ef47d"
+   ]
+  },
+  {
+   "id": "a2cc5537-4e65-4c8a-b23c-e29a05297038",
+   "exercise_id": "3e7455ed-0dcf-4428-82d8-b7b42a2ab01d",
+   "question_number": 32,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "sociale veiligheid",
+    "sociale cohesie",
+    "openbare ruimte",
+    "stedelijke transformatie"
+   ],
+   "question_summary": "Een oorzaak geven waardoor de sociale veiligheid na de transformatie kan toenemen en kan afnemen.",
+   "question_image_url": "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-vraag32.png",
+   "question_text": "Gebruik de bronnen 22 en 23. De sociale veiligheid in een wijk wordt beïnvloed door de inrichting van de openbare ruimte en de sociale cohesie. 2p 32 Geef een oorzaak waardoor de sociale veiligheid na de transformatie van de Afrikaanderwijk\n− kan toenemen;\n− kan afnemen.",
+   "context_block_ids": [
+    "2f3ef830-784a-401a-99c9-54b37120be89",
+    "ac067b68-ca28-4e4a-a107-d365200ef47d"
+   ]
+  }
+ ]
+}
