@@ -1,0 +1,96 @@
+{
+  "source": "HAVO Aardrijkskunde 2022-II",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "Streaming en de muziekindustrie",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Verstedelijking in Afrika",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Marsonderzoek in Utah, Verenigde Staten",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Verenigde Staten"
+      ]
+    },
+    {
+      "title": "Vulkanisme in Oceanië",
+      "question_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek",
+        "Kaart 2: Aarde Klimaatgebieden / Zeestromen"
+      ]
+    },
+    {
+      "title": "Waterschaarste in de caatinga",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië",
+        "Kaart 2: Aarde Klimaat"
+      ]
+    },
+    {
+      "title": "Ongelijkheid in Brazilië door de tijd heen",
+      "question_numbers": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Het Honigcomplex in Nijmegen",
+      "question_numbers": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "Ruimte voor de Rivier, 25 jaar later",
+      "question_numbers": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "kaarten": []
+    }
+  ]
+}
