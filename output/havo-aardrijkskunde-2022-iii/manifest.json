@@ -1,0 +1,99 @@
+{
+  "source": "HAVO Aardrijkskunde 2022-III",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "Medicijnen uit India",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "De hoogste gebouwen ter wereld",
+      "question_numbers": [
+        5,
+        6,
+        7
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Oosten en Zuid-Azië"
+      ]
+    },
+    {
+      "title": "De Filipijnse vulkaan Mayon",
+      "question_numbers": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "kaarten": [
+        "Kaart 1: Zuidoost-Azië"
+      ]
+    },
+    {
+      "title": "Het bestrijden van landdegradatie in Sudan",
+      "question_numbers": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "kaarten": [
+        "Kaart 1: Afrika Bodemgebruik en natuurlijke hulpbronnen",
+        "Kaart 2: Aarde Klimaatgebieden / Zeestromen"
+      ]
+    },
+    {
+      "title": "Migratie in Brazilië",
+      "question_numbers": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "De cerrado en de selva",
+      "question_numbers": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Klimaatgebieden / Zeestromen"
+      ]
+    },
+    {
+      "title": "Stuwen in de Maas",
+      "question_numbers": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "kaarten": [
+        "Kaart 1: Zuid-Nederland"
+      ]
+    },
+    {
+      "title": "Inzoomen op Leiden",
+      "question_numbers": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Nederland"
+      ]
+    }
+  ]
+}
