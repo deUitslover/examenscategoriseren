@@ -1,0 +1,648 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "source": "HAVO Aardrijkskunde 2024-I",
+  "answers": [
+   {
+    "title": "De productieketen van sheaboter",
+    "question_number": 1,
+    "answer_text": "de tropische en de semi-aride (en aride) zone\nof\ntwee van de volgende vegetatietypen:\n– droge savanne\n– vochtige savanne\n– tropisch regenwoud",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de tropische en de semi-aride (en aride) zone of twee van de volgende vegetatietypen: droge savanne, vochtige savanne, tropisch regenwoud"
+     }
+    ],
+    "grading_note": "Het scorepunt alleen toekennen als beide landschapszones of beide vegetatietypen juist zijn.\nToelichting: Uit bron 2 is af te leiden dat het gebied waar de karitébomen groeien nagenoeg volledig in de tropische zone ligt. Kandidaten kunnen daardoor in verwarring zijn geraakt en daarom twee vegetatietypen in de tropische zone (zie kaart Aarde Landschap op pagina 12) genoemd hebben.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-productieketen-van-sheaboter-antw1.png"
+    ]
+   },
+   {
+    "title": "De productieketen van sheaboter",
+    "question_number": 2,
+    "answer_text": "• Uit de reden vanuit de demografische dimensie moet blijken dat de wereldbevolking groeit / dat er steeds meer mensen in de wereld zijn.\n• Juiste redenen vanuit de economische dimensie zijn:\n− De welvaart stijgt.\n− De afzetmarkt wordt groter.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de reden vanuit de demografische dimensie moet blijken dat de wereldbevolking groeit / dat er steeds meer mensen in de wereld zijn."
+     },
+     {
+      "points": 1,
+      "description": "Juiste reden vanuit de economische dimensie: De welvaart stijgt. / De afzetmarkt wordt groter."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-productieketen-van-sheaboter-antw2.png"
+    ]
+   },
+   {
+    "title": "De productieketen van sheaboter",
+    "question_number": 3,
+    "answer_text": "• Uit het antwoord moet blijken dat de grondstof van sheaboter wordt gewonnen in de periferie en dat de verwerking / consumptie (vooral) in het centrum of in de semi-periferie plaatsvindt.\n• Juiste maatregelen zijn:\n− De export van onbewerkte kariténoten verbieden / bemoeilijken.\n− De verwerking van kariténoten (in Afrikaanse landen) stimuleren.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de grondstof van sheaboter wordt gewonnen in de periferie en dat de verwerking / consumptie (vooral) in het centrum of in de semi-periferie plaatsvindt."
+     },
+     {
+      "points": 1,
+      "description": "Juiste maatregel: De export van onbewerkte kariténoten verbieden / bemoeilijken. / De verwerking van kariténoten (in Afrikaanse landen) stimuleren."
+     }
+    ],
+    "grading_note": "De eerste deelscore alleen toekennen als het antwoord ingaat op zowel de periferie als het centrum / semi-periferie.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-productieketen-van-sheaboter-antw3.png"
+    ]
+   },
+   {
+    "title": "De productieketen van sheaboter",
+    "question_number": 4,
+    "answer_text": "Een juiste redenering is:\n• Karitébomen staan ver uit elkaar / dragen pas na lange tijd noten,\n• zodat schaalvergroting in de productie van kariténoten lastig is / moeilijk aan de toenemende vraag naar sheaboter voldaan kan worden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Karitébomen staan ver uit elkaar / dragen pas na lange tijd noten,"
+     },
+     {
+      "points": 1,
+      "description": "zodat schaalvergroting in de productie van kariténoten lastig is / moeilijk aan de toenemende vraag naar sheaboter voldaan kan worden."
+     }
+    ],
+    "grading_note": "Een omgekeerde redenering die ingaat op de makkelijk te realiseren schaalvergroting in de productie van palmolie dient goedgekeurd te worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-productieketen-van-sheaboter-antw4.png"
+    ]
+   },
+   {
+    "title": "De blokkade van het Suezkanaal",
+    "question_number": 5,
+    "answer_text": "Uit de redenering moet blijken dat\n• de economie van Groot-Brittannië in die periode / in de koloniale periode sterk afhankelijk was van de industrie,\n• zodat de aanvoer van grondstoffen vanuit de koloniën / de afzet van Britse industrieproducten in de koloniën (rondom de Indische Oceaan) van groot belang was.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de redenering moet blijken dat de economie van Groot-Brittannië in die periode / in de koloniale periode sterk afhankelijk was van de industrie,"
+     },
+     {
+      "points": 1,
+      "description": "zodat de aanvoer van grondstoffen vanuit de koloniën / de afzet van Britse industrieproducten in de koloniën (rondom de Indische Oceaan) van groot belang was."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-blokkade-van-het-suezkanaal-antw5.png"
+    ]
+   },
+   {
+    "title": "De blokkade van het Suezkanaal",
+    "question_number": 6,
+    "answer_text": "• Uit het antwoord moet blijken dat door de aanleg van het Suezkanaal de scheepvaarroute tussen Azië en Europa korter is geworden (dan de scheepvaarroute om Afrika heen).\n• Uit het antwoord moet blijken dat containers eenvoudiger / sneller overgeladen kunnen worden van het ene op het andere transportmiddel (dan losse goederen).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat door de aanleg van het Suezkanaal de scheepvaarroute tussen Azië en Europa korter is geworden (dan de scheepvaarroute om Afrika heen)."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat containers eenvoudiger / sneller overgeladen kunnen worden van het ene op het andere transportmiddel (dan losse goederen)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-blokkade-van-het-suezkanaal-antw6.png"
+    ]
+   },
+   {
+    "title": "De blokkade van het Suezkanaal",
+    "question_number": 7,
+    "answer_text": "• Juiste doorgangen zijn:\n− Straat Malakka\n− Bab al Mandab / Golf van Aden / Rode Zee\n− Straat van Gibraltar\n− Het Kanaal\n• Panamakanaal",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste doorgang"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste doorgang"
+     },
+     {
+      "points": 1,
+      "description": "Panamakanaal"
+     }
+    ],
+    "grading_note": "Per juiste doorgang 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-blokkade-van-het-suezkanaal-antw7.png"
+    ]
+   },
+   {
+    "title": "De blokkade van het Suezkanaal",
+    "question_number": 8,
+    "answer_text": "Een juiste redenering is:\n• Door de blokkade van het Suezkanaal is gebleken dat internationale handelsroutes kwetsbaar zijn / dat de levering van producten in Europa in gevaar kan komen,\n• zodat westerse bedrijven hun (eerder geoutsourcete) productie weer in Europa gaan vestigen / besluiten hun productie niet te outsourcen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door de blokkade van het Suezkanaal is gebleken dat internationale handelsroutes kwetsbaar zijn / dat de levering van producten in Europa in gevaar kan komen,"
+     },
+     {
+      "points": 1,
+      "description": "zodat westerse bedrijven hun (eerder geoutsourcete) productie weer in Europa gaan vestigen / besluiten hun productie niet te outsourcen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-blokkade-van-het-suezkanaal-antw8.png"
+    ]
+   },
+   {
+    "title": "De fysische geografie van Midden-Amerika",
+    "question_number": 9,
+    "answer_text": "Havana c\nKralendijk d\nManagua a\nMexico-Stad b",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-fysische-geografie-van-midden-amerika-antw9.png"
+    ]
+   },
+   {
+    "title": "De fysische geografie van Midden-Amerika",
+    "question_number": 10,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de (vochtige) noordoostpassaat / wind uit het noordoosten in het noorden van de Dominicaanse Republiek wordt opgestuwd tegen de bergen, (oorzaak)\n• waardoor in het noorden van de Dominicaanse Republiek meer neerslag valt dan in het zuiden / het zuiden van de Dominicaanse Republiek in de regenschaduw ligt. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat de (vochtige) noordoostpassaat / wind uit het noordoosten in het noorden van de Dominicaanse Republiek wordt opgestuwd tegen de bergen, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor in het noorden van de Dominicaanse Republiek meer neerslag valt dan in het zuiden / het zuiden van de Dominicaanse Republiek in de regenschaduw ligt. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-fysische-geografie-van-midden-amerika-antw10.png"
+    ]
+   },
+   {
+    "title": "De fysische geografie van Midden-Amerika",
+    "question_number": 11,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• ten (noord)oosten van Saba de (Noord- en/of Zuid-)Amerikaanse plaat onder de Caribische plaat duikt,\n• waarbij door het smelten van de onderduikende plaat magmastromen omhoog komen,\n• en (strato)vulkanen / vulkanische eilanden ontstaan.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de beschrijving moet blijken dat ten (noord)oosten van Saba de (Noord- en/of Zuid-)Amerikaanse plaat onder de Caribische plaat duikt,"
+     },
+     {
+      "points": 1,
+      "description": "waarbij door het smelten van de onderduikende plaat magmastromen omhoog komen,"
+     },
+     {
+      "points": 1,
+      "description": "en (strato)vulkanen / vulkanische eilanden ontstaan."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-fysische-geografie-van-midden-amerika-antw11.png"
+    ]
+   },
+   {
+    "title": "De fysische geografie van Midden-Amerika",
+    "question_number": 12,
+    "answer_text": "• dwarsdoorsnede b\n• dwarsdoorsnede c",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "dwarsdoorsnede b"
+     },
+     {
+      "points": 1,
+      "description": "dwarsdoorsnede c"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-fysische-geografie-van-midden-amerika-antw12.png"
+    ]
+   },
+   {
+    "title": "De vorming van een atol",
+    "question_number": 13,
+    "answer_text": "• Uit het antwoord moet blijken dat de Genootschapseilanden door een hotspot / hotspotvulkanisme ontstaan zijn.\n• Mehetia",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de Genootschapseilanden door een hotspot / hotspotvulkanisme ontstaan zijn."
+     },
+     {
+      "points": 1,
+      "description": "Mehetia"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-vorming-van-een-atol-antw13.png"
+    ]
+   },
+   {
+    "title": "De vorming van een atol",
+    "question_number": 14,
+    "answer_text": "a: naam van gesteente: basalt; hoofdgroep van gesteente: stollingsgesteente\nb: naam van gesteente: (koraal of kalksteen); hoofdgroep van gesteente: sedimentgesteente",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste antwoord"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste antwoord"
+     },
+     {
+      "points": 1,
+      "description": "derde juiste antwoord"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-vorming-van-een-atol-antw14.png"
+    ]
+   },
+   {
+    "title": "De vorming van een atol",
+    "question_number": 15,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de temperatuur op de Genootschapseilanden hoog is en dat op de Genootschapseilanden veel neerslag valt, (oorzaak)\n• waardoor gesteenten vooral door chemische verwering worden afgebroken. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat de temperatuur op de Genootschapseilanden hoog is en dat op de Genootschapseilanden veel neerslag valt, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor gesteenten vooral door chemische verwering worden afgebroken. (gevolg)"
+     }
+    ],
+    "grading_note": "De eerste deelscore alleen toekennen als beide klimaatkenmerken juist zijn.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-vorming-van-een-atol-antw15.png"
+    ]
+   },
+   {
+    "title": "De vorming van een atol",
+    "question_number": 16,
+    "answer_text": "Juiste oorzaken zijn:\n− Het zeewater voor de westkust van Afrika en voor de westkust van Zuid-Amerika is te koud. / Voor de westkust van Afrika en voor de westkust van Zuid-Amerika liggen koude zeestromen.\n− De zee voor de westkust van Afrika en voor de westkust van Zuid-Amerika is te diep.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oorzaak"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oorzaak"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-vorming-van-een-atol-antw16.png"
+    ]
+   },
+   {
+    "title": "De Pantanal",
+    "question_number": 17,
+    "answer_text": "Uit de uitleg moet blijken dat\n• het deel van Brazilië waar de Pantanal is ontstaan een door bergen omgeven (of relatief laaggelegen) vlak gebied is, (oorzaak)\n• waardoor het water (in dat vlakke gebied / de Pantanal) blijft staan / niet makkelijk doorstroomt. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat het deel van Brazilië waar de Pantanal is ontstaan een door bergen omgeven (of relatief laaggelegen) vlak gebied is, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor het water (in dat vlakke gebied / de Pantanal) blijft staan / niet makkelijk doorstroomt. (gevolg)"
+     }
+    ],
+    "grading_note": "De eerste deelscore alleen toekennen als beide elementen (door bergen omgeven én vlak) worden genoemd.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-pantanal-antw17.png"
+    ]
+   },
+   {
+    "title": "De Pantanal",
+    "question_number": 18,
+    "answer_text": "• c / juni - augustus\n• Uit het antwoord moet blijken dat de Pantanal in die periode onder invloed staat van een hogedrukgebied / het lagedrukgebied (de ITCZ) naar het noorden verschoven is.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "c / juni - augustus"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de Pantanal in die periode onder invloed staat van een hogedrukgebied / het lagedrukgebied (de ITCZ) naar het noorden verschoven is."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-pantanal-antw18.png"
+    ]
+   },
+   {
+    "title": "De Pantanal",
+    "question_number": 19,
+    "answer_text": "land grabbing / landroof",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "land grabbing / landroof"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-pantanal-antw19.png"
+    ]
+   },
+   {
+    "title": "De Pantanal",
+    "question_number": 20,
+    "answer_text": "Een juiste uitleg is:\n• De oorspronkelijke (natuurlijke) vegetatie wordt vervangen door één bepaald gewas / een monocultuur, (oorzaak)\n• waardoor het leefgebied van allerlei soorten planten en dieren kleiner wordt / de biodiversiteit afneemt. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De oorspronkelijke (natuurlijke) vegetatie wordt vervangen door één bepaald gewas / een monocultuur, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor het leefgebied van allerlei soorten planten en dieren kleiner wordt / de biodiversiteit afneemt. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-pantanal-antw20.png"
+    ]
+   },
+   {
+    "title": "De Pantanal",
+    "question_number": 21,
+    "answer_text": "Een juiste uitleg voor een toenemende kans op overstromingen is:\n• De plantages rondom de Pantanal houden (in de natte periode) minder goed water vast (dan de oorspronkelijke begroeiing), (oorzaak)\n• waardoor water sneller / in één keer afstroomt naar de Pantanal (en de kans op overstromingen in de Pantanal toeneemt). (gevolg)\nof\nEen juiste uitleg voor een toenemende kans op bosbranden is:\n• Op de plantages rondom de Pantanal wordt (voor irrigatiedoeleinden) water vastgehouden / veel water gebruikt, (oorzaak)\n• waardoor minder water afstroomt naar de Pantanal / de Pantanal droger wordt (en de kans op bosbranden in de Pantanal toeneemt). (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De plantages rondom de Pantanal houden (in de natte periode) minder goed water vast (dan de oorspronkelijke begroeiing), (oorzaak) / Op de plantages rondom de Pantanal wordt (voor irrigatiedoeleinden) water vastgehouden / veel water gebruikt, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor water sneller / in één keer afstroomt naar de Pantanal (en de kans op overstromingen in de Pantanal toeneemt). (gevolg) / waardoor minder water afstroomt naar de Pantanal / de Pantanal droger wordt (en de kans op bosbranden in de Pantanal toeneemt). (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-de-pantanal-antw21.png"
+    ]
+   },
+   {
+    "title": "Bevolkingsgroei en verstedelijking in Brazil",
+    "question_number": 22,
+    "answer_text": "uitspraak 1: juist\nuitspraak 2: juist\nuitspraak 3: onjuist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-bevolkingsgroei-en-verstedelijking-in-brazil-antw22.png"
+    ]
+   },
+   {
+    "title": "Bevolkingsgroei en verstedelijking in Brazil",
+    "question_number": 23,
+    "answer_text": "De juiste oorzaken zijn:\n• In de deelstaat Roraima wonen weinig mensen (zodat zelfs een kleine absolute groei al tot een grote relatieve groei leidt).\n• De deelstaat Roraima heeft een relatief hoog geboortecijfer. / In de deelstaat Roraima worden relatief veel kinderen geboren.\n• De deelstaat Roraima heeft een positief migratiesaldo. / De deelstaat Roraima kent een grote toestroom van migranten / vluchtelingen (uit Venezuela).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In de deelstaat Roraima wonen weinig mensen (zodat zelfs een kleine absolute groei al tot een grote relatieve groei leidt)."
+     },
+     {
+      "points": 1,
+      "description": "De deelstaat Roraima heeft een relatief hoog geboortecijfer. / In de deelstaat Roraima worden relatief veel kinderen geboren."
+     },
+     {
+      "points": 1,
+      "description": "De deelstaat Roraima heeft een positief migratiesaldo. / De deelstaat Roraima kent een grote toestroom van migranten / vluchtelingen (uit Venezuela)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-bevolkingsgroei-en-verstedelijking-in-brazil-antw23.png"
+    ]
+   },
+   {
+    "title": "Bevolkingsgroei en verstedelijking in Brazil",
+    "question_number": 24,
+    "answer_text": "Uit de redenering moet blijken dat migranten die naar de steden trekken\n• jong / mensen in de reproductieve leeftijd zijn,\n• minder welvarend zijn,\n• zodat in de stad voorzieningen nodig zijn zoals goedkope woningen en/of scholen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de redenering moet blijken dat migranten die naar de steden trekken jong / mensen in de reproductieve leeftijd zijn,"
+     },
+     {
+      "points": 1,
+      "description": "minder welvarend zijn,"
+     },
+     {
+      "points": 1,
+      "description": "zodat in de stad voorzieningen nodig zijn zoals goedkope woningen en/of scholen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-bevolkingsgroei-en-verstedelijking-in-brazil-antw24.png"
+    ]
+   },
+   {
+    "title": "Bevolkingsgroei en verstedelijking in Brazil",
+    "question_number": 25,
+    "answer_text": "Uit het antwoord moet blijken dat de meeste kuststeden tegenwoordig een lagere bevolkingsgroei hebben dan de deelstaten waarin die steden liggen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de meeste kuststeden tegenwoordig een lagere bevolkingsgroei hebben dan de deelstaten waarin die steden liggen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-bevolkingsgroei-en-verstedelijking-in-brazil-antw25.png"
+    ]
+   },
+   {
+    "title": "Komt de Lelylijn naar Emmeloord?",
+    "question_number": 26,
+    "answer_text": "Uit het antwoord moet blijken dat de ouderdomsklassen in de legenda standaard voor 1900 beginnen, terwijl Emmeloord pas na 1942 ontstaan is.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de ouderdomsklassen in de legenda standaard voor 1900 beginnen, terwijl Emmeloord pas na 1942 ontstaan is."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-komt-de-lelylijn-naar-emmeloord-antw26.png"
+    ]
+   },
+   {
+    "title": "Komt de Lelylijn naar Emmeloord?",
+    "question_number": 27,
+    "answer_text": "Een juiste redenering is:\n• De Noordoostpolder had (na de inpoldering) vooral een agrarische (akkerbouw) functie,\n• zodat in de Noordoostpolder niet veel mensen kwamen wonen (die gebruik moesten maken van het openbaar vervoer).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De Noordoostpolder had (na de inpoldering) vooral een agrarische (akkerbouw) functie,"
+     },
+     {
+      "points": 1,
+      "description": "zodat in de Noordoostpolder niet veel mensen kwamen wonen (die gebruik moesten maken van het openbaar vervoer)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-komt-de-lelylijn-naar-emmeloord-antw27.png"
+    ]
+   },
+   {
+    "title": "Komt de Lelylijn naar Emmeloord?",
+    "question_number": 28,
+    "answer_text": "a 1\nb 3\nc 4\nd 2",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-komt-de-lelylijn-naar-emmeloord-antw28.png"
+    ]
+   },
+   {
+    "title": "Komt de Lelylijn naar Emmeloord?",
+    "question_number": 29,
+    "answer_text": "Juiste antwoorden zijn:\n• a: ontgroening / vergrijzing\n• b: (economische) ongelijkheid tussen Noord-Nederland en West-Nederland / de Randstad\n• c: De Lelylijn kan bijdragen aan economische ontwikkeling in Noord-Nederland / zorgt voor een betere verbinding tussen de Randstad en Noord-Nederland.\n• d: Als de Lelylijn wordt doorgetrokken naar Bremen / Hamburg / Duitsland kunnen treinen het vliegverkeer (en dus de uitstoot van broeikasgassen) terugdringen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "a: ontgroening / vergrijzing"
+     },
+     {
+      "points": 1,
+      "description": "b: (economische) ongelijkheid tussen Noord-Nederland en West-Nederland / de Randstad"
+     },
+     {
+      "points": 1,
+      "description": "c: De Lelylijn kan bijdragen aan economische ontwikkeling in Noord-Nederland / zorgt voor een betere verbinding tussen de Randstad en Noord-Nederland."
+     },
+     {
+      "points": 1,
+      "description": "d: Als de Lelylijn wordt doorgetrokken naar Bremen / Hamburg / Duitsland kunnen treinen het vliegverkeer (en dus de uitstoot van broeikasgassen) terugdringen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-komt-de-lelylijn-naar-emmeloord-antw29.png"
+    ]
+   },
+   {
+    "title": "Waterveiligheid in Nederland",
+    "question_number": 30,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• de waterstand van de zee bij springtij hoger is dan bij een normale vloed\n• en dat bij een (zware) noordwesterstorm zeewater voor de kust van Nederland opgestuwd wordt,\n• waardoor rivieren hun water niet goed kwijt kunnen op zee (en dat is juist bij een piekafvoer noodzakelijk).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de beschrijving moet blijken dat de waterstand van de zee bij springtij hoger is dan bij een normale vloed"
+     },
+     {
+      "points": 1,
+      "description": "en dat bij een (zware) noordwesterstorm zeewater voor de kust van Nederland opgestuwd wordt,"
+     },
+     {
+      "points": 1,
+      "description": "waardoor rivieren hun water niet goed kwijt kunnen op zee (en dat is juist bij een piekafvoer noodzakelijk)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-waterveiligheid-in-nederland-antw30.png"
+    ]
+   },
+   {
+    "title": "Waterveiligheid in Nederland",
+    "question_number": 31,
+    "answer_text": "Uit het antwoord moet blijken dat de dijk bij Nieuwerkerk aan den IJssel een groot laaggelegen (dijkring)gebied beschermde (waarin ook toen al veel mensen woonden).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de dijk bij Nieuwerkerk aan den IJssel een groot laaggelegen (dijkring)gebied beschermde (waarin ook toen al veel mensen woonden)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-waterveiligheid-in-nederland-antw31.png"
+    ]
+   },
+   {
+    "title": "Waterveiligheid in Nederland",
+    "question_number": 32,
+    "answer_text": "• Uit het antwoord moet blijken dat in 1995 sprake was van (bijna-) overstromingen in het rivierengebied / de dijken in het rivierengebied op doorbreken stonden / een grootschalige evacuatie in het rivierengebied noodzakelijk was.\n• Uit het antwoord moet blijken dat mensen zich bewuster werden van de overstromingsrisico’s in het rivierengebied (en niet alleen in het kustgebied) / na 1995 het overheidsprogramma Ruimte voor de Rivier gestart werd.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in 1995 sprake was van (bijna-) overstromingen in het rivierengebied / de dijken in het rivierengebied op doorbreken stonden / een grootschalige evacuatie in het rivierengebied noodzakelijk was."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat mensen zich bewuster werden van de overstromingsrisico’s in het rivierengebied (en niet alleen in het kustgebied) / na 1995 het overheidsprogramma Ruimte voor de Rivier gestart werd."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-waterveiligheid-in-nederland-antw32.png"
+    ]
+   },
+   {
+    "title": "Waterveiligheid in Nederland",
+    "question_number": 33,
+    "answer_text": "Uit de uitleg moet blijken dat\n• als in de bovenloop van een rivier een overstroming plaatsvindt water aan de rivier wordt onttrokken, (oorzaak)\n• waardoor in de benedenloop de piekafvoer / het debiet lager wordt (en de kans op een overstroming in de benedenloop dus lager wordt). (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat als in de bovenloop van een rivier een overstroming plaatsvindt water aan de rivier wordt onttrokken, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor in de benedenloop de piekafvoer / het debiet lager wordt (en de kans op een overstroming in de benedenloop dus lager wordt). (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2024-i-waterveiligheid-in-nederland-antw33.png"
+    ]
+   }
+  ]
+ }
+}
