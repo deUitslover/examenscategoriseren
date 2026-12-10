@@ -1,0 +1,617 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "source": "HAVO Aardrijkskunde 2025-II",
+  "answers": [
+   {
+    "title": "De demografie van China",
+    "question_number": 1,
+    "answer_text": "c - b - d - a",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "juiste volgorde: c - b - d - a"
+     }
+    ],
+    "grading_note": "Als door het weglaten van één foutief geplaatst nummer een verder complete en foutloze reeks ontstaat, 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-demografie-van-china-antw1.png"
+    ]
+   },
+   {
+    "title": "De demografie van China",
+    "question_number": 2,
+    "answer_text": "Voorbeelden van juiste oorzaken zijn:\n− Door het grote aantal Chinezen in de vruchtbare leeftijd werden er nog altijd veel kinderen geboren.\n− Door de jonge bevolkingsopbouw van de Chinese bevolking was het sterftecijfer laag.\n− De levensverwachting van de Chinese bevolking nam toe.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oorzaak"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oorzaak"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-demografie-van-china-antw2.png"
+    ]
+   },
+   {
+    "title": "De demografie van China",
+    "question_number": 3,
+    "answer_text": "kenmerk 1: Ningxia\nkenmerk 2: Qinghai\nkenmerk 3: Tibet",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "kenmerk 1: Ningxia, kenmerk 2: Qinghai, kenmerk 3: Tibet"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-demografie-van-china-antw3.png"
+    ]
+   },
+   {
+    "title": "De demografie van China",
+    "question_number": 4,
+    "answer_text": "• Uit het antwoord moet blijken dat regio midden veranderd is van een vertrekregio naar een vestigingsregio.\n• Uit het antwoord moet blijken dat in regio midden de economische activiteit / de werkgelegenheid toegenomen is.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat regio midden veranderd is van een vertrekregio naar een vestigingsregio."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in regio midden de economische activiteit / de werkgelegenheid toegenomen is."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-demografie-van-china-antw4.png"
+    ]
+   },
+   {
+    "title": "Pedego Electric Bikes",
+    "question_number": 5,
+    "answer_text": "• a = offshoring\n• b = internationale arbeidsverdeling\n• c = vrijhandel",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "a = offshoring"
+     },
+     {
+      "points": 1,
+      "description": "b = internationale arbeidsverdeling"
+     },
+     {
+      "points": 1,
+      "description": "c = vrijhandel"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-antw5.png"
+    ]
+   },
+   {
+    "title": "Pedego Electric Bikes",
+    "question_number": 6,
+    "answer_text": "Voorbeelden van juiste technologische ontwikkelingen zijn:\n− Ontwikkelingen in de transporttechnologie (zoals containerschepen en/of vliegtuigen) hebben ervoor gezorgd dat goederen / grondstoffen goedkoop over de hele wereld vervoerd kunnen worden.\n− Ontwikkelingen in de informatie- en communicatietechnologie (zoals mobiele telefonie / internet) hebben ervoor gezorgd dat mondiale communicatie makkelijker geworden is.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste ontwikkeling"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste ontwikkeling"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-antw6.png"
+    ]
+   },
+   {
+    "title": "Pedego Electric Bikes",
+    "question_number": 7,
+    "answer_text": "• Uit het antwoord moet blijken dat Nederland en Duitsland te maken hebben met een vergrijzende bevolking.\n• Voorbeelden van juiste economische oorzaken zijn:\n− De welvaart in Nederland en Duitsland (onder ouderen) is hoog.\n− De prijs van elektrische fietsen is (door concurrentie) gedaald.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat Nederland en Duitsland te maken hebben met een vergrijzende bevolking."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van juiste economische oorzaken zijn: De welvaart in Nederland en Duitsland (onder ouderen) is hoog. / De prijs van elektrische fietsen is (door concurrentie) gedaald."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-antw7.png"
+    ]
+   },
+   {
+    "title": "Pedego Electric Bikes",
+    "question_number": 8,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• Door het verhogen van de importbelasting worden (geïmporteerde) elektrische fietsen in de Verenigde Staten duurder / wordt het importeren van elektrische fietsen duurder,\n• zodat fietsfabrikanten / industriële bedrijven verleid en/of gedwongen worden om in de Verenigde Staten te gaan produceren.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door het verhogen van de importbelasting worden (geïmporteerde) elektrische fietsen in de Verenigde Staten duurder / wordt het importeren van elektrische fietsen duurder,"
+     },
+     {
+      "points": 1,
+      "description": "zodat fietsfabrikanten / industriële bedrijven verleid en/of gedwongen worden om in de Verenigde Staten te gaan produceren."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-pedego-electric-bikes-antw8.png"
+    ]
+   },
+   {
+    "title": "De Nyiragongo",
+    "question_number": 9,
+    "answer_text": "Een juiste beschrijving moet de volgende drie stappen bevatten:\n• Er vindt rek / een divergente plaatbeweging in de Afrikaanse plaat plaats.\n• Door rek / divergentie ontstaan (afschuivings)breuken.\n• Stukken van de aardkorst schuiven langs de (afschuivings)breuken naar beneden (en komen lager te liggen).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Er vindt rek / een divergente plaatbeweging in de Afrikaanse plaat plaats."
+     },
+     {
+      "points": 1,
+      "description": "Door rek / divergentie ontstaan (afschuivings)breuken."
+     },
+     {
+      "points": 1,
+      "description": "Stukken van de aardkorst schuiven langs de (afschuivings)breuken naar beneden (en komen lager te liggen)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-nyiragongo-antw9.png"
+    ]
+   },
+   {
+    "title": "De Nyiragongo",
+    "question_number": 10,
+    "answer_text": "Voorbeelden van juiste kenmerken zijn:\n− De lava is zeer vloeibaar / heeft een lage viscositeit.\n− De lava ontgast makkelijk.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "juist kenmerk: De lava is zeer vloeibaar / heeft een lage viscositeit. / De lava ontgast makkelijk."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-nyiragongo-antw10.png"
+    ]
+   },
+   {
+    "title": "De Nyiragongo",
+    "question_number": 11,
+    "answer_text": "Een voorbeeld van een juiste uitleg is:\n• Het lavameer is niet afgedekt door gesteentelagen / staat in open verbinding met de lucht, (oorzaak)\n• waardoor geen druk opgebouwd wordt in de magmakamer (en er dus geen aardbevingen ontstaan). (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Het lavameer is niet afgedekt door gesteentelagen / staat in open verbinding met de lucht, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor geen druk opgebouwd wordt in de magmakamer (en er dus geen aardbevingen ontstaan). (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-nyiragongo-antw11.png"
+    ]
+   },
+   {
+    "title": "De Nyiragongo",
+    "question_number": 12,
+    "answer_text": "Uit het antwoord moet blijken dat\n• in het gebied waar de Nyiragongo ligt een zuidoostpassaat overheerst, (oorzaak)\n• waardoor de giftige gassen en dampen van de (ten zuiden van de Nyiragongo gelegen) stad Goma vandaan worden geblazen. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in het gebied waar de Nyiragongo ligt een zuidoostpassaat overheerst, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de giftige gassen en dampen van de (ten zuiden van de Nyiragongo gelegen) stad Goma vandaan worden geblazen. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-nyiragongo-antw12.png"
+    ]
+   },
+   {
+    "title": "Monument Valley",
+    "question_number": 13,
+    "answer_text": "• sedimentgesteente\n• Uit het antwoord moet blijken dat zand wordt samengedrukt tot zandsteen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "sedimentgesteente"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat zand wordt samengedrukt tot zandsteen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-monument-valley-antw13.png"
+    ]
+   },
+   {
+    "title": "Monument Valley",
+    "question_number": 14,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de gesteentelagen in Monument Valley niet allemaal even hard zijn, (oorzaak)\n• waardoor de gesteentelagen niet allemaal even snel / niet op dezelfde manier verweren. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de gesteentelagen in Monument Valley niet allemaal even hard zijn, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de gesteentelagen niet allemaal even snel / niet op dezelfde manier verweren. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-monument-valley-antw14.png"
+    ]
+   },
+   {
+    "title": "Monument Valley",
+    "question_number": 15,
+    "answer_text": "• Monument Valley ligt in de (semi-aride en) aride zone / steppe / woestijn en halfwoestijn.\n• Een voorbeeld van een juiste oorzaak is: in de (semi-aride en) aride zone is geen / nauwelijks vegetatie (die verweringsmateriaal vasthoudt).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Monument Valley ligt in de (semi-aride en) aride zone / steppe / woestijn en halfwoestijn."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juiste oorzaak is: in de (semi-aride en) aride zone is geen / nauwelijks vegetatie (die verweringsmateriaal vasthoudt)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-monument-valley-antw15.png"
+    ]
+   },
+   {
+    "title": "Monument Valley",
+    "question_number": 16,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de meanders in de San Juan in (hard) gesteente uitgesleten zijn en de meanders in de Amazone in sediment, (oorzaak)\n• waardoor erosie (van buitenbochten) in de San Juan langzamer gaat dan in de Amazone. (gevolg)\nof\nUit de uitleg moet blijken dat\n• het debiet en/of de stroomsnelheid van de San Juan lager is dan het debiet van de Amazone, (oorzaak)\n• waardoor erosie (van buitenbochten) in de San Juan langzamer gaat dan in de Amazone. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de meanders in de San Juan in (hard) gesteente uitgesleten zijn en de meanders in de Amazone in sediment, (oorzaak) — of: het debiet en/of de stroomsnelheid van de San Juan lager is dan het debiet van de Amazone, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor erosie (van buitenbochten) in de San Juan langzamer gaat dan in de Amazone. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-monument-valley-antw16.png"
+    ]
+   },
+   {
+    "title": "Inheemse talen in Brazilië",
+    "question_number": 17,
+    "answer_text": "Een voorbeeld van een juiste uitleg is:\n• Het noordwesten van Brazilië bestaat uit ondoordringbaar / moeilijk begaanbaar (regen)woud, (oorzaak)\n• waardoor inheemse bevolkingsgroepen onderling geen / weinig contact hadden (en er veel verschillende talen ontstonden). (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Het noordwesten van Brazilië bestaat uit ondoordringbaar / moeilijk begaanbaar (regen)woud, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor inheemse bevolkingsgroepen onderling geen / weinig contact hadden (en er veel verschillende talen ontstonden). (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-antw17.png"
+    ]
+   },
+   {
+    "title": "Inheemse talen in Brazilië",
+    "question_number": 18,
+    "answer_text": "• Uit het antwoord moet blijken dat in het begin de koloniale periode Europese talen / het Portugees / Afrikaanse talen in Brazilië werden geïntroduceerd.\n• Voorbeelden van juiste antwoorden zijn:\n− Tijdens de koloniale periode werd Portugees de lingua franca / werd het spreken van inheemse talen door de Portugezen onderdrukt.\n− Tijdens de koloniale periode stierven verschillende inheemse bevolkingsgroepen (met hun taal) door (Europese) ziekten uit.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in het begin de koloniale periode Europese talen / het Portugees / Afrikaanse talen in Brazilië werden geïntroduceerd."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van juiste antwoorden zijn: Tijdens de koloniale periode werd Portugees de lingua franca / werd het spreken van inheemse talen door de Portugezen onderdrukt. / Tijdens de koloniale periode stierven verschillende inheemse bevolkingsgroepen (met hun taal) door (Europese) ziekten uit."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-antw18.png"
+    ]
+   },
+   {
+    "title": "Inheemse talen in Brazilië",
+    "question_number": 19,
+    "answer_text": "• Uit het antwoord moet blijken dat mensen / bevolkingsgroepen zich op basis van andere culturele aspecten dan taal (zoals religie) kunnen / willen identificeren met een bepaalde bevolkingsgroep.\n• Voorbeelden van juiste redenen zijn:\n− Deze stippenkaart geeft geen gegevens over het aantal mensen dat een inheemse taal spreekt / geeft alleen de spreiding van een taal aan.\n− De kaart gaat over taalfamilies en niet over het aantal (niet-inheemse) talen dat in Brazilië wordt gesproken.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat mensen / bevolkingsgroepen zich op basis van andere culturele aspecten dan taal (zoals religie) kunnen / willen identificeren met een bepaalde bevolkingsgroep."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van juiste redenen zijn: Deze stippenkaart geeft geen gegevens over het aantal mensen dat een inheemse taal spreekt / geeft alleen de spreiding van een taal aan. / De kaart gaat over taalfamilies en niet over het aantal (niet-inheemse) talen dat in Brazilië wordt gesproken."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-antw19.png"
+    ]
+   },
+   {
+    "title": "Inheemse talen in Brazilië",
+    "question_number": 20,
+    "answer_text": "• Een voorbeeld van een juist argument voor de stelling is: door toeristen / schoolkinderen te leren over traditionele gebruiken neemt de kennis over de Pataxó toe.\n• Voorbeelden van juiste argumenten tegen de stelling zijn:\n− Het openstellen van de gemeenschap kan worden gezien als een (goedkope) manier om met stereotypen geld te verdienen / een ‘pretparkervaring’.\n− De Pataxó-gemeenschap is slechts één van de vele inheemse bevolkingsgroepen (met eigen gebruiken en gewoonten). / De Pataxó-gemeenschap is relatief klein.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist argument voor de stelling is: door toeristen / schoolkinderen te leren over traditionele gebruiken neemt de kennis over de Pataxó toe."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van juiste argumenten tegen de stelling zijn: Het openstellen van de gemeenschap kan worden gezien als een (goedkope) manier om met stereotypen geld te verdienen / een ‘pretparkervaring’. / De Pataxó-gemeenschap is slechts één van de vele inheemse bevolkingsgroepen (met eigen gebruiken en gewoonten). / De Pataxó-gemeenschap is relatief klein."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-inheemse-talen-in-brazilie-antw20.png"
+    ]
+   },
+   {
+    "title": "De cerrado, de Braziliaanse savanne",
+    "question_number": 21,
+    "answer_text": "• Aw\n• selva en caatinga",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Aw"
+     },
+     {
+      "points": 1,
+      "description": "selva en caatinga"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-antw21.png"
+    ]
+   },
+   {
+    "title": "De cerrado, de Braziliaanse savanne",
+    "question_number": 22,
+    "answer_text": "• Uit het antwoord moet blijken dat de overgang van cerradão naar campo limpo op nationaal schaalniveau wordt bepaald door de hoeveelheid neerslag.\n• Juiste antwoorden op een lager schaalniveau zijn:\n− de aanwezigheid van rivieren\n− verschillen in hoogteligging / reliëf",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de overgang van cerradão naar campo limpo op nationaal schaalniveau wordt bepaald door de hoeveelheid neerslag."
+     },
+     {
+      "points": 1,
+      "description": "Juiste antwoorden op een lager schaalniveau zijn: de aanwezigheid van rivieren / verschillen in hoogteligging / reliëf"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-antw22.png"
+    ]
+   },
+   {
+    "title": "De cerrado, de Braziliaanse savanne",
+    "question_number": 23,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• de ITCZ in deze periode ten noorden van de evenaar / in het noorden van Brazilië ligt,\n• waardoor de cerrado onder invloed komt te staan van een hogedrukgebied / van dalende luchtstromen (waarin de lucht opwarmt)\n• en dat in opwarmende lucht wolken oplossen / dat opwarmende lucht meer waterdamp kan bevatten.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de ITCZ in deze periode ten noorden van de evenaar / in het noorden van Brazilië ligt,"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de cerrado onder invloed komt te staan van een hogedrukgebied / van dalende luchtstromen (waarin de lucht opwarmt)"
+     },
+     {
+      "points": 1,
+      "description": "en dat in opwarmende lucht wolken oplossen / dat opwarmende lucht meer waterdamp kan bevatten."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-antw23.png"
+    ]
+   },
+   {
+    "title": "De cerrado, de Braziliaanse savanne",
+    "question_number": 24,
+    "answer_text": "Een voorbeeld van een juiste uitleg is:\n• Voor de teelt van soja wordt de oorspronkelijke vegetatie verwijderd om plaats te maken voor één type gewas / eentonige vegetatie, (oorzaak)\n• waardoor de soortenrijkdom / variatie in het landschap / biodiversiteit zal afnemen. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Voor de teelt van soja wordt de oorspronkelijke vegetatie verwijderd om plaats te maken voor één type gewas / eentonige vegetatie, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de soortenrijkdom / variatie in het landschap / biodiversiteit zal afnemen. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-cerrado-de-braziliaanse-savanne-antw24.png"
+    ]
+   },
+   {
+    "title": "Het Reevediep bij Kampen",
+    "question_number": 25,
+    "answer_text": "Juiste voorbeelden zijn:\n− verstening\n− ontbossing\n− kanalisatie\n− ontwatering",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juist voorbeeld"
+     },
+     {
+      "points": 1,
+      "description": "tweede juist voorbeeld"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-antw25.png"
+    ]
+   },
+   {
+    "title": "Het Reevediep bij Kampen",
+    "question_number": 26,
+    "answer_text": "Voorbeelden van juiste redenen zijn:\n− Door een hoogwatergeul ten zuiden van Kampen aan te leggen, zal Kampen minder gevoelig zijn voor wateroverlast van de IJssel / wordt het (overtollig) water al afgevoerd voordat het Kampen bereikt.\n− Ten zuiden van Kampen wonen relatief weinig mensen / is relatief weinig bebouwing.\n− Het is de kortst mogelijke route om (snel) water te kunnen afvoeren naar het Vossemeer / IJsselmeer.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-antw26.png"
+    ]
+   },
+   {
+    "title": "Het Reevediep bij Kampen",
+    "question_number": 27,
+    "answer_text": "Voorbeelden van juiste antwoorden zijn:\n− Het afvoeren van (overtollig) water wordt gecombineerd met het vasthouden van water in de uiterwaarden.\n− De meanders / zijgeulen in het Reevediep zorgen niet alleen voor een langere vertragingstijd / verlaagde piekafvoer, maar dragen ook bij aan een waardevoller landschap / aan hogere natuurwaarden.\n− De aanleg van het Reevediep zorgt niet alleen voor een langere vertragingstijd / verlaagde piekafvoer, maar draagt ook bij aan recreatiemogelijkheden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "juist antwoord (twee elementen van integraal waterbeheer)"
+     }
+    ],
+    "grading_note": "Alleen wanneer een antwoord twee elementen van integraal waterbeheer bevat 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-antw27.png"
+    ]
+   },
+   {
+    "title": "Het Reevediep bij Kampen",
+    "question_number": 28,
+    "answer_text": "Een juiste beschrijving bevat de volgende drie stappen:\n• In de winterperiode voert de IJssel veel water af.\n• Tijdens een noordwesterstorm werd water tegen de oostelijke oever van het IJsselmeer/Vossemeer/Ketelmeer / in de monding van de IJssel opgestuwd.\n• De combinatie van deze twee natuurlijke omstandigheden zorgt ervoor dat de waterstand van de IJssel en/of het IJsselmeer/Vossemeer/Ketelmeer extra hoog wordt (waardoor de hoogwatergeul / het Reevediep overtollig water opvangt / afvoert).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In de winterperiode voert de IJssel veel water af."
+     },
+     {
+      "points": 1,
+      "description": "Tijdens een noordwesterstorm werd water tegen de oostelijke oever van het IJsselmeer/Vossemeer/Ketelmeer / in de monding van de IJssel opgestuwd."
+     },
+     {
+      "points": 1,
+      "description": "De combinatie van deze twee natuurlijke omstandigheden zorgt ervoor dat de waterstand van de IJssel en/of het IJsselmeer/Vossemeer/Ketelmeer extra hoog wordt (waardoor de hoogwatergeul / het Reevediep overtollig water opvangt / afvoert)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-het-reevediep-bij-kampen-antw28.png"
+    ]
+   },
+   {
+    "title": "De Afrikaanderwijk in Rotterdam",
+    "question_number": 29,
+    "answer_text": "Uit het antwoord moet blijken dat er toen veel werkgelegenheid in de havens was waarvoor arbeidsmigranten werden geworven.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat er toen veel werkgelegenheid in de havens was waarvoor arbeidsmigranten werden geworven."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-antw29.png"
+    ]
+   },
+   {
+    "title": "De Afrikaanderwijk in Rotterdam",
+    "question_number": 30,
+    "answer_text": "• Juiste voorbeelden van liggingskenmerken zijn:\n− De Afrikaanderwijk ligt nabij het centrum van Rotterdam / de Kop van Zuid.\n− De Afrikaanderwijk ligt in een gebied met oude havens / industrieterreinen.\n• Juiste voorbeelden van woningkenmerken zijn:\n− De panden in de Afrikaanderwijk zijn vooroorlogse (arbeiders)woningen / voldoen niet meer aan de huidige woonstandaard. (naar ouderdom)\n− De panden in de Afrikaanderwijk worden voornamelijk verhuurd / zijn niet van de bewoners zelf (waardoor bewoners sneller wisselen). (naar eigendom)\n− De panden in de Afrikaanderwijk zijn portiekwoningen / kleine appartementen. (naar woningtype)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "juist liggingskenmerk: De Afrikaanderwijk ligt nabij het centrum van Rotterdam / de Kop van Zuid. / De Afrikaanderwijk ligt in een gebied met oude havens / industrieterreinen."
+     },
+     {
+      "points": 1,
+      "description": "eerste juist woningkenmerk"
+     },
+     {
+      "points": 1,
+      "description": "tweede juist woningkenmerk"
+     }
+    ],
+    "grading_note": "Per juist omschreven woningkenmerk 1 scorepunt toekennen.\nHet woningkenmerk hoeft niet expliciet genoemd te worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-antw30.png"
+    ]
+   },
+   {
+    "title": "De Afrikaanderwijk in Rotterdam",
+    "question_number": 31,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• De transformatie van de zuidoever van de Maas leidt tot een verandering in de woningvoorraad in de Afrikaanderwijk,\n• zodat de bewoners gedwongen worden te verhuizen / niet meer (financieel) in de gelegenheid zijn om terug te keren naar de wijk.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De transformatie van de zuidoever van de Maas leidt tot een verandering in de woningvoorraad in de Afrikaanderwijk,"
+     },
+     {
+      "points": 1,
+      "description": "zodat de bewoners gedwongen worden te verhuizen / niet meer (financieel) in de gelegenheid zijn om terug te keren naar de wijk."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-antw31.png"
+    ]
+   },
+   {
+    "title": "De Afrikaanderwijk in Rotterdam",
+    "question_number": 32,
+    "answer_text": "• Een voorbeeld van een juiste oorzaak waardoor de sociale veiligheid kan toenemen, is: de appartementencomplexen zijn rondom een gezamenlijke binnentuin gebouwd.\n• Voorbeelden van juiste oorzaken waardoor de sociale veiligheid kan afnemen, zijn:\n− De oorspronkelijke sociale netwerken in de wijk worden uit elkaar gehaald door het gedwongen vertrek van de huidige bewoners.\n− Het zijn allemaal nieuwe bewoners die elkaar (nog) niet kennen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juiste oorzaak waardoor de sociale veiligheid kan toenemen, is: de appartementencomplexen zijn rondom een gezamenlijke binnentuin gebouwd."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van juiste oorzaken waardoor de sociale veiligheid kan afnemen, zijn: De oorspronkelijke sociale netwerken in de wijk worden uit elkaar gehaald door het gedwongen vertrek van de huidige bewoners. / Het zijn allemaal nieuwe bewoners die elkaar (nog) niet kennen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2025-ii-de-afrikaanderwijk-in-rotterdam-antw32.png"
+    ]
+   }
+  ]
+ }
+}
