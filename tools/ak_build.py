@@ -71,7 +71,7 @@ BIJ_RE = re.compile(r"^Bij deze opgave (hoort|horen)", re.I)
 # 2026 layout (VWO-AK-26-I-O.pdf): opgave heading "Opgave 2 − Het leefgebied van
 # de Sami" (11.6pt TrebuchetMS-Bold) and a domain bar ("Wereld en Aarde") above it.
 OPGAVE_RE = re.compile(r"^Opgave\s+\d+\s*[‐‑‒–—−-]\s*(.+)$")
-_DOM = r"(Wereld|Aarde|Gebieden|Leefomgeving)"
+_DOM = r"(Wereld|Aarde|Gebieden|Brazilië|Leefomgeving)"  # Brazilië: HAVO 2026
 DOMAIN_RE = re.compile(rf"^{_DOM}(\s+en\s+{_DOM})?$")
 END_RE = re.compile(r"Noteer alleen (de nummers|letters en cijfers|de letters?)[^.]*\.\s*$", re.I)
 TAIL_RE = re.compile(r"^(Let op|Gebruik ongeveer|Noteer|Gebruik maximaal)", re.I)

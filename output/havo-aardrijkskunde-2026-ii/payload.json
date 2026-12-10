@@ -1,0 +1,1090 @@
+{
+ "exercises": [
+  {
+   "id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Chili, Filipijnen en Spanje",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De geografie van steenkool",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Mawson Peak op Heard Island",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "De Namib-woestijn in het zuiden van Afrika",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "ad243380-ef96-4842-88d6-47100e433655",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Brasília, de hoofdstad van Brazilië",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Mangroven in Brazilië",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Waterbeheer in het Geuldal",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  },
+  {
+   "id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "subject_name": "Aardrijkskunde",
+   "level": "HAVO",
+   "title": "Winkelstad Alkmaar",
+   "source": "HAVO Aardrijkskunde 2026-II"
+  }
+ ],
+ "context_blocks": [
+  {
+   "id": "065879a2-4596-45af-82a0-edc6206bd4b5",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "label": "bron 1: Chili en Filipijnen, oud-koloniën van Spanje",
+   "image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-bron1.png",
+   "text_content": "bron 1\nChili en Filipijnen, oud-koloniën van Spanje\nDe kolonisatie van Chili door Spanje begon in 1540. In 1810 verklaarde Chili zich onafhankelijk en brak de onafhankelijkheidsoorlog uit. Spanje wist het land te heroveren, maar in 1817 werd Chili definitief onafhankelijk van Spanje. Filipijnen werd in 1543 gekoloniseerd door de Spanjaarden. De eilandengroep kreeg een andere naam en werd vernoemd naar de toenmalige Spaanse kroonprins: Filips II. Ruim 300 jaar was het land een Spaanse kolonie. Vanaf 1898 kwam Filipijnen in Amerikaanse handen. In 1946 werd Filipijnen onafhankelijk.\nMaximale uitbreiding van het Spaanse koloniale rijk (17e eeuw)\nWereldkaart 'Maximale uitbreiding van het Spaanse koloniale rijk (17e eeuw)' met in oranje Spanje, Midden-Amerika en het westen en zuiden van Zuid-Amerika, delen van Noord-Afrika en Europa, en Filipijnen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "54cb10d5-7894-4a3c-8792-acbba973a245",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "label": "bron 2: gegevens van Chili, Filipijnen en Spanje, 2024",
+   "image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-bron2.png",
+   "text_content": "bron 2\nGegevens van Chili, Filipijnen en Spanje, 2024\nChili Filipijnen Spanje\naantal inwoners 19.764.800 115.844.000 48.347.900\nbbp per inwoner $ 17.067 $ 3.804 $ 33.509\nsamenstelling van de landbouw: 6,3% landbouw: 23,7% landbouw: 3,8% beroepsbevolking industrie: 22,8% industrie: 18,9% industrie: 20,1%\ndiensten: 70,9% diensten: 57,4% diensten: 76,1%\nverstedelijkingsgraad 88% 48,3% 81,6%\nofficiële landstaal Spaans Filipijns, Engels Spaans\nreligie christelijk: 88,1% christelijk: 90,6% christelijk: 86,7%\nmoslim: 5,5% moslim: 2,8%\nanalfabetisme 3% 3,7% 1,4% (15 jr. en ouder)",
+   "block_type": "inline"
+  },
+  {
+   "id": "8c92e13d-424b-495b-a6ed-36c5ad55219a",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "label": "bron 3: bevolkingsdiagrammen van Chili, Filipijnen en Spanje, 2024",
+   "image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-bron3.png",
+   "text_content": "bron 3\nBevolkingsdiagrammen van Chili, Filipijnen en Spanje, 2024\nChili Filipijnen Spanje\nDrie bevolkingspiramides (mannen en vrouwen, % per leeftijdsgroep van 5 jaar, 0-4 tot 100+). Chili: smalle basis, breedst rond 30-39 jaar. Filipijnen: brede basis die naar boven toe smaller wordt. Spanje: smalle basis, breedst rond 40-54 jaar.",
+   "block_type": "inline"
+  },
+  {
+   "id": "3150edf1-f414-45e2-ac5b-347604a4be1f",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "label": "bron 4: de geschiedenis van steenkoolgebruik",
+   "image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-bron4.png",
+   "text_content": "bron 4\nDe geschiedenis van steenkoolgebruik\nSteenkool is een gesteente dat honderden miljoenen jaren geleden is ontstaan. Delen van de aarde waren in die periode bedekt met uitgestrekte tropische moerassen, waarin dikke veenlagen ontstonden. Afzettingen van zand en klei bedekten het veen, waardoor de veenlagen werden omgezet in steenkool. Steenkool wordt al sinds de oudheid gebruikt als fossiele brandstof. Maar vanaf 1750 namen de winning en het gebruik van steenkool toe. Met steenkool werden stoommachines en staalfabrieken aangedreven. Vanaf 1880 begon het gebruik van steenkool te veranderen. Stoommachines werden geleidelijk vervangen door verbrandingsmotoren die draaiden op aardolieproducten. Tegelijkertijd werd steeds meer steenkool verstookt voor de opwekking van elektriciteit. Sindsdien is de mondiale productie van steenkool alleen maar toegenomen. Tegenwoordig wordt ongeveer 70% van alle gewonnen steenkool in de wereld gebruikt voor de elektriciteitsproductie. Er zijn wel grote verschillen tussen landen. In 2024 werd in de Verenigde Staten 17% van alle elektriciteit opgewekt met steenkool, in China was dat 60% en in India 68%.",
+   "block_type": "inline"
+  },
+  {
+   "id": "ef8b6e65-01bb-4214-a621-c30103e7af9a",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "label": "bron 5: top 10 steenkool-producerende landen (in miljoen ton)",
+   "image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-bron5.png",
+   "text_content": "bron 5\nTop 10 steenkool-producerende landen (in miljoen ton)\npositie in 2024 land 2022 2024\n1 China 4.559 4.710\n2 India 911 1.011\n3 Indonesië 687 775\n4 Verenigde Staten 539 526\n5 Australië 440 456\n6 Rusland 439 433\n7 Zuid-Afrika 230 229\n8 Kazachstan 118 116\n9 Duitsland 131 102\n10 Polen 108 89",
+   "block_type": "inline"
+  },
+  {
+   "id": "d59ba382-7c03-4743-aba9-590d982e1e68",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "label": "bron 6: belangrijkste handelsstromen van steenkool in miljoen ton (2022)",
+   "image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-bron6.png",
+   "text_content": "bron 6\nBelangrijkste handelsstromen van steenkool in miljoen ton (2022)\nKaart met pijlen van de belangrijkste handelsstromen van steenkool (miljoen ton, 2022). Grote exporteurs: Indonesië (465), Australië (344), Rusland (223), Verenigde Staten (77), Zuid-Afrika (67), Colombia (54), Canada (28) en Mongolië (14). Belangrijke bestemmingen zijn China, India, Japan, Zuid-Korea, de ASEAN-landen en Europa; Australië exporteert vooral naar Oost-Azië en de ASEAN-landen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d7747a7d-a434-421b-9c65-cc7e8538f2e2",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "label": "bron 7: vulkanisme op Heard Island",
+   "image_url": "aardrijkskunde-havo-2026-ii-mawson-peak-op-heard-island-bron7.png",
+   "text_content": "bron 7\nVulkanisme op Heard Island\nOp ongeveer 1.700 kilometer ten noorden van Antarctica ligt het onbewoonde Heard Island. Het eiland maakt deel uit van de Kerguelenrug. Op Heard Island ligt een 2.745 meter hoge vulkaan: Mawson Peak. Sinds 2012 is Mawson Peak regelmatig actief. Op 5 januari 2022 strekte een lavastroom zich enkele kilometers uit langs de zuidwestflank van de berg. De uitbarsting bestond uit relatief langzaam bewegende lavastromen met weinig of geen explosies.\nLigging Heard Island\nKaart 'Ligging Heard Island' van de oceaanbodem in het zuiden van de Indische Oceaan met de Kerguelen-eilanden, Heard Island, de Kerguelenrug, de Zuidoost-Indische rug en het Zuid-Indisch Bekken, en een globe met de ligging van het kaartfragment tussen Afrika, Australië en Antarctica.",
+   "block_type": "inline"
+  },
+  {
+   "id": "182bb652-b29a-40b8-9268-489613b60c19",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "label": "bron 8: Heard Island met de vulkaan Mawson Peak op de achtergrond",
+   "image_url": "aardrijkskunde-havo-2026-ii-mawson-peak-op-heard-island-bron8.png",
+   "text_content": "bron 8\nHeard Island met de vulkaan Mawson Peak op de achtergrond\nFoto van de besneeuwde, brede vulkaan Mawson Peak met gletsjers, met op de voorgrond pinguïns aan de kust.",
+   "block_type": "inline"
+  },
+  {
+   "id": "db397374-028c-47d0-9484-a08ab18e3fc2",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "label": "Kaart 1: Aarde Platentektoniek",
+   "image_url": "aardrijkskunde-havo-2026-ii-kaart-aarde-platentektoniek.webp",
+   "text_content": "Aarde Platentektoniek (Alcarta 2e editie, kaartblad 220), schaal 1: 90.000.000. Wereldkaart met de lithosfeerplaten, plaatgrenzen (oceanische rug, subductiezone, transformbreuk), bewegingsrichting van de platen, hotspots, aardbevingen en vulkanen. De kaart toont o.a. de oceanische rug tussen de Antarctische en de Indisch-Australische plaat in het zuiden van de Indische Oceaan en de hotspot bij de Kerguelen / Heard Island.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "68a808be-1eff-436c-b061-a5d1ed384225",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "label": "Kaart 2: Aarde Klimaatgebieden en zeestromen",
+   "image_url": "aardrijkskunde-havo-2026-ii-kaart-aarde-klimaatgebieden-en-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden en zeestromen (Alcarta 2e editie, kaartblad 224/225), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen (A-, B-, C-, D- en E-klimaten met subtypen) en de warme en koude zeestromen. (In het kaartenkatern staat boven deze wereldkaart de titel 'Afrika Klimaatgebieden en zeestromen'.) De kaart toont o.a. de koude Benguelastroom langs de kust van Namibië, de klimaten in het zuiden van Afrika, het E-klimaat bij Heard Island en het Cf-klimaat in Nederland.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "9b27cc3c-dd70-46c0-8c27-7fc63ae3768e",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "label": "bron 9: de Namib-woestijn",
+   "image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-bron9.png",
+   "text_content": "bron 9\nDe Namib-woestijn\nDe Namib-woestijn is een smalle kustwoestijn aan de Atlantische kust in het zuiden van Afrika. De woestijn strekt zich uit over een lengte van 1.900 kilometer. De Namib-woestijn is de oudste woestijn in de wereld. In het gebied heerst al 50 tot 80 miljoen jaar een droog klimaat. Tussen de plaatsen Walvisbaai en Lüderitz ligt de Namibische Zandzee, een zandwoestijn met imposante duinen.\nLandschappen in het zuiden van Afrika\nKaart 'Landschappen in het zuiden van Afrika' met Luanda, Walvisbaai, Lüderitz, Kaapstad, Johannesburg, Harare, de Namib, de Kalahari, de Oranjerivier, de Zambezi, het Malawimeer, de Miombo-savanne en Madagaskar. Legenda: moeras, (sub)tropisch regenwoud, (sub)tropisch droog loofbos, (sub)tropische savanne, (sub)tropisch bosland, mediterraan landschap, steppe en woestijn in hooggebergte, steppe, doornstruiksavanne, droog bosland, (half)woestijn. Schaal 0 - 350 - 700 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "a9bc476c-c756-4ad6-9b3a-6ea1e208c39d",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "label": "bron 10: vier klimaatdiagrammen",
+   "image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-bron10.png",
+   "text_content": "bron 10\nVier klimaatdiagrammen\nklimaatdiagram a klimaatdiagram b\nklimaatdiagram c klimaatdiagram d\nVier klimaatdiagrammen (a-d) met neerslag in mm (staven) en temperatuur in °C (lijn). a: neerslag vooral in oktober-maart (tot ongeveer 140 mm), koelste maanden rond juni-juli. b: neerslag vooral in november-maart (tot ongeveer 220 mm), vrijwel droog in de winter. c: vrijwel geen neerslag, weinig temperatuurverschil. d: neerslag vooral in april-augustus (tot ongeveer 110 mm).",
+   "block_type": "inline"
+  },
+  {
+   "id": "51cf28a3-9df5-40c4-bafe-14a3379bec53",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "label": "bron 11: de Namibische Zandzee",
+   "image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-bron11.png",
+   "text_content": "bron 11\nDe Namibische Zandzee\nIn de Namib-woestijn ligt tussen de steden Walvisbaai en Lüderitz (zie bron 9) een zandwoestijn die de Namibische Zandzee wordt genoemd. In deze woestijn komen bijzondere zandduinen voor. Een voorbeeld is het 325 meter hoge zandduin ‘Big Daddy’ dat op de foto te zien is. Aan de voet van dit zandduin ligt een vallei: de Sossusvlei.\nDe Sossusvlei omringd door zandduinen\nTwee foto's 'De Sossusvlei omringd door zandduinen': mensen op de kam van een hoge rode zandduin, en een witte, vlakke vallei met dode bomen aan de voet van een zandduin.",
+   "block_type": "inline"
+  },
+  {
+   "id": "54aa10b4-aeb2-4395-8d77-9a72fd337af2",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "label": "Kaart 1: Aarde Klimaatgebieden en zeestromen",
+   "image_url": "aardrijkskunde-havo-2026-ii-kaart-aarde-klimaatgebieden-en-zeestromen.webp",
+   "text_content": "Aarde Klimaatgebieden en zeestromen (Alcarta 2e editie, kaartblad 224/225), schaal 1: 90.000.000. Wereldkaart met de klimaatgebieden volgens Köppen (A-, B-, C-, D- en E-klimaten met subtypen) en de warme en koude zeestromen. (In het kaartenkatern staat boven deze wereldkaart de titel 'Afrika Klimaatgebieden en zeestromen'.) De kaart toont o.a. de koude Benguelastroom langs de kust van Namibië, de klimaten in het zuiden van Afrika, het E-klimaat bij Heard Island en het Cf-klimaat in Nederland.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "64682a89-d3bb-4187-b400-707175a42f4a",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "label": "Inleiding bij vraag 19 en 20: de volkstelling in Sol Nascente",
+   "image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-context1.png",
+   "text_content": "Het is lastig om in favela’s betrouwbare demografische gegevens te verzamelen, maar in Sol Nascente wilden veel inwoners graag meewerken aan de volkstelling van het IBGE. Meedoen aan de volkstelling werd gezien als een manier om de wijk verder te ontwikkelen.",
+   "block_type": "inline"
+  },
+  {
+   "id": "9190efa3-acfd-4b17-be54-8749935d05de",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "label": "bron 12: het centrum van Federal District Brasília",
+   "image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-bron12.png",
+   "text_content": "bron 12\nHet centrum van Federal District Brasília\nKaart van het centrum van Brasília met het Lago Paranoá, het Nationaal park van Brasília en de Botanische tuin. Legenda woonwijken: hoge klasse, middenklasse, lage klasse, favela; regeringswijken: regeringswijk / openbare gebouwen, ambassadewijk; overige bebouwing: Central Business District, onderwijs / ziekenhuis, industrieterrein, kazerne; park, bos: park, savanne, eucalyptusbos; belangrijke gebouwen (1 Nationaal congres, 2 Hooggerechtshof, 3 Regeringspaleis, 4 Kathedraal, 5 Nationaal theater, 6 Pantheon); verkeer. Inzetkaartje met de ligging van Brasília in Zuid-Amerika.",
+   "block_type": "inline"
+  },
+  {
+   "id": "d58659af-95ac-4a5f-a3f4-d15ebf35e7c9",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "label": "bron 13: thematische kaarten van Brazilië",
+   "image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-bron13.png",
+   "text_content": "bron 13\nThematische kaarten van Brazilië\nBruto regionaal product\nSociale ongelijkheid\nTwee kaarten van Brazilië per deelstaat. 'Bruto regionaal product' per inwoner in euro's (2013): minder dan 5000, 5000 - 7500, 7500 - 10000, 10000 - 15000, 15000 of meer; het hoogst in het zuidoosten en in het Federaal District, het laagst in het noordoosten. 'Sociale ongelijkheid': Gini-coëfficiënt (2003): minder dan 0,46, 0,46 - 0,48, 0,48 - 0,50, 0,50 - 0,52, 0,52 of meer. De Gini-coëfficiënt wordt gebruikt om inkomensongelijkheid weer te geven: hoe groter het getal, hoe ongelijker de verdeling.",
+   "block_type": "inline"
+  },
+  {
+   "id": "21581308-1b50-4157-bee1-5c9d3a8bd28b",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "label": "bron 14: Sol Nascente, een favela in Brasília",
+   "image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-bron14.png",
+   "text_content": "bron 14\nSol Nascente, een favela in Brasília\nHet Braziliaanse instituut voor geografie en statistiek (IBGE) heeft na de volkstelling van 2022 geconcludeerd dat de wijk Sol Nascente, gelegen in het oosten van Brasília, een van de grootste favela’s van het land is. In Sol Nascente werden zo’n 32.000 huishoudens geregistreerd.\nLuchtfoto van Sol Nascente\nLigging Sol Nascente in het Federaal District Brasília\nLuchtfoto van de dichtbebouwde wijk Sol Nascente met lage huizen, en een kaartje 'Ligging Sol Nascente in het Federaal District Brasília' (schaal 0 - 15 - 30 km).",
+   "block_type": "inline"
+  },
+  {
+   "id": "6d25c1fb-c87a-448d-930f-e2c8aaace54a",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "label": "bron 15: mangroven",
+   "image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-bron15.png",
+   "text_content": "bron 15\nMangroven\nMangroven zijn boom- of struiksoorten die met hun wortelstelsel boven de grond of het water uitsteken. Deze soorten hebben zich aangepast aan leven in (half)zout water en komen voor in tropische en subtropische kustgebieden en rivierdelta’s met getijdenwerking. Ze zijn bestand tegen sterk wisselende waterstanden. Mangroven heb je in allerlei maten: van kleine struikjes tot bomen van zestig meter hoog. Ongeveer 10% van alle mangroven in de wereld ligt in Brazilië. Het grootste deel van de mangroven in Brazilië groeit aan de noordkust, ten westen van de stad Fortaleza.\nMangroven aan de Braziliaanse kust\nTwee foto's van mangroven met hun wortelstelsel boven het water.",
+   "block_type": "inline"
+  },
+  {
+   "id": "b9537ab9-9ece-440e-8802-e3a44543c88e",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "label": "bron 16: mangroven aan de Braziliaanse kust",
+   "image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-bron16.png",
+   "text_content": "bron 16\nMangroven aan de Braziliaanse kust\nKaart van de noordoostkust van Brazilië met de verspreiding van mangroven en vier ingezoomde kaartfragmenten (1 tot en met 4) met een doorsnedelijn. Legenda: water, zandafzetting, modderafzetting, mangroven, ouder gesteente. Schaal 0 - 160 - 320 km.",
+   "block_type": "inline"
+  },
+  {
+   "id": "2d44cd8f-ad74-41e2-a88e-386880c5487e",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "label": "bron 17: vier dwarsdoorsnedes van mangroven aan de Braziliaanse kust",
+   "image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-bron17.png",
+   "text_content": "bron 17 Vier dwarsdoorsnedes van mangroven aan de Braziliaanse kust\nVier dwarsdoorsnedes (A-A', B-B', C-C', D-D') met ouder gesteente, zandafzetting, modderafzetting, mangroven en water.",
+   "block_type": "inline"
+  },
+  {
+   "id": "38434c73-875b-4d6a-8171-0a174429f6a8",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "label": "Kaart 1: Brazilië",
+   "image_url": "aardrijkskunde-havo-2026-ii-kaart-brazilie.webp",
+   "text_content": "Brazilië (Grote Bosatlas 56e editie, kaartblad 210), schaal 1: 20.000.000. Natuurkundige overzichtskaart met hoogte- en dieptekleuren, rivieren, plaatsen, wegen en grenzen. De kaart toont o.a. de monding van de Amazone en de laaggelegen, geleidelijk aflopende kust in het noorden van Brazilië, ten westen van Fortaleza.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "b362c00d-13b6-40e5-ab85-2a2f965c4d05",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "label": "bron 18: het Geuldal",
+   "image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-bron18.png",
+   "text_content": "bron 18\nHet Geuldal\nIn het zuiden van Limburg ligt het Geuldal. De Geul heeft zich hier ingesneden in het lössplateau. Het gebied wordt gekenmerkt door grote hoogteverschillen. In het Geuldal leidt een snelle afvoer van water naar de Geul regelmatig tot wateroverlast. Behalve overstromingen komen er ook perioden met droogte voor in het stroomgebied van de Geul. Om de wateroverlast tegen te gaan, zijn er verschillende plannen om het water in het stroomgebied van de Geul beter vast te houden.\nStroomgebied van de Geul in Nederland\nFoto van de Geul die zich in een glooiend, grazig landschap heeft ingesneden. Kaart 'Stroomgebied van de Geul in Nederland' met de Geul en de begrenzing van het stroomgebied in Zuid-Limburg, tussen Maastricht, Heerlen en Vaals.",
+   "block_type": "inline"
+  },
+  {
+   "id": "4313b09c-2835-4931-abba-9b2ba6b8533f",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "label": "bron 19: schematische situatie Geuldal",
+   "image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-bron19.png",
+   "text_content": "bron 19\nSchematische situatie Geuldal\nBlokdiagram van het Geuldal met een dal met meanderende beek, akkers en weilanden op de hellingen, bosranden op de hellingen en het plateau, en de ondergrond in doorsnede.",
+   "block_type": "inline"
+  },
+  {
+   "id": "f539db3c-0958-4401-a03b-e8a9ff6bbaf8",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "label": "bron 20: zes verschillende maatregelen om de waterafvoer in het stroomgebied van de Geul te vertragen",
+   "image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-bron20.png",
+   "text_content": "bron 20\nZes verschillende maatregelen om de waterafvoer in het stroomgebied van de Geul te vertragen\nSchematische tekening van zes maatregelen van plateau tot dal, waarvan drie met een letter: a aanplanten van bos op de helling, b aanleggen van terrassen / graften met struiken op een helling, c een meanderende beek in een natuurlijk dal.",
+   "block_type": "inline"
+  },
+  {
+   "id": "8de4de79-e218-4cb5-9153-822062c27b90",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "label": "Kaart 1: Zuid-Nederland",
+   "image_url": "aardrijkskunde-havo-2026-ii-kaart-zuid-nederland.webp",
+   "text_content": "Zuid-Nederland (Grote Bosatlas 56e editie, kaartblad 22/23), schaal 1: 700.000. Topografische kaart met bodemgebruik, rivieren, wegen en plaatsen. De kaart toont o.a. Zuid-Limburg met de Geul, die vanuit België via Valkenburg naar de Maas stroomt.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "f3739e02-ab21-434c-8967-b41cebf52303",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "label": "Kaart 2: Nederland Actueel hoogtebestand",
+   "image_url": "aardrijkskunde-havo-2026-ii-kaart-nederland-actueel-hoogtebestand.webp",
+   "text_content": "Nederland Actueel hoogtebestand (Alcarta 2e editie, kaartblad 17), schaal 1: 1.200.000. Kaart van Nederland met de hoogte ten opzichte van NAP in kleuren (van diep onder NAP tot ruim boven NAP), rivieren en de aangrenzende delen van België en Duitsland. De kaart toont o.a. het hoger gelegen, heuvelachtige Zuid-Limburg met het Geuldal.",
+   "block_type": "kaart"
+  },
+  {
+   "id": "5bc931de-3849-4c13-a910-97fc4ca25f46",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "label": "bron 21: winkelstad Alkmaar",
+   "image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-bron21.png",
+   "text_content": "bron 21\nWinkelstad Alkmaar\nAlkmaar heeft twee grote winkelgebieden: de binnenstad met zowel winkels van grote winkelketens als kleine winkeltjes en Overstad. Overstad is een woonboulevard met woonwinkels en doe-het-zelfzaken. Overstad ligt in de Oosterwezenpolder. In de eerste helft van de twintigste eeuw waren hier fabrieken gevestigd. In de jaren 80 veranderde de industriële bebouwing in een winkelgebied. Een van de belangrijkste winkelstraten in de binnenstad heet ‘Laat’. In deze straat stonden de laatste jaren veel panden leeg. In 2023 werd de straat opnieuw ingericht. Bestrating maakte plaats voor groen en waterpartijen. De drukke fietsstraat werd wandelgebied.\nSoorten winkels in Alkmaar\nKaart 'Soorten winkels in Alkmaar' van de binnenstad (binnen de singels) en Overstad, met de straat Laat. Legenda: dagelijkse winkels, modewinkels, woninginrichting en doe-het-zelfzaken, horeca, cultuur en ontspanning, dienstverlening, ambachten, overige niet-dagelijkse winkels, leegstand. Schaal 0 - 110 - 220 m.",
+   "block_type": "inline"
+  },
+  {
+   "id": "c01a6c6b-82c4-4fce-b42c-60fca08ebc23",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "label": "bron 22: winkelstraat ‘Laat’",
+   "image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-bron22.png",
+   "text_content": "bron 22\nWinkelstraat ‘Laat’\nvoor de transformatie\nna de transformatie\nTwee foto's van de winkelstraat Laat: voor de transformatie een bestrate straat met veel geparkeerde fietsen, na de transformatie een wandelgebied met bomen, groen en bankjes.",
+   "block_type": "inline"
+  },
+  {
+   "id": "e2536430-faf6-4e67-9d78-827ad2974389",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "label": "bron 23: regionale positie van Alkmaar",
+   "image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-bron23.png",
+   "text_content": "bron 23\nRegionale positie van Alkmaar\nKaart van Noord-Holland met de winkelgebieden (rode cirkels, grootte naar winkelvloeroppervlak) en concentraties grote winkels (blauwe ruiten) in o.a. Den Helder, Schagen, Alkmaar, Heerhugowaard, Hoorn, Enkhuizen, Purmerend, Zaandam, Haarlem en Amsterdam, en de belangrijkste wegen. Alkmaar heeft een van de grootste winkelgebieden in het noorden van de provincie. Schaal 0 - 5 - 10 km.",
+   "block_type": "inline"
+  }
+ ],
+ "questions": [
+  {
+   "id": "fe813546-554c-4a70-9650-4daf49e0e994",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "question_number": 1,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "culturele diffusie",
+    "globalisering",
+    "migratie",
+    "media en internet",
+    "cultuurverschijnselen"
+   ],
+   "question_summary": "Twee andere manieren geven waarop culturele verschijnselen tegenwoordig over de wereld verspreid worden.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-vraag1.png",
+   "question_text": "Kolonialisme speelde een belangrijke rol bij de verspreiding van culturele verschijnselen over de wereld. Vraag 1 Geef twee andere manieren waarop culturele verschijnselen tegenwoordig over de wereld verspreid worden. (2 punten)",
+   "context_block_ids": []
+  },
+  {
+   "id": "73f944f1-6380-459b-9e6a-ad788d103e38",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "question_number": 2,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "kolonialisme",
+    "vestigingskolonie",
+    "exploitatiekolonie",
+    "taal",
+    "cultuurverschillen"
+   ],
+   "question_summary": "Een reden waarom Spanjaarden zich niet in Filipijnen vestigden en een cultureel verschil met Chili geven.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-vraag2.png",
+   "question_text": "Gebruik de bronnen 1 en 2. Chili was voor Spanje een exploitatiekolonie én een vestigingskolonie. Filipijnen was wel een Spaanse kolonie, maar de Spanjaarden hebben zich er nooit op grote schaal gevestigd. Vraag 2 Geef • met bron 1 een reden waarom de Spanjaarden zich nooit op grote schaal in Filipijnen gevestigd hebben; (1 punt) • met bron 2 een cultureel verschil dat daardoor tussen Chili en Filipijnen ontstaan is. (1 punt)",
+   "context_block_ids": [
+    "065879a2-4596-45af-82a0-edc6206bd4b5",
+    "54cb10d5-7894-4a3c-8792-acbba973a245"
+   ]
+  },
+  {
+   "id": "ad50ed7d-83c7-45e7-bd1b-c1319ffa17b3",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "question_number": 3,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "beroepsbevolking",
+    "verstedelijkingsgraad",
+    "indicatoren",
+    "tabel lezen",
+    "verband"
+   ],
+   "question_summary": "Het verband tussen beroepsbevolking en verstedelijkingsgraad en een uitzondering daarop met bron 2 geven.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-vraag3.png",
+   "question_text": "Gebruik bron 2. Op mondiale schaal bestaat een algemeen verband tussen de samenstelling van de beroepsbevolking en de verstedelijkingsgraad. Vraag 3 Geef • het algemene verband tussen de samenstelling van de beroepsbevolking en de verstedelijkingsgraad; (1 punt) • met bron 2 een uitzondering op dit algemene verband. (1 punt)",
+   "context_block_ids": [
+    "54cb10d5-7894-4a3c-8792-acbba973a245"
+   ]
+  },
+  {
+   "id": "011de080-9ef9-47c4-906c-ded330ce1dd3",
+   "exercise_id": "98d104eb-34ee-4860-92f3-9983729e337d",
+   "question_number": 4,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "arbeidsintensieve industrie",
+    "loonkosten",
+    "bevolkingspiramide",
+    "beroepsbevolking",
+    "dimensies"
+   ],
+   "question_summary": "Een economisch en een demografisch argument geven waarom investeren in Filipijnen gunstiger is dan in Chili.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-chili-filipijnen-en-spanje-vraag4.png",
+   "question_text": "Gebruik de bronnen 2 en 3. Westerse bedrijven willen investeren in de arbeidsintensieve industrie. Stelling: het is voor westerse bedrijven gunstiger om deze investeringen in Filipijnen te doen dan in Chili. Vraag 4 Geef met een gegeven uit de bronnen een argument voor de stelling • vanuit de economische dimensie; (1 punt) • vanuit de demografische dimensie. (1 punt)",
+   "context_block_ids": [
+    "54cb10d5-7894-4a3c-8792-acbba973a245",
+    "8c92e13d-424b-495b-a6ed-36c5ad55219a"
+   ]
+  },
+  {
+   "id": "decc9e94-8915-45ec-89d1-c663c4b89fb1",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "question_number": 5,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "sedimentgesteente",
+    "gesteentecyclus",
+    "steenkool",
+    "veen"
+   ],
+   "question_summary": "Aangeven tot welke hoofdgroep van gesteenten steenkool behoort.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-vraag5.png",
+   "question_text": "Gebruik bron 4. Vraag 5 Tot welke hoofdgroep van gesteenten behoort steenkool? (1 punt)",
+   "context_block_ids": [
+    "3150edf1-f414-45e2-ac5b-347604a4be1f"
+   ]
+  },
+  {
+   "id": "2fb7cd0f-970d-42e7-b8bf-d8bff04ba233",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "question_number": 6,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "globalisering",
+    "industrialisatie",
+    "stoommachine",
+    "transporttechnologie",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren waarom het gebruik van steenkool het globaliseringsproces versneld heeft.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-vraag6.png",
+   "question_text": "Gebruik bron 4. Het gebruik van steenkool heeft het globaliseringsproces versneld. Vraag 6 Beredeneer waarom het gebruik van steenkool het globaliseringsproces versneld heeft. (2 punten)",
+   "context_block_ids": [
+    "3150edf1-f414-45e2-ac5b-347604a4be1f"
+   ]
+  },
+  {
+   "id": "af024b2d-6e9f-44cb-9d9f-60076a63cf04",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "question_number": 7,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "centrum-periferie",
+    "handelsstromen",
+    "grondstoffenexport",
+    "energietransitie",
+    "kaart lezen"
+   ],
+   "question_summary": "Aangeven waarom Australië afwijkt van het centrum-periferiepatroon en waarom vraag naar steenkool in China en Europa verschilt.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-vraag7.png",
+   "question_text": "Gebruik de bronnen 5 en 6. De handelsstromen van steenkool wijken af van de traditionele handelsstromen in het centrum-periferiepatroon. Vraag 7 Geef aan • waaruit blijkt dat Australië van het traditionele centrum-periferiepatroon afwijkt; (1 punt) • waarom de vraag naar steenkool in China groot is; (1 punt) • waarom de vraag naar steenkool in Europa daalt. (1 punt)",
+   "context_block_ids": [
+    "ef8b6e65-01bb-4214-a621-c30103e7af9a",
+    "d59ba382-7c03-4743-aba9-590d982e1e68"
+   ]
+  },
+  {
+   "id": "5f63e97e-5d59-47d6-8ae7-b440015471c1",
+   "exercise_id": "ef0ecd51-3fea-4224-a9b9-b3388e1ac778",
+   "question_number": 8,
+   "topics": [
+    {
+     "domain": "Wereld",
+     "subdomain": "Samenhangen en verschillen in de wereld"
+    }
+   ],
+   "keywords": [
+    "opkomende economieën",
+    "fossiele brandstoffen",
+    "klimaatbeleid",
+    "ontwikkeling",
+    "argumenteren"
+   ],
+   "question_summary": "Een argument voor en tegen de stelling geven dat opkomende landen recht hebben op fossiele brandstoffen.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-geografie-van-steenkool-vraag8.png",
+   "question_text": "Bij de verbranding van steenkool komt koolstofdioxide vrij. Tijdens de klimaatconferentie in Glasgow in 2021 wilden landen daarom afspreken om het steenkoolgebruik af te bouwen. De Indiase klimaatminister had bezwaar en stelde het volgende: ‘Opkomende landen moeten het recht hebben op het gebruik van fossiele brandstoffen’. Vraag 8 Geef • een argument vóór de stelling van de Indiase klimaatminister; (1 punt) • een argument tegen de stelling van de Indiase klimaatminister. (1 punt)",
+   "context_block_ids": []
+  },
+  {
+   "id": "16cb3655-a39c-4901-9583-12c0c89a7cc0",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "question_number": 9,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "divergentie",
+    "mid-oceanische rug",
+    "hotspot",
+    "mantelpluim",
+    "platentektoniek"
+   ],
+   "question_summary": "Aangeven waardoor de Zuidoost-Indische rug en de Kerguelenrug ontstaan zijn.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mawson-peak-op-heard-island-vraag9.png",
+   "question_text": "Gebruik bron 7 en het kaartenkatern. In het zuiden van de Indische Oceaan liggen twee tektonische ruggen: de Zuidoost-Indische rug en de Kerguelenrug. Vraag 9 Geef aan waardoor • de Zuidoost-Indische rug ontstaan is; (1 punt) • de Kerguelenrug ontstaan is. (1 punt)",
+   "context_block_ids": [
+    "d7747a7d-a434-421b-9c65-cc7e8538f2e2",
+    "db397374-028c-47d0-9484-a08ab18e3fc2"
+   ]
+  },
+  {
+   "id": "725e61ab-5f99-42f7-ac75-ed9d941a7c2a",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "question_number": 10,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "basalt",
+    "stollingsgesteente",
+    "viscositeit",
+    "effusieve eruptie",
+    "schildvulkaan"
+   ],
+   "question_summary": "Het gesteente, de gesteentegroep en de viscositeit van de lava van Mawson Peak invullen.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mawson-peak-op-heard-island-vraag10.png",
+   "question_text": "Gebruik de bronnen 7 en 8. Mawson Peak bestaat voornamelijk uit … a … (basalt / graniet). Dit is een … b … (metamorf gesteente / stollingsgesteente). De lava uit Mawson Peak heeft een … c … (hoge / lage) viscositeit. Vraag 10 Noteer de letters a tot en met c op je antwoordblad. Schrijf achter elke letter het juiste antwoord. (2 punten)",
+   "context_block_ids": [
+    "d7747a7d-a434-421b-9c65-cc7e8538f2e2",
+    "182bb652-b29a-40b8-9268-489613b60c19"
+   ]
+  },
+  {
+   "id": "98285309-8673-4b2d-a719-0bdd38e9d2ae",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "question_number": 11,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "klimaten volgens Köppen",
+    "zeestromen",
+    "toendraklimaat",
+    "gematigd zeeklimaat",
+    "atlaskaart"
+   ],
+   "question_summary": "Het klimaat van Heard Island en van de Waddeneilanden noemen en het verschil verklaren.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mawson-peak-op-heard-island-vraag11.png",
+   "question_text": "Gebruik de bronnen 7 en 8 en het kaartenkatern. Heard Island ligt op 53° zuiderbreedte. De Nederlandse Waddeneilanden liggen op 53° noorderbreedte. Ondanks de ligging op dezelfde breedtegraad verschillen de klimaten in deze gebieden van elkaar. Vraag 11 Geef aan • welk klimaat Heard Island heeft én welk klimaat de Nederlandse Waddeneilanden hebben; (1 punt) • waardoor dit verschil in klimaat ontstaat. (1 punt)",
+   "context_block_ids": [
+    "d7747a7d-a434-421b-9c65-cc7e8538f2e2",
+    "182bb652-b29a-40b8-9268-489613b60c19",
+    "68a808be-1eff-436c-b061-a5d1ed384225"
+   ]
+  },
+  {
+   "id": "4ed6b984-8e1f-4211-8cb6-a09cbb30edd1",
+   "exercise_id": "37e0c106-56b6-4548-b874-53f3b765fd8d",
+   "question_number": 12,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "fysische verwering",
+    "vorstverwering",
+    "toendraklimaat",
+    "gesteente",
+    "redenering in stappen"
+   ],
+   "question_summary": "In twee stappen beschrijven hoe fysische verwering bijdraagt aan de afbraak van gesteenten op Heard Island.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mawson-peak-op-heard-island-vraag12.png",
+   "question_text": "Gebruik bron 8. Gesteenten op Heard Island worden vooral afgebroken door fysische verwering. Vraag 12 Beschrijf in twee stappen op welke manier fysische verwering bijdraagt aan de afbraak van gesteenten op Heard Island. Begin je beschrijving met een kenmerk van het klimaat op Heard Island. (2 punten)",
+   "context_block_ids": [
+    "182bb652-b29a-40b8-9268-489613b60c19"
+   ]
+  },
+  {
+   "id": "555221f6-14fc-4597-8abe-64253cd439ed",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "question_number": 13,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "hogedrukgebied",
+    "koude zeestroom",
+    "Steenbokskeerkring",
+    "woestijnklimaat",
+    "atlaskaart"
+   ],
+   "question_summary": "Twee oorzaken geven van het permanente hogedrukgebied boven de Namib-woestijn.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-vraag13.png",
+   "question_text": "Gebruik bron 9 en de kaart Aarde Klimaatgebieden en zeestromen in het kaartenkatern. De Namib-woestijn staat permanent onder invloed van een hogedrukgebied. Vraag 13 Geef twee oorzaken van de aanwezigheid van een permanent hogedrukgebied. (2 punten)",
+   "context_block_ids": [
+    "9b27cc3c-dd70-46c0-8c27-7fc63ae3768e",
+    "54aa10b4-aeb2-4395-8d77-9a72fd337af2"
+   ]
+  },
+  {
+   "id": "cfb044a3-3a7e-4f41-beb0-58f6ce041dbc",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "question_number": 14,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "klimaatdiagram lezen",
+    "zeestromen",
+    "mediterraan klimaat",
+    "savanneklimaat",
+    "woestijnklimaat"
+   ],
+   "question_summary": "Vier klimaatdiagrammen koppelen aan Harare, Johannesburg, Kaapstad en Walvisbaai.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-vraag14.png",
+   "question_text": "Gebruik de bronnen 9 en 10 en de kaart Aarde Klimaatgebieden en zeestromen in het kaartenkatern. De klimaatdiagrammen uit bron 10 horen in willekeurige volgorde bij de steden Harare, Johannesburg, Kaapstad en Walvisbaai (zie bron 9). Vraag 14 Noteer de steden Harare, Johannesburg, Kaapstad en Walvisbaai onder elkaar op je antwoordblad. Schrijf achter elke stad de letter van het bijbehorende klimaatdiagram. (2 punten)",
+   "context_block_ids": [
+    "9b27cc3c-dd70-46c0-8c27-7fc63ae3768e",
+    "a9bc476c-c756-4ad6-9b3a-6ea1e208c39d",
+    "54aa10b4-aeb2-4395-8d77-9a72fd337af2"
+   ]
+  },
+  {
+   "id": "6dd3bd68-a22c-4d2d-b475-a307491567f0",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "question_number": 15,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "verwering",
+    "transport",
+    "sedimentatie",
+    "zeestromen",
+    "duinvorming"
+   ],
+   "question_summary": "De vijf stappen van het ontstaan van de Namibische Zandzee in de juiste volgorde zetten.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-vraag15.png",
+   "question_text": "Gebruik de bronnen 9 en 11. Het ontstaan van de Namibische Zandzee is in vijf stappen te beschrijven. De stappen staan hieronder in willekeurige volgorde. a De Oranjerivier transporteert zand naar de kust. b Exogene krachten breken gesteenten af in het binnenland. c Golf- en getijdenwerking leggen zand op het strand. d Het zand wordt door zeestromen verplaatst. e Wind blaast het zand op tot duinen. Vraag 15 Noteer op je antwoordblad de vijf stappen van het ontstaan van de Namibische Zandzee in de juiste volgorde. (2 punten)",
+   "context_block_ids": [
+    "9b27cc3c-dd70-46c0-8c27-7fc63ae3768e",
+    "51cf28a3-9df5-40c4-bafe-14a3379bec53"
+   ]
+  },
+  {
+   "id": "716a72a2-689d-4ac7-8a4c-04b1e789698c",
+   "exercise_id": "8e8aed6b-3489-4f89-8bf6-c1e3855977b6",
+   "question_number": 16,
+   "topics": [
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "Sossusvlei",
+    "zoutpan",
+    "landschapsvormen",
+    "foto lezen",
+    "aride zone"
+   ],
+   "question_summary": "Met de foto twee aanwijzingen geven dat er vroeger water stond in de Sossusvlei.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-de-namib-woestijn-in-het-zuiden-van-afrika-vraag16.png",
+   "question_text": "Gebruik bron 11. Honderden jaren geleden stond er water in de Sossusvlei. Dat is in het huidige landschap nog steeds te zien. Vraag 16 Geef met bron 11 twee aanwijzingen waaruit blijkt dat in de Sossusvlei water stond. (2 punten)",
+   "context_block_ids": [
+    "51cf28a3-9df5-40c4-bafe-14a3379bec53"
+   ]
+  },
+  {
+   "id": "0d02a5b2-3f3a-4d6e-8639-257476ad35e0",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "question_number": 17,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "hoofdstad",
+    "ontsluiting binnenland",
+    "regionale ongelijkheid",
+    "nationale eenheid",
+    "dimensies"
+   ],
+   "question_summary": "Een economisch en een politiek doel geven van de bouw van Brasília landinwaarts.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-vraag17.png",
+   "question_text": "Tussen 1763 en 1960 was Rio de Janeiro de hoofdstad van Brazilië. In 1960 besloot de Braziliaanse regering landinwaarts een nieuwe hoofdstad te bouwen: Brasília. Vraag 17 Geef aan welke doelen de toenmalige regering van Brazilië had om landinwaarts een nieuwe hoofdstad te bouwen • vanuit de economische dimensie; (1 punt) • vanuit de politieke dimensie. (1 punt)",
+   "context_block_ids": []
+  },
+  {
+   "id": "0e12090a-156a-4777-b18b-4e9e4ecd8eb1",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "question_number": 18,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "welvaartsverschillen",
+    "Gini-coëfficiënt",
+    "schaalniveaus",
+    "favelas",
+    "kaart lezen"
+   ],
+   "question_summary": "Met bronnen ongelijkheid binnen Brasília en op hoger schaalniveau aantonen en de hoge Gini-coëfficiënt verklaren.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-vraag18.png",
+   "question_text": "Gebruik de bronnen 12 en 13. In Brazilië is sprake van ongelijkheid op verschillende schaalniveaus. Vraag 18 Geef • met bron 12 een aanwijzing dat binnen Brasília sprake is van ongelijkheid; (1 punt) • met bron 13 aan waardoor er ook op een hoger schaalniveau sprake is van ongelijkheid. (1 punt) • een reden waarom de Gini-coëfficiënt juist in Brasília hoog is. (1 punt)",
+   "context_block_ids": [
+    "9190efa3-acfd-4b17-be54-8749935d05de",
+    "d58659af-95ac-4a5f-a3f4-d15ebf35e7c9"
+   ]
+  },
+  {
+   "id": "8a70ad0b-2911-4703-aea3-dbaa3dbe66dd",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "question_number": 19,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "favelas",
+    "volkstelling",
+    "informele sector",
+    "demografische gegevens",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren waarom het lastig is om in favela's betrouwbare demografische gegevens te verzamelen.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-vraag19.png",
+   "question_text": "Gebruik bron 14.\nVraag 19 Beredeneer waarom het in favela’s lastig is om betrouwbare demografische gegevens te verzamelen. (2 punten)",
+   "context_block_ids": [
+    "64682a89-d3bb-4187-b400-707175a42f4a",
+    "21581308-1b50-4157-bee1-5c9d3a8bd28b"
+   ]
+  },
+  {
+   "id": "5e3578cc-708a-41df-9105-9c292bd9af7c",
+   "exercise_id": "ad243380-ef96-4842-88d6-47100e433655",
+   "question_number": 20,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "favelas",
+    "volkstelling",
+    "voorzieningen",
+    "overheidsbeleid"
+   ],
+   "question_summary": "Een reden geven waarom bewoners van Sol Nascente de volkstelling zagen als manier om de wijk te ontwikkelen.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-brasilia-de-hoofdstad-van-brazilie-vraag20.png",
+   "question_text": "Vraag 20 Geef een reden waarom inwoners de volkstelling zagen als een manier om de wijk verder te ontwikkelen. (1 punt)",
+   "context_block_ids": [
+    "64682a89-d3bb-4187-b400-707175a42f4a",
+    "21581308-1b50-4157-bee1-5c9d3a8bd28b"
+   ]
+  },
+  {
+   "id": "b7489b17-debd-4e8d-aaca-0659fb180ea1",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "question_number": 21,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "mangroven",
+    "kusterosie",
+    "zeespiegelstijging",
+    "sedimentatie",
+    "golfwerking"
+   ],
+   "question_summary": "Twee manieren geven waarop mangroven de kust beschermen tegen erosie.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-vraag21.png",
+   "question_text": "Gebruik de bronnen 15 tot en met 17. Door zeespiegelstijging neemt erosie van de kust toe. Mangroven beschermen de kust tegen erosie. Vraag 21 Geef twee manieren waarop mangroven de kust beschermen tegen erosie. (2 punten)",
+   "context_block_ids": [
+    "6d25c1fb-c87a-448d-930f-e2c8aaace54a",
+    "b9537ab9-9ece-440e-8802-e3a44543c88e",
+    "2d44cd8f-ad74-41e2-a88e-386880c5487e"
+   ]
+  },
+  {
+   "id": "87eebc1c-b5ce-42e4-ac69-5d1b91eac6aa",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "question_number": 22,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "dwarsdoorsnede lezen",
+    "kaart en doorsnede koppelen",
+    "mangroven",
+    "kustvormen"
+   ],
+   "question_summary": "Vier kaartfragmenten van mangrovekusten koppelen aan de juiste dwarsdoorsnede.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-vraag22.png",
+   "question_text": "Gebruik de bronnen 16 en 17. In bron 16 zijn vier ingezoomde kaartfragmenten aangegeven met de cijfers 1 tot en met 4. Bron 17 geeft in willekeurige volgorde een dwarsdoorsnede van deze kaartfragmenten weer. Vraag 22 Noteer de cijfers 1 tot en met 4 uit bron 16 op je antwoordblad. Schrijf achter elk cijfer de letter van de bijbehorende dwarsdoorsnede uit bron 17. (2 punten)",
+   "context_block_ids": [
+    "b9537ab9-9ece-440e-8802-e3a44543c88e",
+    "2d44cd8f-ad74-41e2-a88e-386880c5487e"
+   ]
+  },
+  {
+   "id": "c4076fb3-b969-423c-88ca-de48a5fa5ee0",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "question_number": 23,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    },
+    {
+     "domain": "Aarde",
+     "subdomain": "Samenhangen en verschillen op aarde"
+    }
+   ],
+   "keywords": [
+    "mangroven",
+    "sedimentaanvoer",
+    "Amazone",
+    "getijdenwerking",
+    "watertemperatuur"
+   ],
+   "question_summary": "Twee kenmerken van de kust in het noorden van Brazilië geven die gunstig zijn voor mangroven.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-vraag23.png",
+   "question_text": "Gebruik de bronnen 15 en 16 en het kaartenkatern. In het noorden van Brazilië groeien aan de kust meer mangroven dan in het zuiden. Het kustgebied in het noorden is gunstiger voor de groei van mangroven. Vraag 23 Geef twee kenmerken van het kustgebied in het noorden van Brazilië waardoor het daar gunstig is om mangroven te laten groeien. (2 punten)",
+   "context_block_ids": [
+    "6d25c1fb-c87a-448d-930f-e2c8aaace54a",
+    "b9537ab9-9ece-440e-8802-e3a44543c88e",
+    "38434c73-875b-4d6a-8171-0a174429f6a8"
+   ]
+  },
+  {
+   "id": "6482ecbc-011b-4302-8037-c07fa20b9099",
+   "exercise_id": "7f8db510-fc9c-4f1f-a501-439eb16adf58",
+   "question_number": 24,
+   "topics": [
+    {
+     "domain": "Ontwikkelingsland (Brazilië)",
+     "subdomain": "Gebiedskenmerken"
+    }
+   ],
+   "keywords": [
+    "toerisme",
+    "mangrovekust",
+    "duurzaam gebruik",
+    "kansen en bedreigingen",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren waarom toerisme aan de noordkust een kans en een bedreiging is voor mangrovekusten.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-mangroven-in-brazilie-vraag24.png",
+   "question_text": "De ontwikkeling van toerisme aan de Braziliaanse noordkust heeft gevolgen voor het behoud van mangrovekusten. Vraag 24 Beredeneer waarom toerisme aan de Braziliaanse noordkust voor het behoud van mangrovekusten zowel een kans als een bedreiging kan zijn. (2 punten)",
+   "context_block_ids": []
+  },
+  {
+   "id": "9365c568-e987-4c85-90c2-dc7ad652b79a",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "question_number": 25,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "verval",
+    "verhang",
+    "regenrivier",
+    "erosie",
+    "stroomgebied van de Maas"
+   ],
+   "question_summary": "Aangeven welke twee van vijf uitspraken over de Geul juist zijn.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-vraag25.png",
+   "question_text": "Gebruik bron 18 en het kaartenkatern. Hieronder staan vijf uitspraken over de Geul. Twee van deze uitspraken zijn juist. Uitspraak 1: de Geul is de rivier met het kleinste verval in Nederland. Uitspraak 2: de Geul is een gemengde rivier. Uitspraak 3: het Geuldal is vooral ontstaan door erosie. Uitspraak 4: het verhang van de Geul is 300 meter. Uitspraak 5: het water van de Geul wordt afgevoerd richting de Maas. Vraag 25 Geef aan welke twee uitspraken juist zijn. Noteer alleen de cijfers van de juiste uitspraken. (2 punten)",
+   "context_block_ids": [
+    "b362c00d-13b6-40e5-ab85-2a2f965c4d05",
+    "8de4de79-e218-4cb5-9153-822062c27b90",
+    "f3739e02-ab21-434c-8967-b41cebf52303"
+   ]
+  },
+  {
+   "id": "8e18b376-f5f5-44b5-b28e-4a1d52e7ac7f",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "question_number": 26,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "klimaatverandering",
+    "verdamping",
+    "hevige buien",
+    "piekafvoer",
+    "oorzaak-gevolgrelatie"
+   ],
+   "question_summary": "Uitleggen waardoor klimaatverandering de kans op hevige buien vergroot.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-vraag26.png",
+   "question_text": "Hevige buien kunnen leiden tot hoge piekafvoeren in de Geul. Klimaatverandering vergroot de kans op hevige buien in Nederland. Vraag 26 Leg uit waardoor klimaatverandering de kans op hevige buien vergroot. Je uitleg moet een oorzaak-gevolgrelatie bevatten. (2 punten)",
+   "context_block_ids": []
+  },
+  {
+   "id": "6ae1c457-9955-4ba9-9566-558d804afe22",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "question_number": 27,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "overstromingsrisico",
+    "reliëf",
+    "oppervlakkige afstroming",
+    "infiltratie",
+    "landgebruik"
+   ],
+   "question_summary": "Met twee landschapskenmerken aangeven waarom de overstromingskans in het stroomgebied van de Geul groot is.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-vraag27.png",
+   "question_text": "Gebruik de bronnen 18 en 19 en het kaartenkatern. De kans op overstromingen in het stroomgebied van de Geul is groot. Vraag 27 Geef met twee kenmerken van het landschap aan waardoor de kans op overstromingen juist in het stroomgebied van de Geul groot is. (2 punten)",
+   "context_block_ids": [
+    "b362c00d-13b6-40e5-ab85-2a2f965c4d05",
+    "4313b09c-2835-4931-abba-9b2ba6b8533f",
+    "8de4de79-e218-4cb5-9153-822062c27b90",
+    "f3739e02-ab21-434c-8967-b41cebf52303"
+   ]
+  },
+  {
+   "id": "c62335fc-871c-4065-91d9-c5e84ac800bd",
+   "exercise_id": "d7106f80-02ed-4812-8815-dd2e80e4e8bb",
+   "question_number": 28,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "vasthouden",
+    "infiltratie",
+    "terrassen",
+    "hermeandering",
+    "vertragingstijd"
+   ],
+   "question_summary": "Voor drie maatregelen aangeven hoe ze de waterafvoer in het stroomgebied van de Geul vertragen.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-waterbeheer-in-het-geuldal-vraag28.png",
+   "question_text": "Gebruik bron 20. In bron 20 staan zes maatregelen die de waterafvoer vertragen. Vraag 28 Geef voor de maatregelen a, b en c aan op welke manier deze maatregel de waterafvoer vertraagt. (3 punten)",
+   "context_block_ids": [
+    "f539db3c-0958-4401-a03b-e8a9ff6bbaf8"
+   ]
+  },
+  {
+   "id": "a7bc844a-7312-4477-bb35-97e236ae2e26",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "question_number": 29,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "historische binnenstad",
+    "stadsplattegrond",
+    "grachten",
+    "ruimtelijke kenmerken",
+    "kaart lezen"
+   ],
+   "question_summary": "Twee ruimtelijke kenmerken geven waaraan je de historische binnenstad van Alkmaar herkent.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-vraag29.png",
+   "question_text": "Gebruik bron 21. Historische binnensteden zijn vaak populair om te winkelen. Vraag 29 Geef twee ruimtelijke kenmerken waaraan je de historische binnenstad van Alkmaar herkent. (2 punten)",
+   "context_block_ids": [
+    "5bc931de-3849-4c13-a910-97fc4ca25f46"
+   ]
+  },
+  {
+   "id": "07d925d2-724c-4be9-85b5-4c2a1b7f5990",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "question_number": 30,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "groeikern",
+    "draagvlak",
+    "drempelwaarde",
+    "voorzieningenniveau",
+    "redenering"
+   ],
+   "question_summary": "Beredeneren waarom het aanwijzen van Alkmaar als groeikern de winkelfunctie van de binnenstad versterkte.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-vraag30.png",
+   "question_text": "Alkmaar werd in 1972 aangewezen als groeikern. Dit versterkte de winkelfunctie van de binnenstad. Vraag 30 Beredeneer waarom het aanwijzen van Alkmaar als groeikern de winkelfunctie van de binnenstad versterkt heeft. (2 punten)",
+   "context_block_ids": []
+  },
+  {
+   "id": "57778310-4028-44c0-8292-90390ea2e253",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "question_number": 31,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "hittestress",
+    "wateroverlast",
+    "groenvoorziening",
+    "klimaatadaptatie",
+    "leefbaarheid"
+   ],
+   "question_summary": "Twee manieren geven waarop groen in de Laat klimaatgevolgen vermindert en een negatief effect op leefbaarheid.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-vraag31.png",
+   "question_text": "Gebruik de bronnen 21 en 22. De aanleg van groenvoorziening in de winkelstraat ‘Laat’ is gericht op het verminderen van de gevolgen van klimaatverandering in de stedelijke omgeving. De groenvoorziening heeft ook invloed op de leefbaarheid in de binnenstad. Vraag 31 Geef • twee manieren waarop de groenvoorziening de gevolgen van klimaatverandering in de stedelijke omgeving kan verminderen; (2 punten) • een voorbeeld waardoor groenvoorziening de leefbaarheid in de binnenstad ook negatief kan beïnvloeden. (1 punt)",
+   "context_block_ids": [
+    "5bc931de-3849-4c13-a910-97fc4ca25f46",
+    "c01a6c6b-82c4-4fce-b42c-60fca08ebc23"
+   ]
+  },
+  {
+   "id": "6086fdec-f169-4d91-8bc9-c23839ff72ef",
+   "exercise_id": "d679396c-287a-40a1-8697-76455e5d1204",
+   "question_number": 32,
+   "topics": [
+    {
+     "domain": "Leefomgeving",
+     "subdomain": "Nationale en regionale vraagstukken"
+    }
+   ],
+   "keywords": [
+    "verzorgingsgebied",
+    "reikwijdte",
+    "regionaal schaalniveau",
+    "bereikbaarheid",
+    "kaart lezen"
+   ],
+   "question_summary": "Met twee aanwijzingen uit de kaart aantonen dat Alkmaar profiteert van zijn regionale positie.",
+   "question_image_url": "aardrijkskunde-havo-2026-ii-winkelstad-alkmaar-vraag32.png",
+   "question_text": "Gebruik bron 23. Veel binnensteden kampen met leegstand. Winkeliers in Alkmaar vrezen minder voor deze leegstand, omdat ze verwachten dat Alkmaar kan profiteren van zijn positie op regionaal schaalniveau. Vraag 32 Toon met twee aanwijzingen uit de bron aan dat Alkmaar kan profiteren van zijn positie op regionaal schaalniveau. (2 punten)",
+   "context_block_ids": [
+    "e2536430-faf6-4e67-9d78-827ad2974389"
+   ]
+  }
+ ]
+}
