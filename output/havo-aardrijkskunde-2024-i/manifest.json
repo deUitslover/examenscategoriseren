@@ -1,0 +1,108 @@
+{
+  "source": "HAVO Aardrijkskunde 2024-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "De productieketen van sheaboter",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Landschap"
+      ]
+    },
+    {
+      "title": "De blokkade van het Suezkanaal",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld"
+      ]
+    },
+    {
+      "title": "De fysische geografie van Midden-Amerika",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Amerika",
+        "Kaart 2: Aarde Luchtdruk en wind",
+        "Kaart 3: Aarde Platentektoniek"
+      ]
+    },
+    {
+      "title": "De vorming van een atol",
+      "question_numbers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek",
+        "Kaart 2: Aarde Klimaatgebieden en zeestromen"
+      ]
+    },
+    {
+      "title": "De Pantanal",
+      "question_numbers": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië",
+        "Kaart 2: Aarde Luchtdruk en wind"
+      ]
+    },
+    {
+      "title": "Bevolkingsgroei en verstedelijking in Brazil",
+      "question_numbers": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië"
+      ]
+    },
+    {
+      "title": "Komt de Lelylijn naar Emmeloord?",
+      "question_numbers": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Nederland"
+      ]
+    },
+    {
+      "title": "Waterveiligheid in Nederland",
+      "question_numbers": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland Actueel hoogtebestand"
+      ]
+    }
+  ]
+}
