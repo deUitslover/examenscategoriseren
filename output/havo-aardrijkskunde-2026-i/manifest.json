@@ -1,0 +1,96 @@
+{
+  "source": "HAVO Aardrijkskunde 2026-I",
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "exercises": [
+    {
+      "title": "De wereld van Nutella",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "kaarten": []
+    },
+    {
+      "title": "De Passport Power Index",
+      "question_numbers": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "kaarten": [
+        "Kaart 1: Wereld Migratiesaldo"
+      ]
+    },
+    {
+      "title": "Vulkanisme op Java, Indonesië",
+      "question_numbers": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "kaarten": [
+        "Kaart 1: Aarde Platentektoniek"
+      ]
+    },
+    {
+      "title": "Just digg it!",
+      "question_numbers": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "kaarten": [
+        "Kaart 1: Afrika Bodemgebruik en natuurlijke hulpbronnen (168A)",
+        "Kaart 2: Aarde Luchtdruk en wind"
+      ]
+    },
+    {
+      "title": "Nationale parken in Brazilië",
+      "question_numbers": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "kaarten": [
+        "Kaart 1: Brazilië"
+      ]
+    },
+    {
+      "title": "De Overijsselse Vecht",
+      "question_numbers": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "kaarten": [
+        "Kaart 1: Nederland Actueel hoogtebestand",
+        "Kaart 2: Midden-Nederland"
+      ]
+    },
+    {
+      "title": "Leefbaarheidsverschillen in Nederland",
+      "question_numbers": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "kaarten": [
+        "Kaart 1: Midden-Nederland"
+      ]
+    }
+  ]
+}
