@@ -1,0 +1,632 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "source": "HAVO Aardrijkskunde 2021-III",
+  "answers": [
+   {
+    "title": "Overgewicht in Afrika",
+    "question_number": 1,
+    "answer_text": "uitspraak 1: juist\nuitspraak 2: juist\nuitspraak 3: onjuist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie antwoorden juist"
+     },
+     {
+      "points": 1,
+      "description": "twee antwoorden juist"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-overgewicht-in-afrika-antw1.png"
+    ]
+   },
+   {
+    "title": "Overgewicht in Afrika",
+    "question_number": 2,
+    "answer_text": "• Uit het antwoord moet blijken dat (in het algemeen) gesteld kan worden dat hoe welvarender een land is, hoe hoger het percentage mannen met een BMI hoger dan 30 is\n• Uit het antwoord moet blijken dat indicatoren op nationale schaal een gemiddelde / geen regionale en/of sociale verschillen laten zien",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat (in het algemeen) gesteld kan worden dat hoe welvarender een land is, hoe hoger het percentage mannen met een BMI hoger dan 30 is"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat indicatoren op nationale schaal een gemiddelde / geen regionale en/of sociale verschillen laten zien"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-overgewicht-in-afrika-antw2.png"
+    ]
+   },
+   {
+    "title": "Overgewicht in Afrika",
+    "question_number": 3,
+    "answer_text": "Juiste redenen zijn:\n− In Afrikaanse steden is de toegang tot (industrieel) bewerkt voedsel / fastfood beter dan op het platteland.\n− In Afrikaanse steden is de levensstijl van mensen anders dan op het platteland / wordt meer geld uitgegeven aan versnaperingen.\n− In Afrikaanse steden doen inwoners in het algemeen minder fysiek werk dan op het platteland.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-overgewicht-in-afrika-antw3.png"
+    ]
+   },
+   {
+    "title": "Overgewicht in Afrika",
+    "question_number": 4,
+    "answer_text": "• Juiste ontwikkelingsvraagstukken zijn: honger / armoede\n• Juiste redenen vanuit de sociaal-culturele dimensie zijn:\n  − Overgewicht laat zien dat je genoeg geld / status / aanzien hebt.\n  − Overgewicht wordt gezien als blijk van gezondheid.\n  − Voorlichting over gezond voedsel / de risico’s van overgewicht bereikt mensen moeilijk.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste ontwikkelingsvraagstukken zijn: honger / armoede"
+     },
+     {
+      "points": 1,
+      "description": "eerste juiste reden vanuit de sociaal-culturele dimensie"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden vanuit de sociaal-culturele dimensie"
+     }
+    ],
+    "grading_note": "Aan een juiste reden 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-overgewicht-in-afrika-antw4.png"
+    ]
+   },
+   {
+    "title": "Indiase migranten in Nederland",
+    "question_number": 5,
+    "answer_text": "Uit de redenering moet blijken dat:\n• het Verenigd Koninkrijk (als rijk centrumland) koloniale banden met India had\n• zodat Engelssprekende Indiase migranten zich in het Verenigd Koninkrijk relatief eenvoudig kunnen aanpassen (en daardoor makkelijker werk kunnen vinden)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "het Verenigd Koninkrijk (als rijk centrumland) koloniale banden met India had"
+     },
+     {
+      "points": 1,
+      "description": "zodat Engelssprekende Indiase migranten zich in het Verenigd Koninkrijk relatief eenvoudig kunnen aanpassen (en daardoor makkelijker werk kunnen vinden)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-indiase-migranten-in-nederland-antw5.png"
+    ]
+   },
+   {
+    "title": "Indiase migranten in Nederland",
+    "question_number": 6,
+    "answer_text": "Juiste sociaaleconomische verschillen zijn:\n− Indiase (kennis)migranten zijn in het algemeen hoger opgeleid dan migranten uit Afrika.\n− Indiase migranten hebben in het algemeen al een baan bij aankomst (en de migranten uit Afrika nog niet).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste sociaaleconomische verschil"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste sociaaleconomische verschil"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-indiase-migranten-in-nederland-antw6.png"
+    ]
+   },
+   {
+    "title": "Indiase migranten in Nederland",
+    "question_number": 7,
+    "answer_text": "• zakelijke dienstverlening / ICT\n• Een juiste sociaal-culturele pull-factor is: in deze gemeenten wonen al veel Indiërs / zijn Indiase sportclubs en/of eetgelegenheden te vinden",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "zakelijke dienstverlening / ICT"
+     },
+     {
+      "points": 1,
+      "description": "Een juiste sociaal-culturele pull-factor is: in deze gemeenten wonen al veel Indiërs / zijn Indiase sportclubs en/of eetgelegenheden te vinden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-indiase-migranten-in-nederland-antw7.png"
+    ]
+   },
+   {
+    "title": "Indiase migranten in Nederland",
+    "question_number": 8,
+    "answer_text": "Een juiste redenering is:\n• Indiase migranten vestigen zich in een beperkt aantal gemeenten / niet gelijkmatig over heel Nederland\n• zodat vooral de mensen binnen deze gemeenten in contact komen met de Indiase cultuur (en de rest van Nederland minder)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Indiase migranten vestigen zich in een beperkt aantal gemeenten / niet gelijkmatig over heel Nederland"
+     },
+     {
+      "points": 1,
+      "description": "zodat vooral de mensen binnen deze gemeenten in contact komen met de Indiase cultuur (en de rest van Nederland minder)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-indiase-migranten-in-nederland-antw8.png"
+    ]
+   },
+   {
+    "title": "Drie stroomgebieden in zuidelijk Afrika",
+    "question_number": 9,
+    "answer_text": "• Het gebied ligt midden op een tektonische plaat / niet in de buurt van plaatgrenzen\n• Juiste antwoorden zijn:\n  − In het gebied overheersen afbraakprocessen / exogene processen / vindt erosie en/of verwering plaats.\n  − De tektonische plaat wordt steeds zwaarder (door verdere afkoeling / verdichting) waardoor het gebied daalt.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Het gebied ligt midden op een tektonische plaat / niet in de buurt van plaatgrenzen"
+     },
+     {
+      "points": 1,
+      "description": "Juiste antwoorden zijn: In het gebied overheersen afbraakprocessen / exogene processen / vindt erosie en/of verwering plaats. / De tektonische plaat wordt steeds zwaarder (door verdere afkoeling / verdichting) waardoor het gebied daalt."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-drie-stroomgebieden-in-zuidelijk-afrika-antw9.png"
+    ]
+   },
+   {
+    "title": "Drie stroomgebieden in zuidelijk Afrika",
+    "question_number": 10,
+    "answer_text": "• een Cw-klimaat / Chinaklimaat\n• Het gebied waarin deze rivieren ontspringen ligt hoog / op meer dan 1.00 meter hoogte (waardoor het relatief koel is)\n⚠️ CONTROLEREN: in het correctievoorschrift staat \"1.00\" gevolgd door een lege ruimte (mogelijk ontbreekt een cijfer)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "een Cw-klimaat / Chinaklimaat"
+     },
+     {
+      "points": 1,
+      "description": "Het gebied waarin deze rivieren ontspringen ligt hoog / op meer dan 1.00 meter hoogte (waardoor het relatief koel is)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-drie-stroomgebieden-in-zuidelijk-afrika-antw10.png"
+    ]
+   },
+   {
+    "title": "Drie stroomgebieden in zuidelijk Afrika",
+    "question_number": 11,
+    "answer_text": "• in het stroomgebied van de Cunene en de Okavango/Cubango\nUit de uitleg moet blijken dat\n• de bovenloop van de Cunene en de bovenloop van de Okavango/Cubango noordelijker / dichter bij de evenaar liggen dan het stroomgebied van de Cuvelai (oorzaak)\n• waardoor de Cunene en de Okavango/Cubango in de zomermaanden (in tegenstelling tot het stroomgebied van de Cuvelai) wel onder invloed van de ITCZ / het equatoriaal lagedrukgebied komen te liggen (en er dus meer neerslag valt) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in het stroomgebied van de Cunene en de Okavango/Cubango"
+     },
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat de bovenloop van de Cunene en de bovenloop van de Okavango/Cubango noordelijker / dichter bij de evenaar liggen dan het stroomgebied van de Cuvelai (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de Cunene en de Okavango/Cubango in de zomermaanden (in tegenstelling tot het stroomgebied van de Cuvelai) wel onder invloed van de ITCZ / het equatoriaal lagedrukgebied komen te liggen (en er dus meer neerslag valt) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-drie-stroomgebieden-in-zuidelijk-afrika-antw11.png"
+    ]
+   },
+   {
+    "title": "Drie stroomgebieden in zuidelijk Afrika",
+    "question_number": 12,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de Cuvelai alleen in jaren met veel neerslag water naar de Etosha Pan vervoert / niet altijd water vervoert (terwijl de Okavango het hele jaar door water naar de delta vervoert) (oorzaak)\n• waardoor in de Etosha Pan al het water verdampt en een zoutlaag ontstaan is (en in het mondingsgebied van de Okavango niet) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat de Cuvelai alleen in jaren met veel neerslag water naar de Etosha Pan vervoert / niet altijd water vervoert (terwijl de Okavango het hele jaar door water naar de delta vervoert) (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor in de Etosha Pan al het water verdampt en een zoutlaag ontstaan is (en in het mondingsgebied van de Okavango niet) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-drie-stroomgebieden-in-zuidelijk-afrika-antw12.png"
+    ]
+   },
+   {
+    "title": "Mount Rushmore",
+    "question_number": 13,
+    "answer_text": "puinhelling",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "puinhelling"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mount-rushmore-antw13.png"
+    ]
+   },
+   {
+    "title": "Mount Rushmore",
+    "question_number": 14,
+    "answer_text": "• Een juiste aanwijzing uit de bronnen is:\n  − Er is sprake van grote temperatuurverschillen tussen zomer en winter.\n  − Er groeien (naald)bomen op Mount Rushmore.\n• steppeklimaat / (semi-)aride klimaat / B-klimaat",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een juiste aanwijzing uit de bronnen is: Er is sprake van grote temperatuurverschillen tussen zomer en winter. / Er groeien (naald)bomen op Mount Rushmore."
+     },
+     {
+      "points": 1,
+      "description": "steppeklimaat / (semi-)aride klimaat / B-klimaat"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mount-rushmore-antw14.png"
+    ]
+   },
+   {
+    "title": "Mount Rushmore",
+    "question_number": 15,
+    "answer_text": "Juiste beschrijvingen zijn:\n• Het gebied waarin Mount Rushmore ligt heeft grote temperatuurverschillen\n• waarbij het gesteente uitzet en krimpt (en er scheuren ontstaan)\nof\n• In het gebied waar Mount Rushmore ligt komt de temperatuur regelmatig onder de 0 °C\n• waarbij het water in de scheuren bevriest en uitzet (en de scheuren steeds groter worden)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Het gebied waarin Mount Rushmore ligt heeft grote temperatuurverschillen / of: In het gebied waar Mount Rushmore ligt komt de temperatuur regelmatig onder de 0 °C"
+     },
+     {
+      "points": 1,
+      "description": "waarbij het gesteente uitzet en krimpt (en er scheuren ontstaan) / of: waarbij het water in de scheuren bevriest en uitzet (en de scheuren steeds groter worden)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mount-rushmore-antw15.png"
+    ]
+   },
+   {
+    "title": "Mount Rushmore",
+    "question_number": 16,
+    "answer_text": "• sedimentgesteente\n• In het kwartsiet / het metamorf gesteente is nog steeds gelaagdheid te zien",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "sedimentgesteente"
+     },
+     {
+      "points": 1,
+      "description": "In het kwartsiet / het metamorf gesteente is nog steeds gelaagdheid te zien"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mount-rushmore-antw16.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 17,
+    "answer_text": "• In het stroomgebied van de Paraná/Paranaíba\n• Een juist antwoord is: in de nabijheid van de Paraná/Paranaíba liggen veel grote steden / is de vraag naar elektriciteit hoog",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In het stroomgebied van de Paraná/Paranaíba"
+     },
+     {
+      "points": 1,
+      "description": "Een juist antwoord is: in de nabijheid van de Paraná/Paranaíba liggen veel grote steden / is de vraag naar elektriciteit hoog"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw17.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 18,
+    "answer_text": "Hoogland van Brazilië",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Hoogland van Brazilië"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw18.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 19,
+    "answer_text": "Een juiste uitleg is:\n• Door ontbossing stroomt meer water directer / sneller van het land af naar de Xingu (oorzaak)\n• waardoor het regiem onregelmatiger wordt / de rivier grotere afvoerpieken te verwerken krijgt (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door ontbossing stroomt meer water directer / sneller van het land af naar de Xingu (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor het regiem onregelmatiger wordt / de rivier grotere afvoerpieken te verwerken krijgt (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw19.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 20,
+    "answer_text": "• bauxiet\n• Juiste antwoorden zijn:\n  − Met de export / verkoop van aluminium kan meer verdiend worden dan met de export / verkoop van bauxiet.\n  − De productie van aluminium levert werkgelegenheid op.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "bauxiet"
+     },
+     {
+      "points": 1,
+      "description": "Juiste antwoorden zijn: Met de export / verkoop van aluminium kan meer verdiend worden dan met de export / verkoop van bauxiet. / De productie van aluminium levert werkgelegenheid op."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw20.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 21,
+    "answer_text": "Uit de uitleg moet blijken dat\n• achter de Belo Monte-stuwdam in het stuwmeer / in het stilstaande water sediment bezinkt (oorzaak)\n• waardoor bij de monding van de Amazone minder sediment beschikbaar is (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat achter de Belo Monte-stuwdam in het stuwmeer / in het stilstaande water sediment bezinkt (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor bij de monding van de Amazone minder sediment beschikbaar is (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw21.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 22,
+    "answer_text": "• Een argument voor deze stelling is: het traditionele uiterlijk (geverfd gezicht / indianentooi) van de man / mensen op de foto bevestigt het stereotype van Amazone-indianen\n• Een argument tegen deze stelling is: de camera / filmapparatuur ontkracht het stereotype van Amazone-indianen",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een argument voor deze stelling is: het traditionele uiterlijk (geverfd gezicht / indianentooi) van de man / mensen op de foto bevestigt het stereotype van Amazone-indianen"
+     },
+     {
+      "points": 1,
+      "description": "Een argument tegen deze stelling is: de camera / filmapparatuur ontkracht het stereotype van Amazone-indianen"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw22.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 23,
+    "answer_text": "• Uit het antwoord moet blijken dat (door het stijgende rivierpeil / het ontstaan van een stuwmeer achter de dam) in gebied A leefgebieden (van inheemse bewoners) onder water komen te staan\n• Uit het antwoord moet blijken dat er (door de aanleg van de dam) minder / geen water door de rivier in gebied B stroomt (en bewoners hun bestaansmiddelen kwijtraken)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat (door het stijgende rivierpeil / het ontstaan van een stuwmeer achter de dam) in gebied A leefgebieden (van inheemse bewoners) onder water komen te staan"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat er (door de aanleg van de dam) minder / geen water door de rivier in gebied B stroomt (en bewoners hun bestaansmiddelen kwijtraken)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw23.png"
+    ]
+   },
+   {
+    "title": "Mebêngôkre",
+    "question_number": 24,
+    "answer_text": "Een juiste redenering is:\n• met de aanleg / aanwezigheid van de Belo Monte-stuwdam worden banen gecreëerd / wordt de economie (welvaart) gestimuleerd (economische dimensie)\n• maar deze economische vooruitgang gaat ten koste van het leefgebied van de inheemse bevolking / Mebêngôkre (sociaal-culturele dimensie)\n• en met de aanleg / aanwezigheid van de Belo Monte-stuwdam gaan leefgebieden van planten en dieren verloren / wordt tropisch regenwoud gekapt (dimensie natuur)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "met de aanleg / aanwezigheid van de Belo Monte-stuwdam worden banen gecreëerd / wordt de economie (welvaart) gestimuleerd (economische dimensie)"
+     },
+     {
+      "points": 1,
+      "description": "maar deze economische vooruitgang gaat ten koste van het leefgebied van de inheemse bevolking / Mebêngôkre (sociaal-culturele dimensie)"
+     },
+     {
+      "points": 1,
+      "description": "en met de aanleg / aanwezigheid van de Belo Monte-stuwdam gaan leefgebieden van planten en dieren verloren / wordt tropisch regenwoud gekapt (dimensie natuur)"
+     }
+    ],
+    "grading_note": "Aan een deelantwoord dat ingaat op het verzet van de Mebêngôkre tegen overheidsbesluit (politieke dimensie) dient een scorepunt toegekend te worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-mebengokre-antw24.png"
+    ]
+   },
+   {
+    "title": "Dreigend water in Nederland",
+    "question_number": 25,
+    "answer_text": "Uit het antwoord moet blijken dat in het verleden (midden jaren 90 / in 1993 en/of 1995) (bijna-)overstromingen plaatsvonden langs de grote rivieren.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in het verleden (midden jaren 90 / in 1993 en/of 1995) (bijna-)overstromingen plaatsvonden langs de grote rivieren."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-dreigend-water-in-nederland-antw25.png"
+    ]
+   },
+   {
+    "title": "Dreigend water in Nederland",
+    "question_number": 26,
+    "answer_text": "Een juist antwoord is: bij dynamisch kustbeheer en bij Ruimte voor de Rivier wordt ernaar gestreefd natuurlijke processen zo min mogelijk te verstoren / natuurlijke processen te gebruiken om Nederland te beschermen tegen dreigend water.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een juist antwoord is: bij dynamisch kustbeheer en bij Ruimte voor de Rivier wordt ernaar gestreefd natuurlijke processen zo min mogelijk te verstoren / natuurlijke processen te gebruiken om Nederland te beschermen tegen dreigend water."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-dreigend-water-in-nederland-antw26.png"
+    ]
+   },
+   {
+    "title": "Dreigend water in Nederland",
+    "question_number": 27,
+    "answer_text": "• Uit het antwoord moet blijken dat het IJsselmeergebied en de Zuidwestelijke delta in de wintermaanden steeds vaker zullen fungeren als retentiebekken om overtollig water op te slaan\n• Uit het antwoord moet blijken dat het IJsselmeergebied en de Zuidwestelijke delta in de zomermaanden steeds vaker zullen fungeren als zoetwaterbuffers tijdens perioden van droogte",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat het IJsselmeergebied en de Zuidwestelijke delta in de wintermaanden steeds vaker zullen fungeren als retentiebekken om overtollig water op te slaan"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat het IJsselmeergebied en de Zuidwestelijke delta in de zomermaanden steeds vaker zullen fungeren als zoetwaterbuffers tijdens perioden van droogte"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-dreigend-water-in-nederland-antw27.png"
+    ]
+   },
+   {
+    "title": "Dreigend water in Nederland",
+    "question_number": 28,
+    "answer_text": "Uit het antwoord moet blijken dat dijkringgebieden met een kleinere overstromingskans in het algemeen\n• veel inwoners / grote bevolkingsconcentraties hebben\n• een hogere economische waarde hebben",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat dijkringgebieden met een kleinere overstromingskans in het algemeen veel inwoners / grote bevolkingsconcentraties hebben"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat dijkringgebieden met een kleinere overstromingskans in het algemeen een hogere economische waarde hebben"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-dreigend-water-in-nederland-antw28.png"
+    ]
+   },
+   {
+    "title": "Dreigend water in Nederland",
+    "question_number": 29,
+    "answer_text": "Uit de uitleg moet blijken dat\n• Zoetermeer relatief ver van de doorbraak ligt / pas na 24 tot 48 uur / na langere tijd begint te overstromen (oorzaak)\n• waardoor meer tijd beschikbaar is om mensen te evacueren (en het mogelijke aantal dodelijke slachtoffers relatief laag zal zijn) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat Zoetermeer relatief ver van de doorbraak ligt / pas na 24 tot 48 uur / na langere tijd begint te overstromen (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor meer tijd beschikbaar is om mensen te evacueren (en het mogelijke aantal dodelijke slachtoffers relatief laag zal zijn) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-dreigend-water-in-nederland-antw29.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheid in 's-Hertogenbosch",
+    "question_number": 30,
+    "answer_text": "uitspraak 1: juist\nuitspraak 2: onjuist\nuitspraak 3: onjuist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie antwoorden juist"
+     },
+     {
+      "points": 1,
+      "description": "twee antwoorden juist"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-leefbaarheid-in-s-hertogenbosch-antw30.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheid in 's-Hertogenbosch",
+    "question_number": 31,
+    "answer_text": "• sociale cohesie\n• verhuismobiliteit en % dat zich medeverantwoordelijk voelt voor de leefbaarheid in de buurt",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "sociale cohesie"
+     },
+     {
+      "points": 1,
+      "description": "verhuismobiliteit en % dat zich medeverantwoordelijk voelt voor de leefbaarheid in de buurt"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-leefbaarheid-in-s-hertogenbosch-antw31.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheid in 's-Hertogenbosch",
+    "question_number": 32,
+    "answer_text": "• Een juiste aanwijzing uit bron 17 is: De Groote Wielen ligt aan de buitenrand van de stad\n• Een juiste aanwijzing uit bron 18 is: De Groote Wielen heeft een lage waardering voor voorzieningen / hoge waardering voor de woonomgeving",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een juiste aanwijzing uit bron 17 is: De Groote Wielen ligt aan de buitenrand van de stad"
+     },
+     {
+      "points": 1,
+      "description": "Een juiste aanwijzing uit bron 18 is: De Groote Wielen heeft een lage waardering voor voorzieningen / hoge waardering voor de woonomgeving"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-leefbaarheid-in-s-hertogenbosch-antw32.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheid in 's-Hertogenbosch",
+    "question_number": 33,
+    "answer_text": "Juiste redeneringen zijn:\n• In de binnenstad wordt de openbare ruimte ook gebruikt door bezoekers / winkelend publiek\n• zodat een gevoel van onveiligheid / drukte ontstaat (en de woonomgeving als minder prettig wordt ervaren)\nof\n• In De Groote Wielen is de openbare ruimte overzichtelijker / ruimer opgezet dan in de binnenstad\n• zodat een gevoel van veiligheid ontstaat (en de woonomgeving als prettig wordt ervaren)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In de binnenstad wordt de openbare ruimte ook gebruikt door bezoekers / winkelend publiek / of: In De Groote Wielen is de openbare ruimte overzichtelijker / ruimer opgezet dan in de binnenstad"
+     },
+     {
+      "points": 1,
+      "description": "zodat een gevoel van onveiligheid / drukte ontstaat (en de woonomgeving als minder prettig wordt ervaren) / of: zodat een gevoel van veiligheid ontstaat (en de woonomgeving als prettig wordt ervaren)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2021-iii-leefbaarheid-in-s-hertogenbosch-antw33.png"
+    ]
+   }
+  ]
+ }
+}

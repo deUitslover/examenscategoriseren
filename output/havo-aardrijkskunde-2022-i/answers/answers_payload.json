@@ -1,0 +1,598 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "source": "HAVO Aardrijkskunde 2022-I",
+  "answers": [
+   {
+    "title": "China in de Hoorn van Afrika",
+    "question_number": 1,
+    "answer_text": "Juiste redenen zijn:\n− Veel Afrikaanse landen beschikken over grondstoffen / landbouwproducten.\n− Afrika heeft (door toenemende welvaart en door bevolkingsgroei) een groeiende afzetmarkt (voor producten uit China).\n− China probeert door de aanwezigheid in Afrika de (mondiale) invloed verder uit te breiden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-china-in-de-hoorn-van-afrika-antw1.png"
+    ]
+   },
+   {
+    "title": "China in de Hoorn van Afrika",
+    "question_number": 2,
+    "answer_text": "Juiste redenen zijn:\n− Djibouti ligt aan een (makkelijk te controleren) smalle zeestraat (waar veel Chinese schepen langs varen).\n− Djibouti ligt aan een belangrijke scheepvaarroute / in het verlengde van het Suezkanaal.\n− Djibouti ligt in een gebied met piratenactiviteit.\n− In Djibouti zijn al meerdere marinebases (waaronder die van de Verenigde Staten) gevestigd / voorzieningen voor militairen aanwezig.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "derde juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-china-in-de-hoorn-van-afrika-antw2.png"
+    ]
+   },
+   {
+    "title": "China in de Hoorn van Afrika",
+    "question_number": 3,
+    "answer_text": "Uit het antwoord moet blijken dat door deze strategie de Chinese (mondiale) invloed / macht vergroot wordt (ten koste van die van de Verenigde Staten).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat door deze strategie de Chinese (mondiale) invloed / macht vergroot wordt (ten koste van die van de Verenigde Staten)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-china-in-de-hoorn-van-afrika-antw3.png"
+    ]
+   },
+   {
+    "title": "China in de Hoorn van Afrika",
+    "question_number": 4,
+    "answer_text": "Een juiste redenering is:\n• China kan door de aanleg van havens in de (economisch relatief zwakke) buurlanden van India, die profiteren van deze investeringen, invloed uitoefenen in deze regio\n• terwijl India (op mondiale schaal) een concurrent is van China / het niet toestaat dat China havens in het land aanlegt",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "China kan door de aanleg van havens in de (economisch relatief zwakke) buurlanden van India, die profiteren van deze investeringen, invloed uitoefenen in deze regio"
+     },
+     {
+      "points": 1,
+      "description": "terwijl India (op mondiale schaal) een concurrent is van China / het niet toestaat dat China havens in het land aanlegt"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-china-in-de-hoorn-van-afrika-antw4.png"
+    ]
+   },
+   {
+    "title": "Globalisering van het internet",
+    "question_number": 5,
+    "answer_text": "uitspraak 1: juist\nuitspraak 2: juist\nuitspraak 3: onjuist / juist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-globalisering-van-het-internet-antw5.png"
+    ]
+   },
+   {
+    "title": "Globalisering van het internet",
+    "question_number": 6,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• (de voorloper van) het internet / Arpanet ontwikkeld is / alleen gebruikt werd in een kerngebied / centrumland / de Verenigde Staten (bron 3)\n• en dat het internetverkeer in eerste instantie vooral plaatsvond tussen kerngebieden / centrumgebieden / tussen de Verenigde Staten en Europa (bron 4)\n• en dat pas daarna alle landen / ook de (semi-)perifere landen werden aangesloten op het internet (bron 5)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de beschrijving moet blijken dat (de voorloper van) het internet / Arpanet ontwikkeld is / alleen gebruikt werd in een kerngebied / centrumland / de Verenigde Staten (bron 3)"
+     },
+     {
+      "points": 1,
+      "description": "en dat het internetverkeer in eerste instantie vooral plaatsvond tussen kerngebieden / centrumgebieden / tussen de Verenigde Staten en Europa (bron 4)"
+     },
+     {
+      "points": 1,
+      "description": "en dat pas daarna alle landen / ook de (semi-)perifere landen werden aangesloten op het internet (bron 5)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-globalisering-van-het-internet-antw6.png"
+    ]
+   },
+   {
+    "title": "Globalisering van het internet",
+    "question_number": 7,
+    "answer_text": "Juiste redenen zijn:\n− Door het internet is kennis over andere landen toegenomen / worden verschillen tussen landen zichtbaarder.\n− Door het internet is informatie over (mogelijke) migratieroutes beter ontsloten.\n− Door het internet is makkelijker contact te houden (met achterblijvers in het vertrekland).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-globalisering-van-het-internet-antw7.png"
+    ]
+   },
+   {
+    "title": "Globalisering van het internet",
+    "question_number": 8,
+    "answer_text": "Uit het antwoord moet blijken dat overheden door het beperken van de toegang tot sociale media proberen de vrijheid van meningsuiting te beperken / censuur toe te passen / samenzweringen te voorkomen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat overheden door het beperken van de toegang tot sociale media proberen de vrijheid van meningsuiting te beperken / censuur toe te passen / samenzweringen te voorkomen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-globalisering-van-het-internet-antw8.png"
+    ]
+   },
+   {
+    "title": "Graslanden in de wereld",
+    "question_number": 9,
+    "answer_text": "b",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "b"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-graslanden-in-de-wereld-antw9.png"
+    ]
+   },
+   {
+    "title": "Graslanden in de wereld",
+    "question_number": 10,
+    "answer_text": "Juiste oorzaken zijn:\n− Veel van deze gebieden hebben (lange) periodes met hoge luchtdruk / dalende luchtstromen.\n− Veel van deze gebieden liggen (ver) landinwaarts / hebben weinig invloed van zee.\n− Veel van deze gebieden liggen in de regenschaduw / aan de lijzijde van gebergten.\n− Veel van deze gebieden hebben periodes met aflandige wind.\n− De aanwezigheid van een koude zeestroom nabij de kust.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oorzaak"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oorzaak"
+     },
+     {
+      "points": 1,
+      "description": "derde juiste oorzaak"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-graslanden-in-de-wereld-antw10.png"
+    ]
+   },
+   {
+    "title": "Graslanden in de wereld",
+    "question_number": 11,
+    "answer_text": "Uit de uitleg moet blijken dat\n• deze gebieden jaarlijks te maken hebben met een periode met hoge luchtdruk en een periode met lage luchtdruk / wisselende luchtdruk (oorzaak)\n• waardoor er niet het hele jaar neerslag valt / waardoor een natte en een droge periode ontstaan (en er savannes ontstaan) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de uitleg moet blijken dat deze gebieden jaarlijks te maken hebben met een periode met hoge luchtdruk en een periode met lage luchtdruk / wisselende luchtdruk (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor er niet het hele jaar neerslag valt / waardoor een natte en een droge periode ontstaan (en er savannes ontstaan) (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-graslanden-in-de-wereld-antw11.png"
+    ]
+   },
+   {
+    "title": "Graslanden in de wereld",
+    "question_number": 12,
+    "answer_text": "• Een afname van de neerslag / toename van de verdamping / langere periodes met droogte kan tot verwoestijning leiden\nEen juiste uitleg is:\n• Mensen / Boeren laten (te veel) vee op de graslanden grazen (oorzaak)\n• waardoor de toch al schaarse vegetatie verdwijnt / bodemerosie optreedt / vocht minder goed vastgehouden wordt / de bodem minder vruchtbaar wordt (en verwoestijning kan optreden) (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een afname van de neerslag / toename van de verdamping / langere periodes met droogte kan tot verwoestijning leiden"
+     },
+     {
+      "points": 1,
+      "description": "Mensen / Boeren laten (te veel) vee op de graslanden grazen (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de toch al schaarse vegetatie verdwijnt / bodemerosie optreedt / vocht minder goed vastgehouden wordt / de bodem minder vruchtbaar wordt (en verwoestijning kan optreden) (gevolg)"
+     }
+    ],
+    "grading_note": "Aan een uitleg die ingaat op het versterkt broeikaseffect als oorzaak van een toename van de verdamping / een afname van de neerslag moet 1 scorepunt worden toegekend.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-graslanden-in-de-wereld-antw12.png"
+    ]
+   },
+   {
+    "title": "De Mount Everest",
+    "question_number": 13,
+    "answer_text": "Uit het antwoord moet blijken dat de Mount Everest op de plek ligt waar de Indisch-Australische plaat en de Chinese plaat naar elkaar toe schuiven / convergeren (waardoor de aardkorst omhoog geduwd wordt).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de Mount Everest op de plek ligt waar de Indisch-Australische plaat en de Chinese plaat naar elkaar toe schuiven / convergeren (waardoor de aardkorst omhoog geduwd wordt)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-de-mount-everest-antw13.png"
+    ]
+   },
+   {
+    "title": "De Mount Everest",
+    "question_number": 14,
+    "answer_text": "• Het metamorf gesteente is ontstaan door (hoge) druk en/of hoge temperatuur\n• De sedimenten zijn afgezet in een oceaan / zee",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Het metamorf gesteente is ontstaan door (hoge) druk en/of hoge temperatuur"
+     },
+     {
+      "points": 1,
+      "description": "De sedimenten zijn afgezet in een oceaan / zee"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-de-mount-everest-antw14.png"
+    ]
+   },
+   {
+    "title": "De Mount Everest",
+    "question_number": 15,
+    "answer_text": "• In de maanden vóór april is het te koud (voor een beklimming van de Mount Everest)\n• In de maanden na mei valt (te) veel neerslag (voor een beklimming van de Mount Everest) / neemt de kans op lawinegevaar toe",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In de maanden vóór april is het te koud (voor een beklimming van de Mount Everest)"
+     },
+     {
+      "points": 1,
+      "description": "In de maanden na mei valt (te) veel neerslag (voor een beklimming van de Mount Everest) / neemt de kans op lawinegevaar toe"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-de-mount-everest-antw15.png"
+    ]
+   },
+   {
+    "title": "De Mount Everest",
+    "question_number": 16,
+    "answer_text": "Een juiste redenering is:\n• Als er minder vergunningen worden uitgegeven voor een beklimming van de Mount Everest nemen de inkomsten uit toerisme af (economische dimensie)\n• maar het uitgeven van minder vergunningen is beter voor het milieu (dimensie natuur) / zorgt voor minder slachtoffers bij de beklimming (sociaal-culturele dimensie)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Als er minder vergunningen worden uitgegeven voor een beklimming van de Mount Everest nemen de inkomsten uit toerisme af (economische dimensie)"
+     },
+     {
+      "points": 1,
+      "description": "maar het uitgeven van minder vergunningen is beter voor het milieu (dimensie natuur) / zorgt voor minder slachtoffers bij de beklimming (sociaal-culturele dimensie)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-de-mount-everest-antw16.png"
+    ]
+   },
+   {
+    "title": "Handelspartners van Brazilië",
+    "question_number": 17,
+    "answer_text": "uitspraak 1: onjuist\nuitspraak 2: onjuist / juist\nuitspraak 3: juist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-handelspartners-van-brazilie-antw17.png"
+    ]
+   },
+   {
+    "title": "Handelspartners van Brazilië",
+    "question_number": 18,
+    "answer_text": "Juiste redenen zijn:\n− De omvang van de handel zegt niets over de welvaart per persoon.\n− Opbrengsten uit de handel komen niet ten goede aan de gehele bevolking / vloeien vaak weg naar het buitenland.\n− De omvang van de handel zegt niets over de verdeling van de opbrengst tussen regio’s.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-handelspartners-van-brazilie-antw18.png"
+    ]
+   },
+   {
+    "title": "Handelspartners van Brazilië",
+    "question_number": 19,
+    "answer_text": "Juiste argumenten tegen deze claim zijn:\n− Brazilië hoort niet bij de welvarendste landen van Zuid-Amerika.\n− Brazilië is een exporteur van grondstoffen en agrarische producten (en een importeur van vooral eindproducten).\n− Een (relatief) groot deel van de Braziliaanse bevolking leeft in armoede.\n− De politieke situatie is in Brazilië tegenwoordig relatief instabiel.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste argument"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste argument"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-handelspartners-van-brazilie-antw19.png"
+    ]
+   },
+   {
+    "title": "Handelspartners van Brazilië",
+    "question_number": 20,
+    "answer_text": "Juiste argumenten waarom het aandeel in de wereldhandel van Brazilië wel boven 1% blijft:\n− Brazilië zal profiteren van de toenemende vraag naar grondstoffen / agrarische producten.\n− Brazilië zal in toenemende mate (hoogwaardige) eindproducten gaan exporteren.\n− De welvaart / consumptie in Brazilië zal toenemen (en daarmee ook de vraag naar buitenlandse producten)\nof\nJuiste argumenten waarom het aandeel in de wereldhandel van Brazilië niet boven 1% blijft:\n− De vraag naar grondstoffen / agrarische producten zal (door recycling / verduurzaming / regionalisering van de voedselmarkt) afnemen.\n− De sociale / regionale ongelijkheid zal tot onrust / opstanden / politieke instabiliteit gaan leiden (die de handel kunnen schaden).\n− Andere landen zullen een sterkere groei van de wereldhandel doormaken (en streven Brazilië voorbij).\n− Brazilië is relatief hard getroffen door de corona-pandemie.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste argument"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste argument"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-handelspartners-van-brazilie-antw20.png"
+    ]
+   },
+   {
+    "title": "Duinen in Brazilië: Lençóis Maranhenses",
+    "question_number": 21,
+    "answer_text": "• b - a - d - c - e\n• Parnaíba",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "b - a - d - c - e"
+     },
+     {
+      "points": 1,
+      "description": "Parnaíba"
+     }
+    ],
+    "grading_note": "Als door het weglaten van een foutief geplaatste letter een verder complete en foutloze reeks ontstaat, 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-duinen-in-brazilie-lencois-maranhenses-antw21.png"
+    ]
+   },
+   {
+    "title": "Duinen in Brazilië: Lençóis Maranhenses",
+    "question_number": 22,
+    "answer_text": "• Door de harde wind gaat het zand stuiven (waardoor vegetatie geen kans heeft om te groeien)\n• Het zand houdt geen / nauwelijks water vast",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door de harde wind gaat het zand stuiven (waardoor vegetatie geen kans heeft om te groeien)"
+     },
+     {
+      "points": 1,
+      "description": "Het zand houdt geen / nauwelijks water vast"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-duinen-in-brazilie-lencois-maranhenses-antw22.png"
+    ]
+   },
+   {
+    "title": "Duinen in Brazilië: Lençóis Maranhenses",
+    "question_number": 23,
+    "answer_text": "Een juiste redenering is:\n• Veel toeristen hebben een mentaal beeld van Brazilië als land met tropische regenwouden\n• zodat toeristen eerder geneigd zijn om naar het tropische regenwoud te gaan (in plaats van dit onbekende duingebied)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Veel toeristen hebben een mentaal beeld van Brazilië als land met tropische regenwouden"
+     },
+     {
+      "points": 1,
+      "description": "zodat toeristen eerder geneigd zijn om naar het tropische regenwoud te gaan (in plaats van dit onbekende duingebied)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-duinen-in-brazilie-lencois-maranhenses-antw23.png"
+    ]
+   },
+   {
+    "title": "Waterbeleid IJsselmeer",
+    "question_number": 24,
+    "answer_text": "• Uit het antwoord moet blijken dat met de spuisluizen de waterstand in het IJsselmeer geregeld wordt / overtollig water (van het IJsselmeer op de Waddenzee) gespuid wordt\nDe juiste combinatie van natuurlijke oorzaken is:\n• grote waterafvoer op het IJsselmeer / veel neerslag in het stroomgebied van de IJssel en/of Rijn\n• (noord)westerstorm / opstuwing van water door wind",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat met de spuisluizen de waterstand in het IJsselmeer geregeld wordt / overtollig water (van het IJsselmeer op de Waddenzee) gespuid wordt"
+     },
+     {
+      "points": 1,
+      "description": "grote waterafvoer op het IJsselmeer / veel neerslag in het stroomgebied van de IJssel en/of Rijn"
+     },
+     {
+      "points": 1,
+      "description": "(noord)westerstorm / opstuwing van water door wind"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-waterbeleid-ijsselmeer-antw24.png"
+    ]
+   },
+   {
+    "title": "Waterbeleid IJsselmeer",
+    "question_number": 25,
+    "answer_text": "herfst (najaar) en winter",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "herfst (najaar) en winter"
+     }
+    ],
+    "grading_note": "Het scorepunt alleen toekennen wanneer beide seizoenen juist zijn.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-waterbeleid-ijsselmeer-antw25.png"
+    ]
+   },
+   {
+    "title": "Waterbeleid IJsselmeer",
+    "question_number": 26,
+    "answer_text": "Uit het antwoord moet blijken dat\n• in de winter op het IJsselmeer gestreefd wordt naar een laag waterpeil waardoor het gebruikt kan worden als retentiebekken\n• en in de zomer op het IJsselmeer gestreefd wordt naar een hoog waterpeil waardoor het kan dienen als zoetwaterbuffer",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in de winter op het IJsselmeer gestreefd wordt naar een laag waterpeil waardoor het gebruikt kan worden als retentiebekken"
+     },
+     {
+      "points": 1,
+      "description": "en in de zomer op het IJsselmeer gestreefd wordt naar een hoog waterpeil waardoor het kan dienen als zoetwaterbuffer"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-waterbeleid-ijsselmeer-antw26.png"
+    ]
+   },
+   {
+    "title": "Waterbeleid IJsselmeer",
+    "question_number": 27,
+    "answer_text": "• Een juiste reden waarom men het Markermeer wilde droogleggen is: door het droogleggen zou ruimte ontstaan voor bebouwing / economische activiteiten / landbouwgrond\n• Een juiste reden voor de aanleg van de Markerwadden: met de aanleg van de Markerwadden is een natuurgebied / recreatiegebied gecreëerd",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een juiste reden waarom men het Markermeer wilde droogleggen is: door het droogleggen zou ruimte ontstaan voor bebouwing / economische activiteiten / landbouwgrond"
+     },
+     {
+      "points": 1,
+      "description": "Een juiste reden voor de aanleg van de Markerwadden: met de aanleg van de Markerwadden is een natuurgebied / recreatiegebied gecreëerd"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-waterbeleid-ijsselmeer-antw27.png"
+    ]
+   },
+   {
+    "title": "Sittard: Zitterd Revisited",
+    "question_number": 28,
+    "answer_text": "Juiste redenen zijn:\n− In de historische binnenstad was onvoldoende ruimte om uit te breiden.\n− De bereikbaarheid van het centrum van de stad was achteruit gegaan.\n− De grondprijs in stadscentra is doorgaans hoog.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-sittard-zitterd-revisited-antw28.png"
+    ]
+   },
+   {
+    "title": "Sittard: Zitterd Revisited",
+    "question_number": 29,
+    "answer_text": "Uit de redenering moet blijken dat\n• de nabijheid van de (historische) binnenstad / het centrum / een station in veel steden een aantrekkelijke locatie voor woningbouw is\n• maar dat in Sittard, dat in een krimpgebied ligt / in een gebied ligt met afnemende bevolkingsaantallen, minder vraag is naar de uitbreiding van het aantal woningen",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de redenering moet blijken dat de nabijheid van de (historische) binnenstad / het centrum / een station in veel steden een aantrekkelijke locatie voor woningbouw is"
+     },
+     {
+      "points": 1,
+      "description": "maar dat in Sittard, dat in een krimpgebied ligt / in een gebied ligt met afnemende bevolkingsaantallen, minder vraag is naar de uitbreiding van het aantal woningen"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-sittard-zitterd-revisited-antw29.png"
+    ]
+   },
+   {
+    "title": "Sittard: Zitterd Revisited",
+    "question_number": 30,
+    "answer_text": "• Uit het antwoord moet een doelgroep blijken met twee van onderstaande bewonerskenmerken:\n  − Het inkomen van de doelgroep zal (relatief) hoog zijn.\n  − De huishoudensgrootte zal klein zijn (alleenstaand / koppels).\n  − De doelgroep zal voornamelijk bestaan uit 60-plussers / ouderen.\n• Juiste redenen zijn:\n  − Deze doelgroep heeft tijd / geld om in de binnenstad te spenderen / om het voorzieningenniveau (van de binnenstad) op peil te houden.\n  − Deze doelgroep levert de gemeente meer (belasting)inkomsten op.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet een doelgroep blijken met twee van onderstaande bewonerskenmerken: het inkomen van de doelgroep zal (relatief) hoog zijn / de huishoudensgrootte zal klein zijn (alleenstaand / koppels) / de doelgroep zal voornamelijk bestaan uit 60-plussers / ouderen"
+     },
+     {
+      "points": 1,
+      "description": "Juiste redenen zijn: Deze doelgroep heeft tijd / geld om in de binnenstad te spenderen / om het voorzieningenniveau (van de binnenstad) op peil te houden. / Deze doelgroep levert de gemeente meer (belasting)inkomsten op."
+     }
+    ],
+    "grading_note": "Het scorepunt alleen toekennen bij twee juiste bewonerskenmerken.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-sittard-zitterd-revisited-antw30.png"
+    ]
+   },
+   {
+    "title": "Sittard: Zitterd Revisited",
+    "question_number": 31,
+    "answer_text": "Juiste antwoorden zijn:\n− Bij Schootsvelden is gekozen voor hoogbouw, zodat veel ruimte overblijft voor openbaar groen / parken.\n− In Ligne is gekozen om verschillende (culturele) functies in een gebouw te combineren om (onder andere) studenten naar (het centrum van) de stad trekken.\n− Met de aanleg van een ondergrondse parkeergarage wordt een open / groene / overzichtelijke leefomgeving gecreëerd.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste antwoord"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste antwoord"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2022-i-sittard-zitterd-revisited-antw31.png"
+    ]
+   }
+  ]
+ }
+}
