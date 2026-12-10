@@ -1,0 +1,625 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "source": "HAVO Aardrijkskunde 2023-II",
+  "answers": [
+   {
+    "title": "Mondiale handel in plastic afval",
+    "question_number": 1,
+    "answer_text": "• Juiste redenen vanuit de economische dimensie zijn:\n  − Door economische ontwikkeling / een groeiende consumptie wordt steeds meer plastic gebruikt.\n  − Het is goedkoper om plastic afval in (semi)perifere landen te verwerken.\n  − Het vervoeren van vracht is (door technologische innovatie en schaalvergroting) steeds goedkoper / makkelijker geworden.\n• Juiste redenen vanuit de politieke dimensie zijn:\n  − In (semi)perifere landen is (milieu)wetgeving vaak minder streng.\n  − Vrijhandel / Het openstellen van grenzen maakt mondiale handel eenvoudiger.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste redenen vanuit de economische dimensie zijn: Door economische ontwikkeling / een groeiende consumptie wordt steeds meer plastic gebruikt. / Het is goedkoper om plastic afval in (semi)perifere landen te verwerken. / Het vervoeren van vracht is (door technologische innovatie en schaalvergroting) steeds goedkoper / makkelijker geworden."
+     },
+     {
+      "points": 1,
+      "description": "Juiste redenen vanuit de politieke dimensie zijn: In (semi)perifere landen is (milieu)wetgeving vaak minder streng. / Vrijhandel / Het openstellen van grenzen maakt mondiale handel eenvoudiger."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-mondiale-handel-in-plastic-afval-antw1.png"
+    ]
+   },
+   {
+    "title": "Mondiale handel in plastic afval",
+    "question_number": 2,
+    "answer_text": "Juiste redenen zijn:\n− China wilde zich niet langer profileren als afvalverwerker van de Westerse landen.\n− China had door toenemende welvaart de inkomsten uit plastic afval niet meer nodig.\n− Het verwerken van plastic afval brengt gezondheidsrisico's met zich mee.\n− Het verwerken van plastic afval gaat gepaard met milieuschade.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste reden"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste reden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-mondiale-handel-in-plastic-afval-antw2.png"
+    ]
+   },
+   {
+    "title": "Mondiale handel in plastic afval",
+    "question_number": 3,
+    "answer_text": "uitspraak 1: onjuist\nuitspraak 2: onjuist\nuitspraak 3: juist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-mondiale-handel-in-plastic-afval-antw3.png"
+    ]
+   },
+   {
+    "title": "Mondiale handel in plastic afval",
+    "question_number": 4,
+    "answer_text": "• Uit het antwoord moet blijken dat het plastic afval vanuit centrumlanden naar (semi)perifere landen wordt geëxporteerd (mondiaal schaalniveau)\n• Uit het antwoord moet blijken dat het plastic afval binnen de (semi)perifere landen in perifere gebieden / buitenwijken terechtkomt (lokaal / regionaal schaalniveau)\n• Uit het antwoord moet blijken dat toekomstige generaties te maken zullen krijgen met de gevolgen van vervuiling door plastic afval",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat het plastic afval vanuit centrumlanden naar (semi)perifere landen wordt geëxporteerd (mondiaal schaalniveau)"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat het plastic afval binnen de (semi)perifere landen in perifere gebieden / buitenwijken terechtkomt (lokaal / regionaal schaalniveau)"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat toekomstige generaties te maken zullen krijgen met de gevolgen van vervuiling door plastic afval"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-mondiale-handel-in-plastic-afval-antw4.png"
+    ]
+   },
+   {
+    "title": "Bevolking en economische groei in India en Groot-Brittannië",
+    "question_number": 5,
+    "answer_text": "• Uit het antwoord moet blijken dat India in het wereldsysteem tegenwoordig een semi-perifere positie inneemt en dat de afnemende bevolkingsgroei / het dalend geboorte- en sterftecijfer daar een kenmerk van is\n• Uit het antwoord moet blijken dat Groot-Brittannië in het wereldsysteem een centrumpositie inneemt en dat de nauwelijks groeiende bevolking / de afnemende bevolkingsgroei daar een kenmerk van is",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat India in het wereldsysteem tegenwoordig een semi-perifere positie inneemt en dat de afnemende bevolkingsgroei / het dalend geboorte- en sterftecijfer daar een kenmerk van is"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat Groot-Brittannië in het wereldsysteem een centrumpositie inneemt en dat de nauwelijks groeiende bevolking / de afnemende bevolkingsgroei daar een kenmerk van is"
+     }
+    ],
+    "grading_note": "Alleen indien per land de positie in het wereldsysteem in combinatie met een gegeven uit bron 3 juist is, 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-bevolking-en-economische-groei-in-india-en-groot-brittannie-antw5.png"
+    ]
+   },
+   {
+    "title": "Bevolking en economische groei in India en Groot-Brittannië",
+    "question_number": 6,
+    "answer_text": "• Uit het antwoord moet blijken dat in India tussen 1970 en 2020 het aandeel kinderen / het geboortecijfer / het aantal kinderen per vrouw afnam\n• Uit het antwoord moet blijken dat in India na 2050 het aandeel ouderen / de vergrijzing toeneemt",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in India tussen 1970 en 2020 het aandeel kinderen / het geboortecijfer / het aantal kinderen per vrouw afnam"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in India na 2050 het aandeel ouderen / de vergrijzing toeneemt"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-bevolking-en-economische-groei-in-india-en-groot-brittannie-antw6.png"
+    ]
+   },
+   {
+    "title": "Bevolking en economische groei in India en Groot-Brittannië",
+    "question_number": 7,
+    "answer_text": "Een juiste redenering is:\n• Door het koloniale verleden spreken veel Indiërs Engels / zijn er nauwe contacten tussen Groot-Brittannië en India\n• zodat Indiërs relatief makkelijk kunnen migreren naar Groot-Brittannië om daar te werken (en daarmee de beroepsbevolking vergroten)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door het koloniale verleden spreken veel Indiërs Engels / zijn er nauwe contacten tussen Groot-Brittannië en India"
+     },
+     {
+      "points": 1,
+      "description": "zodat Indiërs relatief makkelijk kunnen migreren naar Groot-Brittannië om daar te werken (en daarmee de beroepsbevolking vergroten)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-bevolking-en-economische-groei-in-india-en-groot-brittannie-antw7.png"
+    ]
+   },
+   {
+    "title": "Bevolking en economische groei in India en Groot-Brittannië",
+    "question_number": 8,
+    "answer_text": "Ik ben het eens met de stelling.\nJuiste argumenten voor de stelling zijn:\n− Veel Indiërs spreken Engels.\n− De loonkosten / productiekosten zijn in India relatief laag.\n− Een groot aantal Indiërs is relatief goed geschoold.\nof\nIk ben het oneens met de stelling.\nJuiste argumenten tegen de stelling zijn:\n− Veel Indiërs vertrekken naar het buitenland om daar te werken. / Er is sprake van braindrain.\n− De sociale ongelijkheid (tussen mannen en vrouwen) in India is groot.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste argument"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste argument"
+     }
+    ],
+    "grading_note": "Per juist argument 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-bevolking-en-economische-groei-in-india-en-groot-brittannie-antw8.png"
+    ]
+   },
+   {
+    "title": "Death Valley",
+    "question_number": 9,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• in de omgeving van Death Valley rek / spanning in de aardkorst zit\n• waarbij (afschuivings)breuken ontstaan zijn\n• waarlangs een gebied naar beneden gezakt is / waarbij een slenk gevormd is",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de beschrijving moet blijken dat in de omgeving van Death Valley rek / spanning in de aardkorst zit"
+     },
+     {
+      "points": 1,
+      "description": "waarbij (afschuivings)breuken ontstaan zijn"
+     },
+     {
+      "points": 1,
+      "description": "waarlangs een gebied naar beneden gezakt is / waarbij een slenk gevormd is"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-death-valley-antw9.png"
+    ]
+   },
+   {
+    "title": "Death Valley",
+    "question_number": 10,
+    "answer_text": "De juiste oorzaken zijn:\n• Death Valley ligt in een gebied waar vaak hoge(lucht)drukgebieden overheersen\n• Death Valley ligt aan de lijzijde van gebergten / in een bekken",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Death Valley ligt in een gebied waar vaak hoge(lucht)drukgebieden overheersen"
+     },
+     {
+      "points": 1,
+      "description": "Death Valley ligt aan de lijzijde van gebergten / in een bekken"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-death-valley-antw10.png"
+    ]
+   },
+   {
+    "title": "Death Valley",
+    "question_number": 11,
+    "answer_text": "verzilting",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "verzilting"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-death-valley-antw11.png"
+    ]
+   },
+   {
+    "title": "Death Valley",
+    "question_number": 12,
+    "answer_text": "Een juiste beschrijving moet onderstaande drie stappen bevatten:\n• In de gebergten rondom Badwater Basin worden gesteenten door verwering en/of erosie afgebroken\n• Het verweringsmateriaal wordt naar beneden getransporteerd\n• Het verweringsmateriaal sedimenteert aan de rand van Badwater Basin",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In de gebergten rondom Badwater Basin worden gesteenten door verwering en/of erosie afgebroken"
+     },
+     {
+      "points": 1,
+      "description": "Het verweringsmateriaal wordt naar beneden getransporteerd"
+     },
+     {
+      "points": 1,
+      "description": "Het verweringsmateriaal sedimenteert aan de rand van Badwater Basin"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-death-valley-antw12.png"
+    ]
+   },
+   {
+    "title": "Fukutoku een nieuw Japans eiland",
+    "question_number": 13,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• de Pacifische plaat onder de Filipijnse plaat schuift / er subductie plaatsvindt van de Pacifische plaat onder de Filipijnse plaat\n• waarbij magma ontstaat dat opstijgt",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de beschrijving moet blijken dat de Pacifische plaat onder de Filipijnse plaat schuift / er subductie plaatsvindt van de Pacifische plaat onder de Filipijnse plaat"
+     },
+     {
+      "points": 1,
+      "description": "waarbij magma ontstaat dat opstijgt"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-fukutoku-een-nieuw-japans-eiland-antw13.png"
+    ]
+   },
+   {
+    "title": "Fukutoku een nieuw Japans eiland",
+    "question_number": 14,
+    "answer_text": "Taipei (Taiwan)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Taipei (Taiwan)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-fukutoku-een-nieuw-japans-eiland-antw14.png"
+    ]
+   },
+   {
+    "title": "Fukutoku een nieuw Japans eiland",
+    "question_number": 15,
+    "answer_text": "Saporro a\nTaipei c\nTitizima b\nTokyo d",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-fukutoku-een-nieuw-japans-eiland-antw15.png"
+    ]
+   },
+   {
+    "title": "Fukutoku een nieuw Japans eiland",
+    "question_number": 16,
+    "answer_text": "Juiste factoren zijn:\n− de mate van erosie en/of verwering\n− de grootte van het eiland\n− de samenstelling / hardheid van het gesteente\n− de aanvoer van nieuw magma\n− de mate van zeespiegelstijging",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste factor"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste factor"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-fukutoku-een-nieuw-japans-eiland-antw16.png"
+    ]
+   },
+   {
+    "title": "De plaats Sinop in Mato Grosso",
+    "question_number": 17,
+    "answer_text": "a relatief onontgonnen gebied\nb gebied met recent ontwikkelde grootschalige landbouw\nc economisch kerngebied van Brazilië\nd als eerst ontgonnen als landbouwgebied",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-plaats-sinop-in-mato-grosso-antw17.png"
+    ]
+   },
+   {
+    "title": "De plaats Sinop in Mato Grosso",
+    "question_number": 18,
+    "answer_text": "Een juiste redenering is:\n• In Mato Grosso vinden de laatste decennia veel nieuwe economische activiteiten plaats / wordt de laatste decennia veel nieuwe landbouwgrond gekoloniseerd\n• zodat in de steden werkgelegenheid ontstaat en veel mensen naar de steden trekken / wegtrekken vanuit het platteland",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "In Mato Grosso vinden de laatste decennia veel nieuwe economische activiteiten plaats / wordt de laatste decennia veel nieuwe landbouwgrond gekoloniseerd"
+     },
+     {
+      "points": 1,
+      "description": "zodat in de steden werkgelegenheid ontstaat en veel mensen naar de steden trekken / wegtrekken vanuit het platteland"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-plaats-sinop-in-mato-grosso-antw18.png"
+    ]
+   },
+   {
+    "title": "De plaats Sinop in Mato Grosso",
+    "question_number": 19,
+    "answer_text": "• Uit het antwoord moet blijken dat in Mato Grosso vooral soja / een grondstof voor veevoer wordt verbouwd\n• Uit het antwoord moet blijken dat Sinop het dienstencentrum / het industrieel centrum / het logistieke knooppunt in Mato Grosso is",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in Mato Grosso vooral soja / een grondstof voor veevoer wordt verbouwd"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat Sinop het dienstencentrum / het industrieel centrum / het logistieke knooppunt in Mato Grosso is"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-plaats-sinop-in-mato-grosso-antw19.png"
+    ]
+   },
+   {
+    "title": "De plaats Sinop in Mato Grosso",
+    "question_number": 20,
+    "answer_text": "Een juiste redenering is:\n• door economische groei trekken zowel rijkere als armere migranten naar Sinop / door economische groei neemt (in Brazilië) de ongelijkheid tussen mensen vaak toe\n• zodat in Sinop zowel gated communities als favela’s / zelfbouwbouwwijken ontstaan",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "door economische groei trekken zowel rijkere als armere migranten naar Sinop / door economische groei neemt (in Brazilië) de ongelijkheid tussen mensen vaak toe"
+     },
+     {
+      "points": 1,
+      "description": "zodat in Sinop zowel gated communities als favela’s / zelfbouwbouwwijken ontstaan"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-plaats-sinop-in-mato-grosso-antw20.png"
+    ]
+   },
+   {
+    "title": "Landschappen langs de kust van Brazilië",
+    "question_number": 21,
+    "answer_text": "a 4\nb 3\nc 2\nd 1",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-landschappen-langs-de-kust-van-brazilie-antw21.png"
+    ]
+   },
+   {
+    "title": "Landschappen langs de kust van Brazilië",
+    "question_number": 22,
+    "answer_text": "• locatie 3\n• Juiste antwoorden\n  waarom locatie 1 niet bij dit klimaatdiagram hoort, zijn:\n  − Op locatie 1 is de gemiddelde temperatuur hoger / zijn nauwelijks schommelingen in de temperatuur.\n  − Op locatie 1 valt het hele jaar door meer neerslag / Locatie 1 heeft geen droge periode.\n  waarom locatie 2 niet bij dit klimaatdiagram hoort, zijn:\n  − Op locatie 2 is de temperatuur het hele jaar door hoger.\n  − Op locatie 2 valt minder neerslag.\n  waarom locatie 4 niet bij dit klimaatdiagram hoort, zijn:\n  − Op locatie 4 is de gemiddelde temperatuur lager / zijn er grotere schommelingen in de temperatuur.\n  − Op locatie 4 valt in januari minder neerslag.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "locatie 3"
+     },
+     {
+      "points": 1,
+      "description": "eerste juiste antwoord waarom een locatie niet bij dit klimaatdiagram hoort"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste antwoord waarom een (andere) locatie niet bij dit klimaatdiagram hoort"
+     }
+    ],
+    "grading_note": "Per juist antwoord 1 scorepunt toekennen, mits elk van een verschillende locatie.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-landschappen-langs-de-kust-van-brazilie-antw22.png"
+    ]
+   },
+   {
+    "title": "Landschappen langs de kust van Brazilië",
+    "question_number": 23,
+    "answer_text": "Hoogland van Brazilië",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Hoogland van Brazilië"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-landschappen-langs-de-kust-van-brazilie-antw23.png"
+    ]
+   },
+   {
+    "title": "Landschappen langs de kust van Brazilië",
+    "question_number": 24,
+    "answer_text": "• mangrove\n• Juiste voordelen zijn:\n  − De plantenwortels houden sediment vast / zorgen voor een stabiele kustlijn / afname van erosie (door golfwerking).\n  − Mangroven breken de kracht van een stormvloed / eventuele tsunami.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "mangrove"
+     },
+     {
+      "points": 1,
+      "description": "Juiste voordelen zijn: De plantenwortels houden sediment vast / zorgen voor een stabiele kustlijn / afname van erosie (door golfwerking). / Mangroven breken de kracht van een stormvloed / eventuele tsunami."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-landschappen-langs-de-kust-van-brazilie-antw24.png"
+    ]
+   },
+   {
+    "title": "De Gelderse Poort",
+    "question_number": 25,
+    "answer_text": "uitspraak 1: onjuist\nuitspraak 2: juist\nuitspraak 3: onjuist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-gelderse-poort-antw25.png"
+    ]
+   },
+   {
+    "title": "De Gelderse Poort",
+    "question_number": 26,
+    "answer_text": "Een juiste uitleg is:\n• Door klimaatverandering wordt de kans op (extreme) droogte groter / neemt de neerslagintensiteit toe (oorzaak)\n• waardoor de schommelingen tussen laagwater en piekafvoer groter worden (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door klimaatverandering wordt de kans op (extreme) droogte groter / neemt de neerslagintensiteit toe (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de schommelingen tussen laagwater en piekafvoer groter worden (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-gelderse-poort-antw26.png"
+    ]
+   },
+   {
+    "title": "De Gelderse Poort",
+    "question_number": 27,
+    "answer_text": "• Juiste vormen van rivierbedverruiming zijn:\n  − verdieping van de stroomgeul\n  − dijkverlegging\n  − nevengeulen aanleggen\n• Juiste redenen zijn:\n  − Aan de noordkant is (in tegenstelling tot de zuidkant) ruimte voor uiterwaardvergraving. / Aan de zuidkant ligt Millingen.\n  − Aan de noordkant ligt nog een oude stroomgeul / liggen relatief laaggelegen gebieden.\n  − Ten zuiden van de Rijn bij de Rijnwaardense uiterwaarden ligt Duitsland (en daar kunnen vanuit Nederlandse instanties geen maatregelen getroffen worden).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste vormen van rivierbedverruiming zijn: verdieping van de stroomgeul / dijkverlegging / nevengeulen aanleggen"
+     },
+     {
+      "points": 1,
+      "description": "Juiste redenen zijn: Aan de noordkant is (in tegenstelling tot de zuidkant) ruimte voor uiterwaardvergraving. / Aan de zuidkant ligt Millingen. / Aan de noordkant ligt nog een oude stroomgeul / liggen relatief laaggelegen gebieden. / Ten zuiden van de Rijn bij de Rijnwaardense uiterwaarden ligt Duitsland (en daar kunnen vanuit Nederlandse instanties geen maatregelen getroffen worden)."
+     }
+    ],
+    "grading_note": "Alleen als twee vormen van rivierbedverruiming juist zijn 1 scorepunt toekennen.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-gelderse-poort-antw27.png"
+    ]
+   },
+   {
+    "title": "De Gelderse Poort",
+    "question_number": 28,
+    "answer_text": "• Een juist antwoord is: bij hoogwater moet het water zo snel mogelijk worden afgevoerd\n• Juiste antwoorden zijn:\n  − Om de toestroom van water naar de IJssel / het IJsselmeer te waarborgen.\n  − Om het waterpeil in de Neder-Rijn en de Lek te waarborgen (voor de scheepvaart).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een juist antwoord is: bij hoogwater moet het water zo snel mogelijk worden afgevoerd"
+     },
+     {
+      "points": 1,
+      "description": "Juiste antwoorden zijn: Om de toestroom van water naar de IJssel / het IJsselmeer te waarborgen. / Om het waterpeil in de Neder-Rijn en de Lek te waarborgen (voor de scheepvaart)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-gelderse-poort-antw28.png"
+    ]
+   },
+   {
+    "title": "De Enka in Ede",
+    "question_number": 29,
+    "answer_text": "• Een juiste reden op nationaal schaalniveau is: Ede ligt centraal in Nederland. / Vanuit Ede zijn meerdere grote steden goed bereikbaar\n• Juiste redenen op lokaal schaalniveau is:\n  − De Enka ligt dicht bij een natuurgebied.\n  − De Enka ligt vlak bij een station.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een juiste reden op nationaal schaalniveau is: Ede ligt centraal in Nederland. / Vanuit Ede zijn meerdere grote steden goed bereikbaar"
+     },
+     {
+      "points": 1,
+      "description": "Juiste redenen op lokaal schaalniveau is: De Enka ligt dicht bij een natuurgebied. / De Enka ligt vlak bij een station."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-enka-in-ede-antw29.png"
+    ]
+   },
+   {
+    "title": "De Enka in Ede",
+    "question_number": 30,
+    "answer_text": "• Juiste argumenten die ondernemers hebben, zijn:\n  − Meer inwoners betekent een grotere afzetmarkt.\n  − Meer inwoners betekent een ruimere arbeidsmarkt.\n• Juiste argumenten die bewoners van Ede hebben, zijn:\n  − Door de komst van nieuwe inwoners zal de druk op de huizenmarkt toenemen / zullen de huizenprijzen stijgen.\n  − Door de komst van nieuwe inwoners kan de lokale cultuur / de lokale normen en waarden onder druk komen te staan.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste argumenten die ondernemers hebben, zijn: Meer inwoners betekent een grotere afzetmarkt. / Meer inwoners betekent een ruimere arbeidsmarkt."
+     },
+     {
+      "points": 1,
+      "description": "Juiste argumenten die bewoners van Ede hebben, zijn: Door de komst van nieuwe inwoners zal de druk op de huizenmarkt toenemen / zullen de huizenprijzen stijgen. / Door de komst van nieuwe inwoners kan de lokale cultuur / de lokale normen en waarden onder druk komen te staan."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-enka-in-ede-antw30.png"
+    ]
+   },
+   {
+    "title": "De Enka in Ede",
+    "question_number": 31,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• De Enka een (nieuwe) wijk is met vooral (ruime) eengezinswoningen\n• waardoor er vooral jonge gezinnen / mensen tussen de 25 en 45 jaar wonen\n• en het geboortecijfer in deze wijk hoog is / het cohort 0-5 jaar groot is / de cohorten vanaf 45 jaar klein zijn (ten opzichte van de rest van Ede)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit de beschrijving moet blijken dat De Enka een (nieuwe) wijk is met vooral (ruime) eengezinswoningen"
+     },
+     {
+      "points": 1,
+      "description": "waardoor er vooral jonge gezinnen / mensen tussen de 25 en 45 jaar wonen"
+     },
+     {
+      "points": 1,
+      "description": "en het geboortecijfer in deze wijk hoog is / het cohort 0-5 jaar groot is / de cohorten vanaf 45 jaar klein zijn (ten opzichte van de rest van Ede)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-enka-in-ede-antw31.png"
+    ]
+   },
+   {
+    "title": "De Enka in Ede",
+    "question_number": 32,
+    "answer_text": "• publiek-private samenwerking\n• Juiste voordelen zijn:\n  − Bedrijven hebben inspraak in gemeentelijke plannen / kunnen deelnemen aan politieke besluitvorming.\n  − Bedrijven kunnen kennis uitwisselen met kennisinstellingen / universiteiten.\n  − Bedrijven kunnen projectkosten delen met andere instanties.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "publiek-private samenwerking"
+     },
+     {
+      "points": 1,
+      "description": "Juiste voordelen zijn: Bedrijven hebben inspraak in gemeentelijke plannen / kunnen deelnemen aan politieke besluitvorming. / Bedrijven kunnen kennis uitwisselen met kennisinstellingen / universiteiten. / Bedrijven kunnen projectkosten delen met andere instanties."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2023-ii-de-enka-in-ede-antw32.png"
+    ]
+   }
+  ]
+ }
+}
