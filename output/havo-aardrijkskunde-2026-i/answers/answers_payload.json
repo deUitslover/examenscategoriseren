@@ -1,0 +1,640 @@
+{
+ "payload": {
+  "subject_name": "Aardrijkskunde",
+  "level": "HAVO",
+  "source": "HAVO Aardrijkskunde 2026-I",
+  "answers": [
+   {
+    "title": "De wereld van Nutella",
+    "question_number": 1,
+    "answer_text": "1 b\n2 d\n3 c\n4 a",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-wereld-van-nutella-antw1.png"
+    ]
+   },
+   {
+    "title": "De wereld van Nutella",
+    "question_number": 2,
+    "answer_text": "Voorbeelden van een juiste redenering zijn:\n• De voedingsmiddelenindustrie werkt met grondstoffen en/of eindproducten die (in tegenstelling tot grondstoffen en/of eindproducten voor de kledingindustrie) vaak niet lang houdbaar zijn,\n• zodat grondstoffen dicht bij het afzetgebied verwerkt moeten worden / vervoer over lange afstanden moeilijk is.\nof\n• De voedingsmiddelenindustrie is minder arbeidsintensief dan de kledingindustrie,\n• zodat het uitbesteden van productie aan landen buiten het afzetgebied niet efficiënter is.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De voedingsmiddelenindustrie werkt met grondstoffen en/of eindproducten die (in tegenstelling tot grondstoffen en/of eindproducten voor de kledingindustrie) vaak niet lang houdbaar zijn, / De voedingsmiddelenindustrie is minder arbeidsintensief dan de kledingindustrie,"
+     },
+     {
+      "points": 1,
+      "description": "zodat grondstoffen dicht bij het afzetgebied verwerkt moeten worden / vervoer over lange afstanden moeilijk is. / zodat het uitbesteden van productie aan landen buiten het afzetgebied niet efficiënter is."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-wereld-van-nutella-antw2.png"
+    ]
+   },
+   {
+    "title": "De wereld van Nutella",
+    "question_number": 3,
+    "answer_text": "• Een voorbeeld van een juiste reden vanuit de economische dimensie is: mensen die Nutella kunnen betalen, worden al bereikt / de afzetmarkt in Europa is verzadigd.\n• Voorbeelden van een juiste reden vanuit de demografische dimensie zijn:\n– Het aantal inwoners / De bevolkingsgroei van Europa stagneert.\n– Het aantal kinderen in Europa neemt af.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juiste reden vanuit de economische dimensie is: mensen die Nutella kunnen betalen, worden al bereikt / de afzetmarkt in Europa is verzadigd."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juiste reden vanuit de demografische dimensie zijn: Het aantal inwoners / De bevolkingsgroei van Europa stagneert. / Het aantal kinderen in Europa neemt af."
+     }
+    ],
+    "grading_note": "Aan antwoorden die ingaan op Afrika en/of Azië mogen geen scorepunten worden toegekend.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-wereld-van-nutella-antw3.png"
+    ]
+   },
+   {
+    "title": "De wereld van Nutella",
+    "question_number": 4,
+    "answer_text": "• Een voorbeeld van een juist argument vóór de stelling is: Nutella wordt vanuit de westerse wereld over de rest van de wereld verspreid.\n• Een voorbeeld van een juist argument tegen de stelling is: Nutella / Ferrero is een Italiaans / geen Amerikaans bedrijf.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist argument vóór de stelling is: Nutella wordt vanuit de westerse wereld over de rest van de wereld verspreid."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist argument tegen de stelling is: Nutella / Ferrero is een Italiaans / geen Amerikaans bedrijf."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-wereld-van-nutella-antw4.png"
+    ]
+   },
+   {
+    "title": "De Passport Power Index",
+    "question_number": 5,
+    "answer_text": "• Uit het antwoord moet blijken dat overheden steeds vaker afspraken maken om de toegang tot elkaars land (voor mensen) te verbeteren.\n• Uit het antwoord moet blijken dat mensen (met een paspoort) uit centrumlanden / welvarende landen tot meer landen toegang hebben dan mensen (met een paspoort) uit perifere / minder welvarende landen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat overheden steeds vaker afspraken maken om de toegang tot elkaars land (voor mensen) te verbeteren."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat mensen (met een paspoort) uit centrumlanden / welvarende landen tot meer landen toegang hebben dan mensen (met een paspoort) uit perifere / minder welvarende landen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-passport-power-index-antw5.png"
+    ]
+   },
+   {
+    "title": "De Passport Power Index",
+    "question_number": 6,
+    "answer_text": "• Uit het antwoord moet blijken dat landen met een positief migratiesaldo in het algemeen een hoge positie op de Passport Power Index hebben / dat landen met een negatief migratiesaldo in het algemeen een lage positie op de Passport Power Index hebben.\n• Zuid-Amerika",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat landen met een positief migratiesaldo in het algemeen een hoge positie op de Passport Power Index hebben / dat landen met een negatief migratiesaldo in het algemeen een lage positie op de Passport Power Index hebben."
+     },
+     {
+      "points": 1,
+      "description": "Zuid-Amerika"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-passport-power-index-antw6.png"
+    ]
+   },
+   {
+    "title": "De Passport Power Index",
+    "question_number": 7,
+    "answer_text": "Voorbeelden van een juiste redenering zijn:\n• De Verenigde Arabische Emiraten is door de olie-inkomsten (zeer) welvarend geworden,\n• zodat andere landen hun grenzen graag openstellen voor inwoners van de Verenigde Arabische Emiraten.\nof\n• Veel landen hebben interesse in de olievoorraden van de Verenigde Arabische Emiraten,\n• zodat overheden willen samenwerken met de Verenigde Arabische Emiraten.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De Verenigde Arabische Emiraten is door de olie-inkomsten (zeer) welvarend geworden, / Veel landen hebben interesse in de olievoorraden van de Verenigde Arabische Emiraten,"
+     },
+     {
+      "points": 1,
+      "description": "zodat andere landen hun grenzen graag openstellen voor inwoners van de Verenigde Arabische Emiraten. / zodat overheden willen samenwerken met de Verenigde Arabische Emiraten."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-passport-power-index-antw7.png"
+    ]
+   },
+   {
+    "title": "De Passport Power Index",
+    "question_number": 8,
+    "answer_text": "Afghanistan d\nChina c\nDuitsland a\nVenezuela b",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "vier juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "drie of twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-passport-power-index-antw8.png"
+    ]
+   },
+   {
+    "title": "Vulkanisme op Java, Indonesië",
+    "question_number": 9,
+    "answer_text": "C / in zuidelijke richting",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "C / in zuidelijke richting"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-vulkanisme-op-java-indonesie-antw9.png"
+    ]
+   },
+   {
+    "title": "Vulkanisme op Java, Indonesië",
+    "question_number": 10,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• er subductie plaatsvindt van de (Indisch-)Australische plaat onder de Chinese plaat / de (Indisch-)Australische plaat onder de Chinese plaat wordt getrokken,\n• waarbij gesmolten (mantel)gesteente naar het aardoppervlak stijgt.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "er subductie plaatsvindt van de (Indisch-)Australische plaat onder de Chinese plaat / de (Indisch-)Australische plaat onder de Chinese plaat wordt getrokken,"
+     },
+     {
+      "points": 1,
+      "description": "waarbij gesmolten (mantel)gesteente naar het aardoppervlak stijgt."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-vulkanisme-op-java-indonesie-antw10.png"
+    ]
+   },
+   {
+    "title": "Vulkanisme op Java, Indonesië",
+    "question_number": 11,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• gesteenten door verwering / erosie worden afgebroken\n• en dat de sedimenten in de laagte van de krater ophopen / door de calderarand worden tegengehouden.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "gesteenten door verwering / erosie worden afgebroken"
+     },
+     {
+      "points": 1,
+      "description": "en dat de sedimenten in de laagte van de krater ophopen / door de calderarand worden tegengehouden."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-vulkanisme-op-java-indonesie-antw11.png"
+    ]
+   },
+   {
+    "title": "Vulkanisme op Java, Indonesië",
+    "question_number": 12,
+    "answer_text": "• boreale zone\n• Uit het antwoord moet blijken dat het op grote hoogte / op de top van de Semeru koud genoeg is voor naaldbomen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "boreale zone"
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat het op grote hoogte / op de top van de Semeru koud genoeg is voor naaldbomen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-vulkanisme-op-java-indonesie-antw12.png"
+    ]
+   },
+   {
+    "title": "Vulkanisme op Java, Indonesië",
+    "question_number": 13,
+    "answer_text": "Voorbeelden van juiste oorzaken zijn:\n– De hellingen van de Semeru zijn steil.\n– De Semeru ligt in een gebied waar veel neerslag valt.\n– Bij de Semeru zijn vaak aardbevingen (waardoor aardverschuivingen ontstaan).\n– Op de hellingen ligt losliggend materiaal.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oorzaak"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oorzaak"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-vulkanisme-op-java-indonesie-antw13.png"
+    ]
+   },
+   {
+    "title": "Just digg it!",
+    "question_number": 14,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• in Kenia en Tanzania extensieve veeteelt en/of zelfvoorzienende landbouw plaatsvindt,\n• waarbij overbeweiding / ontbossing plaatsvindt,\n• waardoor de bodem / water niet meer vastgehouden wordt (en het landschap verstuift / verdroogt).\nof\n• in Kenia en Tanzania handelsgewassen (zoals snijbloemen, sisal en koffie) worden verbouwd,\n• waarbij veel water gebruikt wordt,\n• en er verdroging plaatsvindt.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "in Kenia en Tanzania extensieve veeteelt en/of zelfvoorzienende landbouw plaatsvindt, / in Kenia en Tanzania handelsgewassen (zoals snijbloemen, sisal en koffie) worden verbouwd,"
+     },
+     {
+      "points": 1,
+      "description": "waarbij overbeweiding / ontbossing plaatsvindt, / waarbij veel water gebruikt wordt,"
+     },
+     {
+      "points": 1,
+      "description": "waardoor de bodem / water niet meer vastgehouden wordt (en het landschap verstuift / verdroogt). / en er verdroging plaatsvindt."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-just-digg-it-antw14.png"
+    ]
+   },
+   {
+    "title": "Just digg it!",
+    "question_number": 15,
+    "answer_text": "• Juiste voorbeelden van manieren waarop vegetatie op lokaal schaalniveau voor verkoeling kan zorgen, zijn:\n– Vegetatie zorgt voor schaduw.\n– Verdamping van water (uit de vegetatie) verkoelt.\n• Uit het antwoord op mondiaal schaalniveau moet blijken dat vegetatie koolstofdioxide / broeikasgassen uit de lucht opneemt.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste voorbeelden van manieren waarop vegetatie op lokaal schaalniveau voor verkoeling kan zorgen, zijn: Vegetatie zorgt voor schaduw. / Verdamping van water (uit de vegetatie) verkoelt."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord op mondiaal schaalniveau moet blijken dat vegetatie koolstofdioxide / broeikasgassen uit de lucht opneemt."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-just-digg-it-antw15.png"
+    ]
+   },
+   {
+    "title": "Just digg it!",
+    "question_number": 16,
+    "answer_text": "Voorbeelden van juiste oorzaken zijn:\n– Het (regen)water blijft in de water bunds staan / spoelt de bodem niet weg.\n– Het (regen)water kan infiltreren in de opengebroken grond.\n– Planten kunnen beter wortelen in de opengebroken grond.\n– Water bunds bevorderen de (bodem)vruchtbaarheid.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste oorzaak"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste oorzaak"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-just-digg-it-antw16.png"
+    ]
+   },
+   {
+    "title": "Just digg it!",
+    "question_number": 17,
+    "answer_text": "Uit de beschrijving moet blijken dat\n• het zuiden van Kenia vlak bij de evenaar ligt,\n• waar de intertropische convergentiezone (ITCZ) / het tropisch lagedrukgebied twee keer per jaar passeert.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "het zuiden van Kenia vlak bij de evenaar ligt,"
+     },
+     {
+      "points": 1,
+      "description": "waar de intertropische convergentiezone (ITCZ) / het tropisch lagedrukgebied twee keer per jaar passeert."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-just-digg-it-antw17.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 18,
+    "answer_text": "foto b",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "foto b"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw18.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 19,
+    "answer_text": "• Voorbeelden van juiste verschillen zijn:\n– De temperatuur in Montanhas de Tumucumaque is gedurende het jaar gelijkmatiger dan in Tijuca.\n– De gemiddelde jaarlijkse hoeveelheid neerslag in Montanhas de Tumucumaque is hoger dan in Tijuca.\n– In Montanhas de Tumucumaque is minder verschil tussen een droge en een natte tijd dan in Tijuca.\n• Voorbeelden van een juiste oorzaak zijn:\n– Montanhas de Tumucumaque ligt dichter bij de evenaar dan Tijuca.\n– Montanhas de Tumucumaque en Tijuca liggen op verschillende breedte.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "eerste juiste verschil"
+     },
+     {
+      "points": 1,
+      "description": "tweede juiste verschil"
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juiste oorzaak zijn: Montanhas de Tumucumaque ligt dichter bij de evenaar dan Tijuca. / Montanhas de Tumucumaque en Tijuca liggen op verschillende breedte."
+     }
+    ],
+    "grading_note": "Per juist verschil 1 scorepunt toekennen.\nAls bij de eerste deelscore alleen wordt ingegaan op de neerslagverschillen kan bij de tweede deelscore worden ingegaan op de ligging van de ITCZ.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw19.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 20,
+    "answer_text": "• Uit het antwoord moet blijken dat de nationale parken in het economisch kerngebied kleiner (zie bron 11) én ouder zijn (zie bron 14) dan de nationale parken in het Amazonegebied.\n• Een voorbeeld van een juiste reden voor kleinere nationale parken in het economisch kerngebied is: in het economisch kerngebied was veel grondgebied al ingenomen door bebouwing / was minder ruimte voor natuur.\n• Een voorbeeld van een juiste reden voor oudere nationale parken in het economisch kerngebied is: in het economisch kerngebied kwam de natuur eerder onder druk te staan / bestond eerder de behoefte om de natuur te beschermen dan in het Amazonegebied.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de nationale parken in het economisch kerngebied kleiner (zie bron 11) én ouder zijn (zie bron 14) dan de nationale parken in het Amazonegebied."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juiste reden voor kleinere nationale parken in het economisch kerngebied is: in het economisch kerngebied was veel grondgebied al ingenomen door bebouwing / was minder ruimte voor natuur."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juiste reden voor oudere nationale parken in het economisch kerngebied is: in het economisch kerngebied kwam de natuur eerder onder druk te staan / bestond eerder de behoefte om de natuur te beschermen dan in het Amazonegebied."
+     }
+    ],
+    "grading_note": "Het scorepunt alleen toekennen als beide verschillen juist zijn.\nAan juiste antwoorden die uitgaan van het Amazonegebied in plaats van het economisch kerngebied dienen scorepunten toegekend te worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw20.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 21,
+    "answer_text": "Voorbeelden van een juiste redenering zijn:\n• De Braziliaanse overheid kan verschillende soorten natuurgebieden en/of landschappen aanwijzen als nationaal parken,\n• zodat het stereotiepe beeld van Brazilië als land met voornamelijk tropisch regenwoud geografischer / vollediger kan worden.\nof\n• De Braziliaanse overheid beschermt natuurgebieden en/of landschappen door ze aan te wijzen als nationale parken,\n• zodat het stereotiepe beeld van Brazilië als land waar de biodiversiteit wordt aangetast, kan worden genuanceerd.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "De Braziliaanse overheid kan verschillende soorten natuurgebieden en/of landschappen aanwijzen als nationaal parken, / De Braziliaanse overheid beschermt natuurgebieden en/of landschappen door ze aan te wijzen als nationale parken,"
+     },
+     {
+      "points": 1,
+      "description": "zodat het stereotiepe beeld van Brazilië als land met voornamelijk tropisch regenwoud geografischer / vollediger kan worden. / zodat het stereotiepe beeld van Brazilië als land waar de biodiversiteit wordt aangetast, kan worden genuanceerd."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw21.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 22,
+    "answer_text": "• Juiste voorbeelden van een voordeel voor de Braziliaanse overheid zijn:\n– De Braziliaanse overheid hoeft niet zelf (met belastinggeld) te investeren in de nationale parken.\n– De Braziliaanse overheid kan door de verkoop van exploitatierechten van de nationale parken geld verdienen.\n• Voorbeelden van een juist antwoord zijn:\n– Brazilië heeft nationale parken die grenzen aan andere landen.\n– Brazilië wil internationale afspraken nakomen / maken die de natuur beschermen.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Juiste voorbeelden van een voordeel voor de Braziliaanse overheid zijn: De Braziliaanse overheid hoeft niet zelf (met belastinggeld) te investeren in de nationale parken. / De Braziliaanse overheid kan door de verkoop van exploitatierechten van de nationale parken geld verdienen."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juist antwoord zijn: Brazilië heeft nationale parken die grenzen aan andere landen. / Brazilië wil internationale afspraken nakomen / maken die de natuur beschermen."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw22.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 23,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• Er komt in Brazilië corruptie voor / Bescherming van natuur en/of inheemse volken is niet altijd het primaire doel van bedrijven,\n• zodat het belangrijk is dat de overheid de gemaakte afspraken controleert / transparant en/of integer handelt.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Er komt in Brazilië corruptie voor / Bescherming van natuur en/of inheemse volken is niet altijd het primaire doel van bedrijven,"
+     },
+     {
+      "points": 1,
+      "description": "zodat het belangrijk is dat de overheid de gemaakte afspraken controleert / transparant en/of integer handelt."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw23.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 24,
+    "answer_text": "Een voorbeeld van een juist antwoord is: inheemse gemeenschappen hebben vaak veel lokale kennis van de natuur.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist antwoord is: inheemse gemeenschappen hebben vaak veel lokale kennis van de natuur."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw24.png"
+    ]
+   },
+   {
+    "title": "Nationale parken in Brazilië",
+    "question_number": 25,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• Om de bereikbaarheid van de nationale parken te verbeteren, worden wegen aangelegd,\n• zodat ook andere stukken (beschermde) natuur / tropisch regenwoud waar die wegen doorheen gaan toegankelijker worden (en onder druk komen te staan).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Om de bereikbaarheid van de nationale parken te verbeteren, worden wegen aangelegd,"
+     },
+     {
+      "points": 1,
+      "description": "zodat ook andere stukken (beschermde) natuur / tropisch regenwoud waar die wegen doorheen gaan toegankelijker worden (en onder druk komen te staan)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-nationale-parken-in-brazilie-antw25.png"
+    ]
+   },
+   {
+    "title": "De Overijsselse Vecht",
+    "question_number": 26,
+    "answer_text": "uitspraak 1: onjuist\nuitspraak 2: onjuist\nuitspraak 3: juist",
+    "scoring_steps": [
+     {
+      "points": 2,
+      "description": "drie juiste antwoorden"
+     },
+     {
+      "points": 1,
+      "description": "twee juiste antwoorden"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-overijsselse-vecht-antw26.png"
+    ]
+   },
+   {
+    "title": "De Overijsselse Vecht",
+    "question_number": 27,
+    "answer_text": "• Voorbeelden van een juist antwoord zijn:\n– Een verhoogd waterpeil van het IJsselmeer zorgt voor een zoetwaterbuffer (voor droge perioden).\n– Door een verhoogd waterpeil van het IJsselmeer blijft spuien op de Waddenzee (ook bij een zeespiegelstijging) mogelijk.\n– Een verhoogd waterpeil van het IJsselmeer kan verzilting tegengaan.\n• Uit het antwoord moet blijken dat de Vecht zijn water moeilijker kwijt kan op het Zwarte Water / Ketelmeer / Zwarte Meer / IJsselmeer.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juist antwoord zijn: Een verhoogd waterpeil van het IJsselmeer zorgt voor een zoetwaterbuffer (voor droge perioden). / Door een verhoogd waterpeil van het IJsselmeer blijft spuien op de Waddenzee (ook bij een zeespiegelstijging) mogelijk. / Een verhoogd waterpeil van het IJsselmeer kan verzilting tegengaan."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat de Vecht zijn water moeilijker kwijt kan op het Zwarte Water / Ketelmeer / Zwarte Meer / IJsselmeer."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-overijsselse-vecht-antw27.png"
+    ]
+   },
+   {
+    "title": "De Overijsselse Vecht",
+    "question_number": 28,
+    "answer_text": "Uit de uitleg moet blijken dat\n• de maatregelen verder stroomopwaarts gericht moeten zijn op het opslaan / vasthouden van water, (oorzaak)\n• waardoor een verhoogde / versnelde piekafvoer van de Vecht (tussen Zwolle en Ommen) wordt voorkomen. (gevolg)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "de maatregelen verder stroomopwaarts gericht moeten zijn op het opslaan / vasthouden van water, (oorzaak)"
+     },
+     {
+      "points": 1,
+      "description": "waardoor een verhoogde / versnelde piekafvoer van de Vecht (tussen Zwolle en Ommen) wordt voorkomen. (gevolg)"
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-overijsselse-vecht-antw28.png"
+    ]
+   },
+   {
+    "title": "De Overijsselse Vecht",
+    "question_number": 29,
+    "answer_text": "• Uit het antwoord moet blijken dat maatregelen in het beheergebied van het Waterschap Drents-Overijsselse Delta invloed hebben op nationaal schaalniveau (zoals de strategische zoetwatervoorraad van het IJsselmeer / de Balgstuw).\n• Voorbeelden van een juist antwoord zijn:\n– Rivieren in het beheergebied van het Waterschap Drents-Overijsselse Delta stromen door meerdere provincies / gemeenten.\n– Het stroomgebied van de Vecht ligt (niet alleen in Nederland, maar ook) voor een deel in Duitsland. / De rivieren in het stroomgebied van het Waterschap Drents-Overijsselse Delta ontspringen in Duitsland.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat maatregelen in het beheergebied van het Waterschap Drents-Overijsselse Delta invloed hebben op nationaal schaalniveau (zoals de strategische zoetwatervoorraad van het IJsselmeer / de Balgstuw)."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juist antwoord zijn: Rivieren in het beheergebied van het Waterschap Drents-Overijsselse Delta stromen door meerdere provincies / gemeenten. / Het stroomgebied van de Vecht ligt (niet alleen in Nederland, maar ook) voor een deel in Duitsland. / De rivieren in het stroomgebied van het Waterschap Drents-Overijsselse Delta ontspringen in Duitsland."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-de-overijsselse-vecht-antw29.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheidsverschillen in Nederland",
+    "question_number": 30,
+    "answer_text": "• Een voorbeeld van een juist antwoord is: in steden zijn veel (grootstedelijke) voorzieningen aanwezig (en dat kan positief bijdragen aan de leefbaarheid).\n• Uit het antwoord moet blijken dat leefbaarheid niet alleen bepaald wordt door het voorzieningenniveau / ook bepaald wordt door andere factoren (zoals de woningvoorraad, beleving van de fysieke omgeving, de sociale cohesie en/of de mate van overlast en onveiligheid).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist antwoord is: in steden zijn veel (grootstedelijke) voorzieningen aanwezig (en dat kan positief bijdragen aan de leefbaarheid)."
+     },
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat leefbaarheid niet alleen bepaald wordt door het voorzieningenniveau / ook bepaald wordt door andere factoren (zoals de woningvoorraad, beleving van de fysieke omgeving, de sociale cohesie en/of de mate van overlast en onveiligheid)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-leefbaarheidsverschillen-in-nederland-antw30.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheidsverschillen in Nederland",
+    "question_number": 31,
+    "answer_text": "Een voorbeeld van een juiste redenering is:\n• Door de auto zijn voorzieningen in de steden voor mensen die in landelijke gebieden wonen beter bereikbaar geworden,\n• zodat sommige voorzieningen in landelijke gebieden onvoldoende klanten kregen (en failliet gingen).",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Door de auto zijn voorzieningen in de steden voor mensen die in landelijke gebieden wonen beter bereikbaar geworden,"
+     },
+     {
+      "points": 1,
+      "description": "zodat sommige voorzieningen in landelijke gebieden onvoldoende klanten kregen (en failliet gingen)."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-leefbaarheidsverschillen-in-nederland-antw31.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheidsverschillen in Nederland",
+    "question_number": 32,
+    "answer_text": "• Uit het antwoord moet blijken dat in deze gemeenten grote industrie- en/of haventerreinen liggen.\n• Een voorbeeld van een juist positief effect is: (bedrijven op) industrie- en/of haventerreinen leveren werkgelegenheid op.",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "Uit het antwoord moet blijken dat in deze gemeenten grote industrie- en/of haventerreinen liggen."
+     },
+     {
+      "points": 1,
+      "description": "Een voorbeeld van een juist positief effect is: (bedrijven op) industrie- en/of haventerreinen leveren werkgelegenheid op."
+     }
+    ],
+    "grading_note": null,
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-leefbaarheidsverschillen-in-nederland-antw32.png"
+    ]
+   },
+   {
+    "title": "Leefbaarheidsverschillen in Nederland",
+    "question_number": 33,
+    "answer_text": "• het (lage) voorzieningenniveau\n• Voorbeelden van een juist antwoord zijn:\n– De bewoners van de Waddeneilanden zijn meer op elkaar aangewezen.\n– De bewoners van de Waddeneilanden wonen in gemeenschappen waar men elkaar kent.\n• Voorbeelden van een juist antwoord zijn:\n– De Waddeneilanden bieden een natuurrijke leefomgeving. (de beleving van de fysieke omgeving)\n– De Waddeneilanden hebben weinig criminaliteit. (de mate van overlast en onveiligheid)\n– Op de Waddeneilanden staan mooie huizen / zijn geen achterstandswijken. (de kwaliteit van de woningvoorraad)",
+    "scoring_steps": [
+     {
+      "points": 1,
+      "description": "het (lage) voorzieningenniveau"
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juist antwoord zijn: De bewoners van de Waddeneilanden zijn meer op elkaar aangewezen. / De bewoners van de Waddeneilanden wonen in gemeenschappen waar men elkaar kent."
+     },
+     {
+      "points": 1,
+      "description": "Voorbeelden van een juist antwoord zijn: De Waddeneilanden bieden een natuurrijke leefomgeving. (de beleving van de fysieke omgeving) / De Waddeneilanden hebben weinig criminaliteit. (de mate van overlast en onveiligheid) / Op de Waddeneilanden staan mooie huizen / zijn geen achterstandswijken. (de kwaliteit van de woningvoorraad)"
+     }
+    ],
+    "grading_note": "De factoren hoeven niet expliciet genoemd te worden.",
+    "answer_image_urls": [
+     "aardrijkskunde-havo-2026-i-leefbaarheidsverschillen-in-nederland-antw33.png"
+    ]
+   }
+  ]
+ }
+}
