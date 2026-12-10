@@ -380,6 +380,21 @@ def main():
                  f"bron {bron_at[p['pno']]}", 12.0, True)
             p["heads"] = [h]
             warnings_pre.append(f"p{p['pno']}: geen bronkop, behandeld als bron {bron_at[p['pno']]} (--bron-at)")
+        elif p["pno"] in bron_at:
+            # the page HAS a heading lower down, but the content above it is a
+            # bron without heading (HAVO-AK-23-I-O.pdf p6: "Bruto regionaal
+            # product, Nigeria" is bron 5, "bron 6" follows below it)
+            first_head = min(h[1] for h in p["heads"])
+            ys = ([l[1] for l in p["lines"] if l[1] < first_head - 2]
+                  + [b[1] for b in p["images"] if b[1] < first_head - 2]
+                  + [d[1] for d in p["draws"] if d[1] < first_head - 2])
+            if ys:
+                y = max(min(ys) - 2, p["head"] + 0.5)
+                h = (p["page"].rect.width / 2, y, p["page"].rect.width / 2, y,
+                     f"bron {bron_at[p['pno']]}", 12.0, True)
+                p["heads"] = [h] + p["heads"]
+                warnings_pre.append(f"p{p['pno']}: inhoud boven de eerste bronkop behandeld als "
+                                    f"bron {bron_at[p['pno']]} (--bron-at)")
     # Remove the footer graphics (logo, badge, QR code) from the IN-MEMORY
     # document once every page has been analysed: a bron kader that runs into
     # the footer band can then be rendered whole without a QR code on top of
